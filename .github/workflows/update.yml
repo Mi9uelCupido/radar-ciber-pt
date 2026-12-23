@@ -2,7 +2,10 @@ name: Atualizar e publicar
 
 on:
   schedule:
-    - cron: "17,47 * * * *"   # de 30 em 30 minutos (minutos 17 e 47)
+    # O agendamento do GitHub é "melhor esforço" e salta execuções. Acorda de 10 em 10
+    # minutos; o passo "Frescura" sai cedo se os dados tiverem menos de 25 min, por isso
+    # o efeito é uma recolha de ~30 em 30 min mesmo que algumas execuções se percam.
+    - cron: "7,17,27,37,47,57 * * * *"
   workflow_dispatch: {}
   push:
     branches: [main]
@@ -20,16 +23,40 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      skip: ${{ steps.fresh.outputs.skip }}
     steps:
       - uses: actions/checkout@v4
+      - name: Frescura (só nas execuções agendadas)
+        id: fresh
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, os
+          from datetime import datetime, timezone
+          skip = "false"
+          if os.environ.get("EVENT") == "schedule":
+              try:
+                  g = json.load(open("site/data.json"))["generated"]
+                  t = datetime.strptime(g, "%Y-%m-%dT%H:%MZ").replace(tzinfo=timezone.utc)
+                  if (datetime.now(timezone.utc) - t).total_seconds() < 25 * 60:
+                      skip = "true"
+              except Exception:
+                  pass
+          print("skip=" + skip)
+          PY
       - uses: actions/setup-python@v5
+        if: steps.fresh.outputs.skip != 'true'
         with:
           python-version: "3.12"
       - name: Recolher
+        if: steps.fresh.outputs.skip != 'true'
         env:
           RWLIVE_KEY: ${{ secrets.RWLIVE_KEY }}   # opcional: sem ele usa a API gratuita
         run: python3 collect.py
       - name: Gravar dados (só se mudaram)
+        if: steps.fresh.outputs.skip != 'true'
         run: |
           git config user.name "cyberradar-bot"
           git config user.email "cyberradar-bot@users.noreply.github.com"
@@ -37,10 +64,12 @@ jobs:
           git diff --cached --quiet || git commit -m "dados: atualização automática"
           git push || true
       - uses: actions/upload-pages-artifact@v3
+        if: steps.fresh.outputs.skip != 'true'
         with:
           path: site
   deploy:
     needs: build
+    if: needs.build.outputs.skip != 'true'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
