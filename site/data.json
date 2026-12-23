@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T16:35Z",
+ "generated": "2026-12-23T16:39Z",
  "events": [
   {
    "date": "2026-12-23",
@@ -54,6 +54,15 @@
    "url": "https://eco.sapo.pt/descodificador/ciberataque-a-cgd-clientes-podem-exigir-indemnizacoes-12-perguntas-e-respostas/",
    "g": "dbcce2fc",
    "gd": "2026-12-20"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "noticia",
+   "title": "5.730 falhas de segurança detetadas em 115 entidades portuguesas. IA está a acelerar os ciberataques",
+   "source": "Tek Notícias",
+   "url": "https://tek.sapo.pt/noticias/computadores/artigos/5-730-falhas-de-seguranca-detetadas-em-115-entidades-portuguesas-ia-esta-a-acelerar-os-ciberataques/",
+   "g": "2436921e",
+   "gd": "2026-12-23"
   },
   {
    "date": "2026-12-22",
@@ -214,6 +223,15 @@
    "title": "Ciberataque à CGD: Governo prolonga prazo para pagar obrigações fiscais até dia 24 de dezembro",
    "source": "ECO",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUjA1X3lpNGpleWhYSDY1SW9VTkc4UkZDLTktMmY4ZUt4TGE3bXl6RGJBLWJiazVsM1ZzUFhjd0NrWGhiLTh3dzJvYkFxZkdCam9CTGdpamd4REpFSXhHQ1FrZk01UzM4YjBpdWFyOTZ2X1N0Yk01cDR5Rzhnb1FBdTFIQ0N6aVA3RFl4dUFYVFhFZTRRcWx4N1BIMFg2ZEdpRU11cGE5bFgwVDgyclcyeDFpdTBzWmlXMTgyYnktVnJURlk?oc=5",
+   "g": "dbcce2fc",
+   "gd": "2026-12-20"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "noticia",
+   "title": "Ciberataque à CGD. Podemos confiar nos nossos bancos?",
+   "source": "Público",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeFE4bHZraGVKVm9HZ1dKX2hFSEt2cjZ6c1h4bG5ueTAzaVdDc0hLLTZhdVN1Z2NrUEsyQkhxZHVIVldKcF9pUlZOM1lSaEhNSEJKUThjSFBZUkg2S0E2bmhnZF9qV3FOV1pPeTE0WkJpNnJaSW1uR1ZmYTh1ZlBrRm43d3dWd18zU0FST2NEemFsR2NWU1AyTTJ0clZwQQ?oc=5",
    "g": "dbcce2fc",
    "gd": "2026-12-20"
   },
@@ -805,13 +823,6 @@
   {
    "date": "2026-12-16",
    "kind": "noticia",
-   "title": "Ex-cliente norueguês da OutSystems denuncia roubo de dados de 28 mil pessoas: empresa devia tê-los apagado em setembro",
-   "source": "Expresso",
-   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNb19OUERHVmtJOXZHZVdYck9GT1JqZ3J0SllZVE5ucjJVdFVJdHFmRHJ6d2ptdFBVd2tUbzRMdEN6LV8zV1IwblpoTVZLU0dHVVJaV2ZhWWszd3dKcmFjdGFkaDgzVFdvSUhHWk1SVFBRaFhBVllTTnZqWVRTSTVwMUZzY2dtRFpEalU5eU56WUozRnk4cjZrLXFSdGp5UldPUDlUa0F5aFc1Wm5HcGl1aVZIZWtfWFVtaXZWdnQzTmlLbERhVVpqbjFNNWNnTTVndjE1R0FGeUVTNXUzZUZHOXJIZkxYbDA2SS1BX2wzLXNjNUpPZHNiYmI1Yk1JQjlnTWdpeHVOajEwOEpKRThDTQ?oc=5"
-  },
-  {
-   "date": "2026-12-16",
-   "kind": "noticia",
    "title": "Dados pessoais expostos após ataque informático à Universidade da Madeira",
    "source": "RTP",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUThxaHJ0WHhFRkIwbWxFNGRmY0QyVzlLdFhmRlpOaUxqaFNIWVJCR2pBejRSd0VSb0NPeXFlOGkybTFybTNMTmZLb2RCeVpaS1ZCcUdzUm84NEhmUHVlQ1lOa1BXd0hxeThJZ25yQmpYVXFXUmhVNkJhcktWbU9nY2RZSHpyR1Q5WlFfaUpFMEo0OVBIU2JxbFg4bThQbUZUaUpmZENJRHMwTDVsQ1ZQN3FoMzJndw?oc=5",
@@ -970,6 +981,15 @@
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSG5QN0VuM2VHVnA5WW1jSHptdVZvaW94anE5QTlrYUgwRUdCWlBPOVZBSVlvWkRLS0ZyQkpFbjVUZ0xlRXJJMTlBUFJUV0xqUTNremVFdS1wNkRaM09DRE1GRk5HMDdpM0hHNkxFY2VSMGVSRTN2Qkxwb3pMN0tEaEVJVDF5MV9YZGfSAXtBVV95cUxPdENOS2RfcUVCOUNZSlJ2R0x1MTRDUHVJSmcyWGNLQldLbVhUZE04ZlhRSm81RURJdldLVW9tYlV6c1BTOHJMSW5Eb1BLZXBWLVYxRXVQMVF4c3QzNW1rZXJPTUtIODJoeGRfX0o0VTVxdU9DYVVjam03RUE?oc=5",
    "g": "ddf16ebc",
    "gd": "2026-12-09"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "noticia",
+   "title": "Do ataque informático à EPAL à possível chegada do Orçamento do Estado a Belém: estas são \"as cinco notícias\" que vão marcar o dia",
+   "source": "CNN Portugal",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxONkNvU1p0U1VxN1VDUWd6SVFmaEt6TFk4RlZfZElWUjctSERLTDJqbjBEQW50YVVWNXJab1BIdmhLX2FHMzRUX21iLTdZTEU3dXZhMGhPcVJKaXFuUldvb3EySzVKczRrMGphcndyM2ZhNTFyWkt1SHVqS19Nb2U5c2RYNUVRMVR6OWtJdXdGV3E3cmtWdTJxb05LRll1cC1BVUhQX1FhaF9wQjNIdU1nMmZSdUJVX3p6TnhEM0VhNHBnNFhhRGcyaVhvZldpSm1uTHltUkpTUnR3enhBX0JYQ0JWWnNjbzhNNnBSUWFjUlpCT1JORnF4UTZwOFFmaXF4bnhNQW84MVRPRW9MNzJRQVlTQzE?oc=5",
+   "g": "bfd43f26",
+   "gd": "2026-12-08"
   },
   {
    "date": "2026-12-09",
@@ -1194,6 +1214,15 @@
    "source": "SIC Notícias",
    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQdFNBNjU0eWRSSDMtN2NkdUdRRDQ5eEFqLUJDdTlBNkM0dUl0ZF8wTEU4SzJSZW1wa0xnWDV3UzdnM1UycFg0RkZJcV9rM2cwRllyZWtCdEV6WGljcHVfd01pdlBkUzNSY3RGbDBzUXhxT3pkQ0hwZjVZYThWbXJPLXVrSm9wbng4eklmTUJoM2lfNUNWbHVEMDJFVlNfc3JPLTZDQlBHb3pmbDJpVHFmVlpGMXU5MTJSV0VZeFdUYkFOR044VEFIY1BMYkJfMjVRTU9rX3NObklsSGt5Tk9sZWdsZ3FVUjE1VGZMMWFJakpPb0l5R2Y4RHF5Z3JzQQ?oc=5",
    "g": "7f8fca36",
+   "gd": "2026-11-30"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "noticia",
+   "title": "SIS alerta para ciberataques através de ferramenta de IA Artex em Portugal",
+   "source": "Jornal de Negócios",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNM3BtTEhNc0xEdDlEeWNIdklISnZQbkJPLUpacEdaa1JYZGpnVXlXbVR3dDAyUm52cnBQVm1SVFRuYU9ydWVYOElEZDFlTk5mSm5jNEF6cHpfc0RlbFpKcUd5X2pEZ05vYzQ2Y19JdVlndGFGc0MwVDFORDZrQjk3WnZpR1JzdFFDX3FTal9JMUFkc1pORjluelB0MzIyWktKcV9UeHF4aWZXMm1mZS1SX09UOGV6dW1lX2Q1Vml4V2nSAbsBQVVfeXFMUERWY1pONmstcFIyWGd4bDREdEFBMFNHV3Bsa09xdkx4MHJXb0RDQWRqa21yc0c2MGhiX21PZVFHNnJfejAyVnFMUmd5SE9fbFYweXpCNElJTkZBWVFoa09OWFFlRXVpSmIyR1BVZGJUanl4RDlfMTRXQUMxOGI0R3RwdUtLbnFvZ3FXRHR2aURVcTYzQ1ZNMEE0ZlBINnlRVjZXTTdLY3o4QTIyY3dlZEdGR2w2T1VnUWdOVQ?oc=5",
+   "g": "15800cfb",
    "gd": "2026-11-30"
   },
   {
