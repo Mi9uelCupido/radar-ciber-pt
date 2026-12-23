@@ -26,6 +26,8 @@ jobs:
         with:
           python-version: "3.12"
       - name: Recolher
+        env:
+          RWLIVE_KEY: ${{ secrets.RWLIVE_KEY }}   # opcional: sem ele usa a API gratuita
         run: python3 collect.py
       - name: Gravar dados (só se mudaram)
         run: |
