@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T20:16Z",
+ "generated": "2026-12-23T21:15Z",
  "events": [
   {
    "date": "2026-12-23",
@@ -58,9 +58,27 @@
   {
    "date": "2026-12-23",
    "kind": "noticia",
+   "title": "Ciberataque na Ikea: fuga de dados pode ter afetado clientes em Portugal",
+   "source": "SÁBADO",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUVNCeVk0SUllVUI5REpfOThCVFVmMHFzLTlnZnhLZ0RrODhyRWdXM1YtMWxnSGtPLVNWaUlHd3Y2VW04bmZ2a0FaY0RUWnlNVG9QcGd1RC1yaWIxWjE1eHlwWjQ4R0dkeXRiQmZrOHA0MUdJUXBCUnZCeWloUk1EQWZpRzlQMXdnU0RQZnNMZUg4SUh4X3UzQkNkMzRReVJTX3A3dWJfanJTSnZvQXJr0gGqAUFVX3lxTE5leGtFZkJobTl5MXMtX0dhYUljcksxRWNZczlnSTRWeEhOc21pMEt6S3VJYmRKN2VfQmFzU28tcGYweTBOWGNXamRubzZWS0M5ck5kR0dsc004QXdIb3BOX3R6bGtUUk1NbER1TEYteHVyeWpLclpoWXJsMDZXVEYtLTgwT0N5cS0xSVdmcjlLZE1SLUVnZFNnLV9tenlnVlhCNUw1aTBub0FB?oc=5",
+   "g": "dbcce2fc",
+   "gd": "2026-12-20"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "noticia",
    "title": "CGD continua em baixo. Endesa, ginásios GoFit, IKEA e mais empresas não escapam à onda de ciberataques",
    "source": "Tek Notícias",
    "url": "https://tek.sapo.pt/noticias/computadores/artigos/cgd-continua-em-baixo-endesa-ginasios-gofit-ikea-e-mais-empresas-nao-escapam-a-onda-de-ciberataques/",
+   "g": "dbcce2fc",
+   "gd": "2026-12-20"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "noticia",
+   "title": "<![CDATA[ Ciberataque na Ikea: fuga de dados pode ter afetado clientes em Portugal ]]>",
+   "source": "SÁBADO",
+   "url": "https://www.sabado.pt/dinheiro/detalhe/ciberataque-na-ikea-fuga-de-dados-pode-ter-afetado-clientes-em-portugal",
    "g": "dbcce2fc",
    "gd": "2026-12-20"
   },
@@ -5951,5 +5969,18 @@
    "gd": "2016-10-18"
   }
  ],
- "quarentena": []
+ "quarentena": [
+  {
+   "date": "2026-12-23",
+   "title": "Endesa alvo de ciberataque. Dados pessoais não foram acedidos, diz empresa",
+   "source": "Jornal de Negócios",
+   "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/endesa-alvo-de-ciberataque-dados-pessoais-nao-foram-acedidos-diz-empresa"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Ria Júdice diz que ataque informático à plataforma da Justiça não afetou tribunais nem processos",
+   "source": "SÁBADO",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWXhLTUpFM2w0dWJJU2doSkpzdGtWU0JGTkduT3pUMExVVWFJNlJCNTl0eUJZOUVGMU1icnprNWMxNjlQYVRTWTk2LVdJX1RYM2J3LVpJTHJjb3BUXzlfQ1VuZ0NQcWl4WkltUWI0R3pJNXNvQ0NuNmxpSjFMNng1N2xKYkw1TGFDeDFSc2tIU3lRUlRlTFV1a0JKVWpxVGVIYWdNRDNvT3o1cWdHb1NyQWRlcVgtWlptX1c2RmZrcXlRdHg1Q3JxQmFORXJGbzQ10gHLAUFVX3lxTE51SWtIVldoSVpKNmFNRXVRakhDNS1BUlNpbEczNmxZZGRZMGVxV0FNTnhOUnE1MDUwOGNyTW5Dd09EcjBadWdlRnVLR3h2Z18xNlA2R0Q5cXo0M0staVF3SFluZU40a3ZQdDVBYkNXYnJ2VG5qWUc0OUtBWnBSaHNSRm5IN0JFOU1HQlBsR2JtUzlNUkxFLW8xYWtYQVNqQ0s5QmhtUWlSVTJpS0pSZW5rQUg0aFN6VDhsNDVOR05NX1IwX1M0WGd4ejlZ?oc=5"
+  }
+ ]
 }
