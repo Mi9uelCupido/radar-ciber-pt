@@ -33,12 +33,17 @@ button{font:inherit;color:inherit}
 .chip i{width:.55rem;height:.55rem;border-radius:50%;display:inline-block}
 .chip em{font-style:normal;color:var(--mut);font-size:.75rem}
 .chip[aria-pressed=true]{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 18%,var(--panel))}
-.years{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:.4rem}
-.yr{position:relative;overflow:hidden;display:flex;align-items:baseline;gap:.5rem;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:.45rem .7rem .55rem;cursor:pointer;text-align:left}
-.yr b{font-size:.95rem}.yr span{margin-left:auto;font-weight:700;color:var(--acc)}
-.yr i{position:absolute;left:0;bottom:0;height:3px;background:var(--acc);opacity:.75}
-.yr.cur{border-color:var(--acc)}.yr.part span{color:var(--mut)}.yr.part i{opacity:.35}.yr.zero{opacity:.45}
-.yrnote{color:var(--mut);font-size:.72rem;margin:.4rem 0 0}
+.years{display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:.4rem}
+.yr{position:relative;display:block;background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--line);border-radius:8px;padding:.5rem .7rem;cursor:pointer;text-align:left}
+.yr.o-painel{border-left-color:var(--c-dados)}.yr.o-painel .ci{color:var(--c-dados)}
+.yr.o-relatorio{border-left-color:var(--c-burla)}.yr.o-relatorio .ci{color:var(--c-burla)}
+.src-leg{display:flex;flex-wrap:wrap;gap:.9rem;font-size:.74rem;color:var(--mut);margin:.2rem 0 .5rem}
+.src-leg span::before{content:"";display:inline-block;width:.7rem;height:.7rem;border-radius:3px;margin-right:.35rem;vertical-align:-1px;background:var(--lc)}
+.yr b{display:block;font-size:1rem;margin-bottom:.15rem}
+.yr .ci{display:block;font-weight:700;font-size:.95rem}.yr .ci.none{color:var(--mut)!important;font-weight:400}
+.yr .nt{display:block;font-size:.8rem;color:var(--acc)}
+.yr.cur{border-color:var(--acc)}.yr.part .nt{color:var(--mut)}
+.yrnote{color:var(--mut);font-size:.72rem;margin:.4rem 0 0}.yrnote .k1{color:var(--c-burla)}.yrnote .k2{color:var(--acc)}
 .grid{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}
 .dow{color:var(--mut);font-size:.72rem;text-align:center;padding-bottom:.2rem;text-transform:uppercase}
 .day{position:relative;min-height:78px;border-radius:8px;border:1px solid var(--line);background:var(--panel);padding:.35rem .45rem;text-align:left;overflow:hidden;cursor:default}
@@ -84,8 +89,15 @@ button{font:inherit;color:inherit}
 </div>
 
 <h2>Registos por ano em Portugal</h2>
+<div class="src-leg">
+  <span style="--lc:var(--c-burla)">Incidentes: relatório oficial do CNCS (Riscos &amp; Conflitos 2025)</span>
+  <span style="--lc:var(--line)">Sem dado de incidentes</span>
+  <span style="--lc:var(--acc)">Registos: notícias e alegações de ransomware (recolha automática: Google Notícias e ransomware.live)</span>
+</div>
 <div class="years" id="years"></div>
-<p class="yrnote">* Ano com dados incompletos: as notícias só cobrem o passado recente, por isso os totais antigos <b>não</b> comparam com o ano atual.</p>
+<p class="yrnote"><b class="k1">Incidentes</b>: tratados pelo CERT.PT, série do relatório Riscos &amp; Conflitos 2025 do CNCS (2016–2024), sem fontes automáticas. Em 2024, contando-as, foram 11.163, mas o CNCS atribui esse salto a melhor deteção e não a mais ataques. Sem dado para 2025–2026. <b>Quebra de série em 2020:</b> desde então as vulnerabilidades contam como incidentes, por isso 2016–2019 não comparam diretamente com os anos seguintes. <b class="k2">Registos</b>: notícias e alegações de ransomware (estas sem nome da vítima), recolhidas automaticamente. * Ano incompleto: os registos antigos <b>não</b> comparam com o ano atual. Incidentes e registos são medidas diferentes, não se somam.</p>
+
+<p class="yrnote" id="cncsnote" hidden></p>
 
 <h2>Filtrar por tema</h2>
 <div class="chips" id="chips"></div>
@@ -140,16 +152,20 @@ function renderChips(){
   mk('todos','Todos',null,all.length);
   Object.keys(TEMAS).forEach(k=>mk(k,TEMAS[k][0],TEMAS[k][1],all.filter(e=>e.t===k).length));
 }
+let cert={},origem={};
 function renderYears(){
   const box=$('years');box.replaceChildren();const arr=list();
   const cnt={};arr.forEach(e=>{const y=+e.date.slice(0,4);cnt[y]=(cnt[y]||0)+1});
-  const last=now.getFullYear(),first=all.length?Math.min(...all.map(e=>+e.date.slice(0,4))):last;
-  const max=Math.max(1,...Object.values(cnt));
+  const last=now.getFullYear();
+  const ys=all.map(e=>+e.date.slice(0,4)).concat(Object.keys(cert).map(Number));
+  if(!ys.length)return;
+  const first=Math.min(...ys);
   for(let y=first;y<=last;y++){
-    const n=cnt[y]||0,part=y<last;
-    const b=el('button','yr'+(y===cur.getFullYear()?' cur':'')+(part?' part':'')+(n?'':' zero'));
-    b.append(el('b',null,y),el('span',null,n+(part?'*':'')));
-    const bar=el('i');bar.style.width=Math.round(n/max*100)+'%';b.append(bar);
+    const n=cnt[y]||0,part=y<last,c=cert[y];
+    const b=el('button','yr'+(y===cur.getFullYear()?' cur':'')+(part?' part':'')+(c!=null&&origem[y]?' o-'+origem[y]:''));
+    b.append(el('b',null,y),
+      el('span','ci'+(c==null?' none':''),c==null?'— incidentes':c.toLocaleString('pt-PT')+' incidentes'),
+      el('span','nt',n+' registos'+(part?'*':'')));
     b.addEventListener('click',()=>{
       const ds=arr.filter(e=>+e.date.slice(0,4)===y).map(e=>e.date).sort();
       const m=ds.length?+ds[ds.length-1].slice(5,7)-1:0;
@@ -203,6 +219,16 @@ $('next').onclick=()=>{cur=new Date(cur.getFullYear(),cur.getMonth()+1,1);render
 $('todayb').onclick=()=>{cur=new Date(now.getFullYear(),now.getMonth(),1);render()};
 const sc=$('sc');[14,30,50,72].forEach(p=>{const i=el('i');i.style.background='color-mix(in srgb,var(--c-ataque) '+p+'%,var(--panel))';sc.append(i)});
 
+fetch('cncs-status.json',{cache:'no-store'}).then(r=>r.json()).then(s=>{
+  const n=$('cncsnote');
+  if(s.ok){
+    n.textContent='Fonte oficial (CNCS) verificada em '+s.checked.replace('T',' ').replace('Z',' UTC')+
+      ': último relatório publicado, edição de '+s.ultimo_relatorio+'.'+
+      (s.novo_relatorio?' Saiu um relatório novo: os números de incidentes estão por atualizar.':'');
+    n.hidden=false;
+  }
+}).catch(()=>{});
+fetch('cert-pt.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{cert=j.serie||{};origem=j.origem||{};renderYears()}).catch(()=>{});
 fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{
   all=(j.events||[]).filter(e=>/^\d{4}-\d{2}-\d{2}$/.test(e.date)).map(e=>Object.assign({},e,{t:topic(e)}));
   all.sort((a,b)=>a.date<b.date?1:a.date>b.date?-1:0);
