@@ -148,6 +148,13 @@ def iso_day(dt):
     return dt.astimezone(timezone.utc).strftime("%Y-%m-%d")
 
 
+_health = {}   # fonte -> {"ok": bool, "n": itens lidos}; gravado em data.json["fontes"]
+
+
+def _h(name, ok, n=0):
+    _health[name] = {"ok": bool(ok), "n": int(n)}
+
+
 def make_event(title, link, day, src_name):
     """Aplica TODOS os filtros a um artigo (venha do Google ou de um feed direto).
     Devolve o evento, ou None (rejeitado, excluído ou enviado para a quarentena)."""
@@ -155,7 +162,8 @@ def make_event(title, link, day, src_name):
         return None
     if not keep_source(src_name):
         return None
-    title = clean_title(title.strip(), src_name)
+    title = re.sub(r"<!\[CDATA\[|\]\]>", "", title).strip()   # alguns feeds trazem o CDATA em duplicado
+    title = clean_title(title, src_name)
     if not KW.search(title) or not keep_title(title, src_name):
         return None
     if excluded(day, title, src_name):
@@ -222,8 +230,10 @@ def feed_events(name, url, raw=None):
         root = _parse_xml(raw if raw is not None else get(url))
     except Exception as e:
         print(f"aviso: feed {name} falhou: {e}", file=sys.stderr)
+        _h(name, False)
         return None
     out = []
+    _h(name, True, len(list(root.iter("item"))))
     for it in root.iter("item"):
         pub = it.findtext("pubDate")
         try:
@@ -236,6 +246,51 @@ def feed_events(name, url, raw=None):
     return out
 
 
+# Sitemaps de notícias (padrão Google News), anunciados no robots.txt de cada jornal:
+# título, data e endereço dos artigos recentes. Testados em 23 dez 2026.
+SITEMAPS = [
+    ("Diário de Notícias", "https://www.dn.pt/news_sitemap.xml"),
+    ("Jornal de Notícias", "https://www.jn.pt/feed/news/sitemap.xml"),
+    ("TSF", "https://www.tsf.pt/feed/news/sitemap.xml"),
+    ("Expresso", "https://expresso.pt/sitemap/news.xml"),
+    ("SIC Notícias", "https://sicnoticias.pt/sitemap/news.xml"),
+    ("Público", "https://www.publico.pt/sitemaps/news.xml"),
+]
+_NS = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9",
+       "n": "http://www.google.com/schemas/sitemap-news/0.9"}
+
+
+def sitemap_events(name, url, raw=None):
+    try:
+        root = _parse_xml(raw if raw is not None else get(url, timeout=40))
+    except Exception as e:
+        print(f"aviso: sitemap {name} falhou: {e}", file=sys.stderr)
+        _h(name, False)
+        return None
+    urls = root.findall("s:url", _NS)
+    _h(name, True, len(urls))
+    out = []
+    for u in urls:
+        link = (u.findtext("s:loc", "", _NS) or "").strip()
+        title = u.findtext("n:news/n:title", "", _NS) or ""
+        pub = u.findtext("n:news/n:publication_date", "", _NS) or ""
+        day = pub[:10]
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", day):
+            continue
+        ev = make_event(title, link, day, name)
+        if ev:
+            out.append(ev)
+    return out
+
+
+def from_sitemaps():
+    events = []
+    for name, url in SITEMAPS:
+        events += sitemap_events(name, url) or []
+        time.sleep(1)
+    return events
+
+
 def from_feeds():
     events = []
     for name, url in FEEDS:
@@ -245,10 +300,14 @@ def from_feeds():
 
 
 def from_news():
-    events = []
+    events, falhas = [], 0
     for q in QUERIES:
-        events += news_events(q) or []
+        r = news_events(q)
+        if r is None:
+            falhas += 1
+        events += r or []
         time.sleep(1)
+    _h("Google Notícias", falhas <= len(QUERIES) // 2, len(QUERIES) - falhas)
     return events
 
 
@@ -301,6 +360,7 @@ def _rw_fetch():
 
 def from_ransomware():
     data = _rw_fetch()
+    _h("ransomware.live", data is not None, len(data or []))
     if data is None:
         return []
     events = []
@@ -319,6 +379,7 @@ def from_ransomware():
             "title": f"Alegada vítima de ransomware (setor: {sector}) reivindicada por {grupo}",
             "source": "ransomware.live",
             "url": "https://www.ransomware.live/",
+            "rid": str(v.get("id") or ""),   # distingue vítimas do mesmo grupo/setor/dia
         })
     return events
 
@@ -404,17 +465,18 @@ def assign_groups(events, window_days=3):
             e["g"], e["gd"] = gid, first["date"]
     for e in events:
         if e["kind"] != "noticia":
-            e["g"] = hashlib.md5((e["date"] + e["title"] + e["kind"]).encode()).hexdigest()[:8]
+            e["g"] = hashlib.md5((e["date"] + e["title"] + e["kind"] + str(e.get("rid", ""))).encode()).hexdigest()[:8]
             e["gd"] = e["date"]
     return events
 
 
 def merge_save(new):
-    old, prev_data_quar = [], []
+    old, prev_data_quar, prev_fontes = [], [], {}
     if OUT.exists():
         try:
             _j = json.loads(OUT.read_text())
             old, prev_data_quar = _j.get("events", []), _j.get("quarentena", [])
+            prev_fontes = _j.get("fontes", {})
         except Exception:
             pass
     # A API devolve sempre a lista completa de Portugal: substituir as alegações antigas
@@ -441,7 +503,7 @@ def merge_save(new):
             continue
         kept_old.append(e)
     for e in kept_old + new:
-        key = (e["date"], e["kind"], _norm(e["title"]) if e["kind"] == "noticia" else e["title"])
+        key = (e["date"], e["kind"], _norm(e["title"]) if e["kind"] == "noticia" else (e.get("rid") or e["title"]))
         if key in seen:
             continue
         seen.add(key)
@@ -451,10 +513,16 @@ def merge_save(new):
     merged.sort(key=lambda e: (e["date"], e["kind"], e["title"]), reverse=True)
     OUT.parent.mkdir(exist_ok=True)
     quar = save_quarantine(prev_data_quar)
+    now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
+    fontes = dict(prev_fontes)   # scripts de histórico não passam por aqui com saúde: mantém o anterior
+    for nome, h in _health.items():
+        ult = now if h["ok"] else (prev_fontes.get(nome, {}).get("ultimo_ok") or "")
+        fontes[nome] = {"ok": h["ok"], "n": h["n"], "ultimo_ok": ult}
     OUT.write_text(json.dumps({
         "generated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
         "events": merged,
         "quarentena": quar,   # persiste entre execuções da Action (só data.json é publicado)
+        "fontes": fontes,     # saúde de cada fonte na última recolha
     }, ensure_ascii=False, indent=1))
     n_groups = len({e["g"] for e in merged})
     print(f"{len(new)} recolhidos agora, {len(merged)} registos em {n_groups} ocorrências "
@@ -485,7 +553,7 @@ def save_quarantine(prev=()):
 
 
 def main():
-    merge_save(from_news() + from_feeds() + from_ransomware())
+    merge_save(from_news() + from_feeds() + from_sitemaps() + from_ransomware())
     try:  # verificação leve (1x/dia) do site oficial do CNCS; nunca parte a recolha
         import cncs
         cncs.run()
