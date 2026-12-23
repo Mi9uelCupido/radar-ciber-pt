@@ -15,8 +15,44 @@
     "2024": 2758
   },
   "origem": {
-    "2016": "relatorio", "2017": "relatorio", "2018": "relatorio", "2019": "relatorio",
-    "2020": "relatorio", "2021": "relatorio", "2022": "relatorio", "2023": "relatorio",
+    "2016": "relatorio",
+    "2017": "relatorio",
+    "2018": "relatorio",
+    "2019": "relatorio",
+    "2020": "relatorio",
+    "2021": "relatorio",
+    "2022": "relatorio",
+    "2023": "relatorio",
     "2024": "relatorio"
+  },
+  "outras": {
+    "cnpd": {
+      "titulo": "Violações de dados pessoais notificadas à CNPD",
+      "fonte": "CNCS, Riscos & Conflitos 2025, Figura 25 (valores lidos da figura; 2022 = 367, coerente com os +15% indicados; o relatório de 2023 dizia 376)",
+      "serie": {
+        "2018": 261,
+        "2019": 240,
+        "2020": 301,
+        "2021": 318,
+        "2022": 367,
+        "2023": 409,
+        "2024": 331
+      }
+    },
+    "pgr": {
+      "titulo": "Denúncias ao Gabinete Cibercrime da PGR",
+      "fonte": "CNCS, Riscos & Conflitos 2025, Figura 31 (2016 só desde fevereiro; todas as variações do relatório conferem)",
+      "serie": {
+        "2016": 108,
+        "2017": 155,
+        "2018": 160,
+        "2019": 193,
+        "2020": 544,
+        "2021": 1160,
+        "2022": 2124,
+        "2023": 2916,
+        "2024": 3973
+      }
+    }
   }
 }
