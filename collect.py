@@ -40,6 +40,22 @@ PT_STRONG = re.compile(
     r"\.pt\b|\bsapo\b|açores|madeira|algarve|coimbra|braga|setúbal|faro\b|aveiro|"
     r"hospital (de|do|da|garcia|amadora)|ministério (da|do|de) |governo português|bai europa", re.I)
 PT_HINT = PT_STRONG  # compatibilidade
+# Rótulos de site/secção que os títulos trazem no fim ("... - Internet - SAPO Tek", "... - Portugal"):
+# não são sinal de que o assunto é português, por isso saem antes de procurar o sinal.
+_LABELS = (r"(?:portugal|país|pais|mundo|economia|tecnologia|internet|última hora|empresas|"
+           r"ciência & saúde|vida|séries|desporto|banca & finanças|media|justiça|opinião|"
+           r"sociedade|política|lex|start-ups|produtividade e inovação|câmbios|energia|saúde|"
+           r"dn|jn|dv|tvi24|rtp notícias|sapo tek|sapo|o jornal económico|o jornal eco|"
+           r"jornal de negócios|jornal económico|expresso|público|observador|tsf|sic notícias|"
+           r"cnn portugal|visão|sábado|renascença|eco|tek notícias|dinheiro vivo|"
+           r"notícias ao minuto|negócios|nascer do sol|computadores|multimédia|apps|mobile|"
+           r"negócios|ciência|telecomunicações|segurança|gaming|jogos)")
+_SUF = re.compile(r"(?:\s+[-–—|]\s+" + _LABELS + r")+\s*$", re.I)
+
+
+def has_pt(title):
+    """Sinal português no título, ignorando sufixos de site/secção."""
+    return bool(PT_STRONG.search(_SUF.sub("", title).strip()))
 # Só Portugal: um título que refira país/nacionalidade/região estrangeira só passa
 # se também tiver um sinal português forte.
 FOREIGN = re.compile(
@@ -122,11 +138,13 @@ def clean_title(title, source):
 
 def keep_title(title, source=None):
     """Filtro por título (e fonte); usado na recolha e ao reavaliar registos antigos."""
+    if "\ufffd" in title:   # codificação estragada na origem (ex.: RTP via Arquivo.pt)
+        return False
     if NOISE.search(title):
         return False
-    if source and TECH_SRC.match(source.strip()) and not PT_STRONG.search(title):
+    if source and TECH_SRC.match(source.strip()) and not has_pt(title):
         return False
-    if FOREIGN.search(title) and not PT_STRONG.search(title):
+    if FOREIGN.search(title) and not has_pt(title):
         return False
     # "Ministério da Saúde brasileiro" casa com 'ministério da' (sinal fraco):
     # nacionalidade estrangeira explícita sem 'Portugal/portugueses' no título = fora.
@@ -170,7 +188,7 @@ def make_event(title, link, day, src_name):
         return None
     # Só entra sem revisão quem tiver sinal português explícito ou já aprovado;
     # o resto vai para quarentena (revisão manual) em vez de aparecer na página.
-    if not (PT_STRONG.search(title) or approved(day, title, src_name)):
+    if not (has_pt(title) or approved(day, title, src_name)):
         _quar_new.append({"date": day, "title": title, "source": src_name, "url": link})
         return None
     return {"date": day, "kind": "noticia", "title": title, "source": src_name, "url": link}
@@ -498,7 +516,7 @@ def merge_save(new):
         if not (keep_title(e["title"], e.get("source")) and keep_source(e.get("source"))
                 and not excluded(e["date"], e["title"], e.get("source"))):
             continue
-        if not (PT_STRONG.search(e["title"]) or approved(e["date"], e["title"], e.get("source"))):
+        if not (has_pt(e["title"]) or approved(e["date"], e["title"], e.get("source"))):
             _quar_new.append({k: e[k] for k in ("date", "title", "source", "url")})
             continue
         kept_old.append(e)
