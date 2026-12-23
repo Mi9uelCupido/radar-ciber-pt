@@ -5,7 +5,7 @@ Fontes: ransomware.live (país=PT) e Google Notícias RSS (títulos/ligações).
 Produz site/data.json. Acumula: nunca apaga eventos já recolhidos (os RSS só
 mostram o passado recente). Só stdlib.
 """
-import json, re, sys, time, urllib.error, urllib.request, urllib.parse
+import json, os, re, sys, time, urllib.error, urllib.request, urllib.parse
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
@@ -252,9 +252,35 @@ def from_news():
     return events
 
 
-def from_ransomware():
-    data = None
-    for attempt in (1, 2):  # API: limite de 1 pedido/minuto
+def _rw_key():
+    """Chave da API PRO do ransomware.live: variável de ambiente (Action) ou ficheiro local."""
+    k = os.environ.get("RWLIVE_KEY", "").strip()
+    if not k:
+        try:
+            k = (Path.home() / ".config/cyber-calendar/rwlive_key").read_text().strip()
+        except Exception:
+            k = ""
+    return k
+
+
+def _rw_fetch():
+    """Lista de vítimas PT. PRO (60 pedidos/min) se houver chave; senão, ou se falhar,
+    a API gratuita (1 pedido/min). Devolve None se tudo falhar."""
+    key = _rw_key()
+    if key:
+        try:
+            req = urllib.request.Request(
+                "https://api-pro.ransomware.live/victims/?country=PT",
+                headers={**UA, "X-API-KEY": key})
+            with urllib.request.urlopen(req, timeout=40) as r:
+                j = json.loads(r.read())
+            if isinstance(j, dict) and isinstance(j.get("victims"), list):
+                return j["victims"]
+            print("aviso: resposta inesperada da API PRO; a usar a gratuita", file=sys.stderr)
+        except Exception as e:  # nunca imprimir a chave nem o pedido
+            print(f"aviso: API PRO do ransomware.live falhou ({type(e).__name__}); a usar a gratuita",
+                  file=sys.stderr)
+    for attempt in (1, 2):  # gratuita: limite de 1 pedido/minuto
         try:
             data = json.loads(get("https://api.ransomware.live/v2/countryvictims/PT"))
             break
@@ -263,22 +289,29 @@ def from_ransomware():
                 time.sleep(65)
                 continue
             print(f"aviso: ransomware.live falhou: {e}", file=sys.stderr)
-            return []
+            return None
         except Exception as e:
             print(f"aviso: ransomware.live falhou: {e}", file=sys.stderr)
-            return []
+            return None
     if not isinstance(data, list):  # ex.: {"message": "1 per 1 minute"}
-        print(f"aviso: resposta inesperada de ransomware.live: {str(data)[:80]}",
-              file=sys.stderr)
+        print(f"aviso: resposta inesperada de ransomware.live: {str(data)[:80]}", file=sys.stderr)
+        return None
+    return data
+
+
+def from_ransomware():
+    data = _rw_fetch()
+    if data is None:
         return []
     events = []
     for v in data:
-        d = (v.get("discovered") or "")[:10]
-        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", d):
+        # attackdate = data estimada do ataque/publicação; discovered = quando o site a viu
+        d = (v.get("attackdate") or v.get("discovered") or "")[:10]
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", d) or d < "2016-01-01":
             continue
         sector = (v.get("description") or "").split("|")[0].strip()
         sector = re.sub(r"\s*[·•].*$", "", sector)[:60] or "setor n/d"
-        grupo = str(v.get("group_name") or "?")[:40]
+        grupo = str(v.get("group") or v.get("group_name") or "?")[:40]
         events.append({
             "date": d,
             "kind": "ransomware",
@@ -384,6 +417,13 @@ def merge_save(new):
             old, prev_data_quar = _j.get("events", []), _j.get("quarentena", [])
         except Exception:
             pass
+    # A API devolve sempre a lista completa de Portugal: substituir as alegações antigas
+    # evita duplicados quando a data muda (attackdate vs discovered). Salvaguarda: só se a
+    # lista nova tiver pelo menos 80% das antigas.
+    _new_rw = [e for e in new if e.get("kind") == "ransomware"]
+    _old_rw = [e for e in old if e.get("kind") == "ransomware"]
+    if _new_rw and len(_new_rw) >= 0.8 * len(_old_rw):
+        old = [e for e in old if e.get("kind") != "ransomware"]
     seen, merged = set(), []
     # normaliza e reavalia notícias já guardadas com o filtro atual
     old = [dict(e, title=clean_title(e["title"], e.get("source")))
