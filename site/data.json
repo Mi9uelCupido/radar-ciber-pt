@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T21:15Z",
+ "generated": "2026-12-23T21:16Z",
  "events": [
   {
    "date": "2026-12-23",
@@ -3618,6 +3618,15 @@
    "url": "https://arquivo.pt/wayback/20230802092852/https://observador.pt/2023/04/06/camara-de-odemira-continua-com-acao-condicionada-apos-ciberataque/embed",
    "g": "e9d98baf",
    "gd": "2023-04-06"
+  },
+  {
+   "date": "2023-03-29",
+   "kind": "noticia",
+   "title": "Portugal: detetadas 9000 tentativas de ciberataque",
+   "source": "Observador",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOSHpqNjJ1bUJ3eGFSNTZ5R2xTSFotdHNDSzU5ZTNZS2NkdmwwdlUwM3ZlRk9UcE4tb0RQZFJPWEZBbmFfZm9jWlRJRHZUNks4Wi0xcW51ZHliSGpqTjVQMHZzU1JUaERLU2RSYmUzbXktNXdzd2hKR1Z0ejNReUdkRE9LcEVpMHVnbjVTTFkwdkRMRTdjenJ1ZXVrRWh5VHd0eWVUZEpZNFM1bEhYUTZHVFF6ODV3YzBaRkxCUzgtXzZpamE2Q3NCM3U0VUlvY0NDYko0WURjSkh3Yk9nS3F1OFNWemRKYVFibEE?oc=5",
+   "g": "251ddcd6",
+   "gd": "2023-03-29"
   },
   {
    "date": "2023-03-27",
