@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T21:25Z",
+ "generated": "2026-12-23T21:29Z",
  "events": [
   {
    "date": "2026-12-23",
@@ -106,15 +106,6 @@
    "title": "CGD continua em baixo. Endesa, ginásios GoFit, IKEA e mais empresas não escapam à onda de ciberataques",
    "source": "Tek Notícias",
    "url": "https://tek.sapo.pt/noticias/computadores/artigos/cgd-continua-em-baixo-endesa-ginasios-gofit-ikea-e-mais-empresas-nao-escapam-a-onda-de-ciberataques/",
-   "g": "dbcce2fc",
-   "gd": "2026-12-20"
-  },
-  {
-   "date": "2026-12-23",
-   "kind": "noticia",
-   "title": "<![CDATA[ Ciberataque na Ikea: fuga de dados pode ter afetado clientes em Portugal ]]>",
-   "source": "SÁBADO",
-   "url": "https://www.sabado.pt/dinheiro/detalhe/ciberataque-na-ikea-fuga-de-dados-pode-ter-afetado-clientes-em-portugal",
    "g": "dbcce2fc",
    "gd": "2026-12-20"
   },
@@ -6184,52 +6175,52 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-23T21:25Z"
+   "ultimo_ok": "2026-12-23T21:29Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-23T21:25Z"
+   "ultimo_ok": "2026-12-23T21:29Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-23T21:25Z"
+   "ultimo_ok": "2026-12-23T21:29Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-23T21:25Z"
+   "ultimo_ok": "2026-12-23T21:29Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-23T21:25Z"
+   "ultimo_ok": "2026-12-23T21:29Z"
   },
   "Jornal de Negócios": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-23T21:25Z"
+   "ultimo_ok": "2026-12-23T21:29Z"
   },
   "SÁBADO": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-23T21:25Z"
+   "ultimo_ok": "2026-12-23T21:29Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-23T21:25Z"
+   "ultimo_ok": "2026-12-23T21:29Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-23T21:25Z"
+   "ultimo_ok": "2026-12-23T21:29Z"
   },
   "Diário de Notícias": {
    "ok": true,
-   "n": 165,
-   "ultimo_ok": "2026-12-23T21:25Z"
+   "n": 164,
+   "ultimo_ok": "2026-12-23T21:29Z"
   },
   "Jornal de Notícias": {
    "ok": false,
@@ -6244,22 +6235,22 @@
   "Expresso": {
    "ok": true,
    "n": 198,
-   "ultimo_ok": "2026-12-23T21:25Z"
+   "ultimo_ok": "2026-12-23T21:29Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-23T21:25Z"
+   "ultimo_ok": "2026-12-23T21:29Z"
   },
   "Público": {
    "ok": true,
    "n": 197,
-   "ultimo_ok": "2026-12-23T21:25Z"
+   "ultimo_ok": "2026-12-23T21:29Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 102,
-   "ultimo_ok": "2026-12-23T21:25Z"
+   "ultimo_ok": "2026-12-23T21:29Z"
   }
  }
 }
