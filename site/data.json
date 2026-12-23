@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T17:02Z",
+ "generated": "2026-12-23T19:04Z",
  "events": [
   {
    "date": "2026-12-23",
@@ -25,8 +25,8 @@
    "title": "Ginásio GoFit sofre ciberataque que permitiu acesso a dados",
    "source": "ECO",
    "url": "https://eco.sapo.pt/2026/12/23/ginasio-gofit-sofre-ciberataque-que-permitiu-acesso-a-dados-pessoais/",
-   "g": "6f7e75dd",
-   "gd": "2026-12-23"
+   "g": "dbcce2fc",
+   "gd": "2026-12-20"
   },
   {
    "date": "2026-12-23",
@@ -52,6 +52,15 @@
    "title": "Ciberataque à CGD: clientes podem exigir indemnizações?",
    "source": "ECO",
    "url": "https://eco.sapo.pt/descodificador/ciberataque-a-cgd-clientes-podem-exigir-indemnizacoes-12-perguntas-e-respostas/",
+   "g": "dbcce2fc",
+   "gd": "2026-12-20"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "noticia",
+   "title": "CGD continua em baixo. Endesa, ginásios GoFit, IKEA e mais empresas não escapam à onda de ciberataques",
+   "source": "Tek Notícias",
+   "url": "https://tek.sapo.pt/noticias/computadores/artigos/cgd-continua-em-baixo-endesa-ginasios-gofit-ikea-e-mais-empresas-nao-escapam-a-onda-de-ciberataques/",
    "g": "dbcce2fc",
    "gd": "2026-12-20"
   },
@@ -385,6 +394,15 @@
    "title": "Ciberataque à Caixa Geral de Depósitos. Serviços digitais deverão ser restabelecidos até quarta-feira",
    "source": "RTP",
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObFIyZHduVmUxN1IxbzlNX082YWVCel9NeHlpa2pPeHNEeEdNdGFpNTRfZ2pXcmFFOTI3emVRemJzQWdSdDc0aU5jbzczaklhSS1CYWtjQlpqVlJQM2NLTDllMTN5amlpWVUtUDFVWXVpVzVWS1cwaVpQRWFIbHRhSTlnM1p5bkNEeGdtV1lfc04tZENwX1ZCQ1Q3LVRiZ05Na1duVDVheFNITmtoUUY5T2piMGlVS2otSG1GUXNvY2lwT29NMWFqQzVxV0VJT2Z1ZVByVU1NRGVRUQ?oc=5",
+   "g": "dbcce2fc",
+   "gd": "2026-12-20"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "noticia",
+   "title": "Ciberataque à Caixa Geral de Depósitos é \"uma situação grave\": \"Poderá haver uma segunda vaga do ataque\"",
+   "source": "CNN Portugal",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOR2ZScE1wT281OWpDTC1LcVVUU3pCYUhMVEZnRW9adTRWbEJHdWY1eWt6VTNBbHA0N3lkRWVVWDV6VGxKRWVudjRvd3NQbFVwcmtwdWpVSjJ6emtkWjFhalNERF9ydlBPVUNpd25SV3A4WnRpbVlpWmtWaTUxdG5pT21pZUlVQkpLSkt2SGNlaVR2elRJcUZ2WE9LSkNTbmRTRWNjTDRLQmxnMHBrQlU4ZmtpMjQ5Mm9KNTNHdUk0dmVvUmE0RG9QV2lFM0hxNXZCbWg1REc5ZWJINUk4VFZYdkhQSzhYeF9aYkE1YTV2UQ?oc=5",
    "g": "dbcce2fc",
    "gd": "2026-12-20"
   },
