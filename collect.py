@@ -377,10 +377,11 @@ def assign_groups(events, window_days=3):
 
 
 def merge_save(new):
-    old = []
+    old, prev_data_quar = [], []
     if OUT.exists():
         try:
-            old = json.loads(OUT.read_text()).get("events", [])
+            _j = json.loads(OUT.read_text())
+            old, prev_data_quar = _j.get("events", []), _j.get("quarentena", [])
         except Exception:
             pass
     seen, merged = set(), []
@@ -408,18 +409,19 @@ def merge_save(new):
     assign_groups(merged)
     merged.sort(key=lambda e: (e["date"], e["kind"], e["title"]), reverse=True)
     OUT.parent.mkdir(exist_ok=True)
+    quar = save_quarantine(prev_data_quar)
     OUT.write_text(json.dumps({
         "generated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
         "events": merged,
+        "quarentena": quar,   # persiste entre execuções da Action (só data.json é publicado)
     }, ensure_ascii=False, indent=1))
-    save_quarantine()
     n_groups = len({e["g"] for e in merged})
     print(f"{len(new)} recolhidos agora, {len(merged)} registos em {n_groups} ocorrências "
           f"-> {OUT} | quarentena: {len(_quar_new)} novos")
 
 
-def save_quarantine():
-    cur = []
+def save_quarantine(prev=()):
+    cur = list(prev)
     if QUARENTENA.exists():
         try:
             cur = json.loads(QUARENTENA.read_text()).get("itens", [])
@@ -434,9 +436,11 @@ def save_quarantine():
         seen.add(k)
         out.append(it)
     out.sort(key=lambda i: i["date"], reverse=True)
+    out = [i for i in out if i["date"] >= "2016-01-01"]
     QUARENTENA.write_text(json.dumps(
         {"_nota": "Títulos sem sinal português explícito, à espera de revisão manual. "
                   "Aprovar/excluir em curadoria.json.", "itens": out}, ensure_ascii=False, indent=1))
+    return out
 
 
 def main():
