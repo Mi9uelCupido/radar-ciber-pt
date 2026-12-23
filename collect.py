@@ -24,31 +24,98 @@ QUERIES = [
     "CNCS incidente cibersegurança",
 ]
 KW = re.compile(r"ciberataque|ciber-ataque|ataque inform|ransomware|fuga de dados|"
-                r"violação de dados|dados expostos|hackers?\b|pirata inform|"
+                r"violação de dados|dados expostos|pirata inform|"
+                r"ataques? (de|dos) hackers|ataque hacker|"
+                r"hackers? (atacam|atacaram|invadem|invadiram|roubam|roubaram|"
+                r"acederam|exigem|exigiram|alvo|dizem|divulgam|anunciam|afirmam|alegam|"
+                r"reivindicam|ameaçam|usavam)|hacker (anuncia|afirma|alega|reivindica)|"
+                r"dados roubados|roubo de [\w ]{0,25}dados|"
                 r"phishing|burla digital|incidente de ciberseguran|malware|"
                 r"vazamento|ataque de negação", re.I)
-PT_HINT = re.compile(r"portug|lisboa|porto\b|\bcncs\b|câmara municipal|hospital|"
-                     r"\bsns\b|\bmeo\b|\bnos\b|vodafone|\bedp\b|ctt\b|\bcgd\b|"
-                     r"caixa geral|millennium|\bbcp\b|novo banco|altice|\btap\b|"
-                     r"impresa|\.pt\b|polícia judiciária|\bpj\b|junta de freguesia|"
-                     r"autarquia|universidade", re.I)
-# Só Portugal: notícias sobre outros países/UE só passam se o título também
-# referir algo português. Agendas e conteúdos que não são incidentes caem.
-FOREIGN = re.compile(r"união europeia|\bUE\b|comissão europeia|parlamento europeu|"
-                     r"europol|enisa|estados unidos|\beua\b|china|chinês|chineses|"
-                     r"rússia|russo|ucrânia|israel|irão|coreia|índia|japão|brasil|"
-                     r"reino unido|frança|alemanha|espanha|itália|holanda|polónia",
-                     re.I)
-NOISE = re.compile(r"vai marcar o dia|o que marca|\bagenda\b|para que serve|webinar|"
-                   r"conferência|workshop|cursos? (de|gratuit)|\bformação\b|"
-                   r"candidaturas|prémio|como se proteger|\bdicas\b|\bguia\b", re.I)
+PT_STRONG = re.compile(
+    r"portug|lisboa|\bporto\b|\bcncs\b|cert\.pt|\bcgd\b|caixa geral|millennium|\bbcp\b|"
+    r"novo banco|altice|\bmeo\b|vodafone|\bedp\b|\bctt\b|impresa|sonae|worten|continente|"
+    r"jerónimo martins|\bgalp\b|\bepal\b|\btap\b|\bsns\b|polícia judiciária|\bpj\b|\bgnr\b|"
+    r"\bpsp\b|segurança social|autoridade tributária|câmara municipal|junta de freguesia|"
+    r"\.pt\b|\bsapo\b|açores|madeira|algarve|coimbra|braga|setúbal|faro\b|aveiro|"
+    r"hospital (de|do|da|garcia|amadora)|ministério (da|do|de) |governo português|bai europa", re.I)
+PT_HINT = PT_STRONG  # compatibilidade
+# Só Portugal: um título que refira país/nacionalidade/região estrangeira só passa
+# se também tiver um sinal português forte.
+FOREIGN = re.compile(
+    r"união europeia|\bUE\b|\bue\b|comissão europeia|parlamento europeu|europa\b|europeu|"
+    r"europol|enisa|estados unidos|\beua\b|americano|norte-americano|china|chinês|"
+    r"chineses|rússia|russo|ucrânia|ucraniano|israel|israelita|irão|iraniano|iraque|"
+    r"coreia|norte-coreano|índia|indiano|japão|japonês|brasil|brasileiro|reino unido|"
+    r"britânico|inglaterra|frança|francês|alemanha|alemão|espanha|espanhol|itália|italiano|"
+    r"holanda|neerland|polónia|polaco|grécia|grego|austrália|australian|canadá|canadian|"
+    r"méxico|argentina|chile\b|colômbia|bélgica|suíça|suíço|áustria|suécia|noruega|"
+    r"dinamarca|finlândia|irlanda|escócia|turquia|hungria|roménia|bulgária|sérvia|croácia|"
+    r"eslováquia|chéquia|lituânia|letónia|estónia|luxemburgo|taiwan|hong kong|singapura|"
+    r"vietname|tailândia|paquistão|arábia|emirados|indonésia|filipinas|nigéria|"
+    r"áfrica do sul|egito|angola|moçambique|\bcisa\b|\bfbi\b|\bnsa\b|interpol|nato\b|otan",
+    re.I)
+NOISE = re.compile(
+    r"vai marcar o dia|o que marca|\bagenda\b|para que serve|webinar|conferência|workshop|"
+    r"cursos? (de|gratuit)|\bformação\b|candidaturas|prémio|como se proteger|\bdicas\b|"
+    r"\bguia\b|falso ataque|simulacro|simulação|exercício (de|para)|"
+    r"inquérito|estudo|barómetro|sondagem|quase metade|metade das|"
+    r"\b(crescem|aumentam|aumentaram|aumentou|disparam|dispararam|subiram|subiu)\b|"
+    r"ciberataques? em portugal (crescem|aumentam)|tendências?|previsões|o que é\b|"
+    r"como funciona|especialistas explicam", re.I)
+# Sites de tecnologia/segurança: cobrem muito incidente global, por isso aqui o
+# sinal português forte é obrigatório.
+TECH_SRC = re.compile(r"^(Tek Notícias|Pplware|IT Security|itsecurity\.pt|TugaTech|SAPO)$", re.I)
 
 
-def keep_title(title):
-    """Filtro só por título; usado na recolha e ao reavaliar registos antigos."""
+# Só fontes aceites: imprensa/televisão nacionais com redação própria e três
+# sites de tecnologia/segurança. Lista curada por mim, sujeita a veto do Miguel.
+ALLOW_SRC = re.compile(
+    r"^(CNN Portugal|RTP|SIC( Notícias)?|TVI|Expresso|Público|Observador|"
+    r"Diário de Notícias|Jornal de Notícias|ECO|Jornal de Negócios|"
+    r"Jornal Económico|Dinheiro Vivo|SÁBADO|Renascença|TSF|Lusa|Visão|SAPO|"
+    r"Tek Notícias|Pplware|IT Security|itsecurity\.pt|TugaTech)$", re.I)
+
+
+def keep_source(name):
+    return bool(ALLOW_SRC.match((name or "").strip()))
+
+
+def _norm(s):
+    return re.sub(r"[\W_]+", "", (s or "").lower())
+
+
+def _load_excl():
+    try:
+        j = json.loads((ROOT / "curadoria.json").read_text())
+        return {(d, _norm(t)) for d, t in j.get("excluir", [])}
+    except Exception:
+        return set()
+
+
+EXCL = _load_excl()  # curadoria manual: (data, título normalizado) a excluir
+
+
+def excluded(date, title, source=None):
+    return (date, _norm(clean_title(title, source))) in EXCL
+
+
+def clean_title(title, source):
+    """O Google acrescenta ' - <fonte>' ao título; 'CNN Portugal' fazia
+    qualquer título parecer português. Retira o sufixo antes de filtrar."""
+    suf = " - " + (source or "").strip()
+    if len(suf) > 3 and title.endswith(suf):
+        return title[: -len(suf)].rstrip()
+    return title
+
+
+def keep_title(title, source=None):
+    """Filtro por título (e fonte); usado na recolha e ao reavaliar registos antigos."""
     if NOISE.search(title):
         return False
-    if FOREIGN.search(title) and not PT_HINT.search(title):
+    if source and TECH_SRC.match(source.strip()) and not PT_STRONG.search(title):
+        return False
+    if FOREIGN.search(title) and not PT_STRONG.search(title):
         return False
     return True
 
@@ -63,42 +130,54 @@ def iso_day(dt):
     return dt.astimezone(timezone.utc).strftime("%Y-%m-%d")
 
 
+def news_events(q):
+    """Notícias do Google Notícias RSS para uma pesquisa; None se falhar."""
+    url = ("https://news.google.com/rss/search?q=" + urllib.parse.quote(q) +
+           "&hl=pt-PT&gl=PT&ceid=PT:pt-150")
+    try:
+        raw = get(url)
+        # Mitigação XXE/billion-laughs sem dependências: um RSS legítimo
+        # não declara DOCTYPE nem entidades; rejeitar se aparecerem.
+        if re.search(rb"<!\s*(DOCTYPE|ENTITY)", raw, re.I):
+            raise ValueError("XML com DOCTYPE/ENTITY rejeitado")
+        root = ET.fromstring(raw)
+    except Exception as e:  # uma fonte em baixo não deve parar as outras
+        print(f"aviso: RSS '{q[:60]}' falhou: {e}", file=sys.stderr)
+        return None
+    events = []
+    for it in root.iter("item"):
+        title = (it.findtext("title") or "").strip()
+        link = (it.findtext("link") or "").strip()
+        pub = it.findtext("pubDate")
+        src = it.find("source")
+        src_name = (src.text if src is not None else "") or ""
+        src_url = (src.get("url") if src is not None else "") or ""
+        if not (title and link and pub and link.startswith("https://")):
+            continue
+        if not keep_source(src_name):
+            continue
+        title = clean_title(title, src_name)
+        if not KW.search(title) or not keep_title(title, src_name):
+            continue
+        if excluded(iso_day(parsedate_to_datetime(pub)), title, src_name):
+            continue
+        if not (src_url.rstrip("/").endswith(".pt") or ".pt/" in src_url
+                or PT_STRONG.search(title)):
+            continue
+        events.append({
+            "date": iso_day(parsedate_to_datetime(pub)),
+            "kind": "noticia",
+            "title": title,
+            "source": src_name,
+            "url": link,
+        })
+    return events
+
+
 def from_news():
     events = []
     for q in QUERIES:
-        url = ("https://news.google.com/rss/search?q=" + urllib.parse.quote(q) +
-               "&hl=pt-PT&gl=PT&ceid=PT:pt-150")
-        try:
-            raw = get(url)
-            # Mitigação XXE/billion-laughs sem dependências: um RSS legítimo
-            # não declara DOCTYPE nem entidades; rejeitar se aparecerem.
-            if re.search(rb"<!\s*(DOCTYPE|ENTITY)", raw, re.I):
-                raise ValueError("XML com DOCTYPE/ENTITY rejeitado")
-            root = ET.fromstring(raw)
-        except Exception as e:  # uma fonte em baixo não deve parar as outras
-            print(f"aviso: RSS '{q}' falhou: {e}", file=sys.stderr)
-            continue
-        for it in root.iter("item"):
-            title = (it.findtext("title") or "").strip()
-            link = (it.findtext("link") or "").strip()
-            pub = it.findtext("pubDate")
-            src = it.find("source")
-            src_name = (src.text if src is not None else "") or ""
-            src_url = (src.get("url") if src is not None else "") or ""
-            if not (title and link and pub and link.startswith("https://")):
-                continue
-            if not KW.search(title) or not keep_title(title):
-                continue
-            if not (src_url.rstrip("/").endswith(".pt") or ".pt/" in src_url
-                    or PT_HINT.search(title)):
-                continue
-            events.append({
-                "date": iso_day(parsedate_to_datetime(pub)),
-                "kind": "noticia",
-                "title": title,
-                "source": src_name,
-                "url": link,
-            })
+        events += news_events(q) or []
         time.sleep(1)
     return events
 
@@ -141,17 +220,20 @@ def from_ransomware():
     return events
 
 
-def main():
+def merge_save(new):
     old = []
     if OUT.exists():
         try:
             old = json.loads(OUT.read_text()).get("events", [])
         except Exception:
             pass
-    new = from_news() + from_ransomware()
     seen, merged = set(), []
-    # reavalia notícias já guardadas com o filtro atual (limpa falsos positivos antigos)
-    old = [e for e in old if e.get("kind") != "noticia" or keep_title(e["title"])]
+    # normaliza e reavalia notícias já guardadas com o filtro atual
+    old = [dict(e, title=clean_title(e["title"], e.get("source")))
+           if e.get("kind") == "noticia" else e for e in old]
+    old = [e for e in old if e.get("kind") != "noticia"
+           or (keep_title(e["title"], e.get("source")) and keep_source(e.get("source"))
+               and not excluded(e["date"], e["title"], e.get("source")))]
     for e in old + new:
         key = (e["date"], e["kind"], e["title"])
         if key in seen:
@@ -165,6 +247,15 @@ def main():
         "events": merged,
     }, ensure_ascii=False, indent=1))
     print(f"{len(new)} recolhidos agora, {len(merged)} no total -> {OUT}")
+
+
+def main():
+    merge_save(from_news() + from_ransomware())
+    try:  # verificação leve (1x/dia) do site oficial do CNCS; nunca parte a recolha
+        import cncs
+        cncs.run()
+    except Exception as e:
+        print("aviso: verificação do CNCS falhou:", e, file=sys.stderr)
 
 
 if __name__ == "__main__":

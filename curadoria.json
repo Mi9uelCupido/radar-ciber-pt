@@ -1,0 +1,645 @@
+{
+ "_nota": "Curadoria manual (títulos revistos um a um): estrangeiros, explicações, opinião, estatísticas, simulacros. Aplicada pela recolha em cada execução.",
+ "excluir": [
+  [
+   "2019-01-17",
+   "Ataque informático expõe 773 milhões de emails. Veja se a sua conta foi pirateada"
+  ],
+  [
+   "2021-01-13",
+   "Um ciberataque assassino poderá ser apenas uma questão de tempo?"
+  ],
+  [
+   "2021-08-13",
+   "Exame Informática | Hackers usam código Morse para esconder ataque de phishing"
+  ],
+  [
+   "2021-10-05",
+   "“Apagão” no Facebook não foi ataque informático, foi erro interno, diz empresa"
+  ],
+  [
+   "2022-01-08",
+   "Uma semana depois do ataque informático, a SIC Notícias faz 21 anos: “Não somos mártires da liberdade de informação”"
+  ],
+  [
+   "2022-01-22",
+   "Marta Atalaya recorda ataque informático: “É um desafio todos os dias com a sensação de que alguma coisa pode falhar”"
+  ],
+  [
+   "2022-06-14",
+   "Ciberataque - Linha da Frente - Informação - Actualidades"
+  ],
+  [
+   "2022-09-20",
+   "Revolut confirma que foi alvo de ciberataque. “Hackers” tiveram acesso a dados de clientes"
+  ],
+  [
+   "2023-01-18",
+   "Davos. Ciberataque \"catastrófico\" provável nos próximos dois anos, alertam especialistas"
+  ],
+  [
+   "2024-02-21",
+   "Ciberataques de ransomware fizeram quase o dobro das vítimas em 2023"
+  ],
+  [
+   "2024-02-22",
+   "\"Hackeámos os hackers\". Como as autoridades desmantelaram um dos maiores grupos cibercriminosos do mundo"
+  ],
+  [
+   "2024-02-23",
+   "Copiar, desligar, não pagar. O que fazer se foi vítima de ransomware?"
+  ],
+  [
+   "2024-02-26",
+   "Defesa nega associação criminosa em julgamento de phishing de 118 mil euros"
+  ],
+  [
+   "2024-07-23",
+   "Coordenador do Centro de cibersegurança sobre os ataques de ransomware: “Tivemos um elevado número de vítimas em câmaras municipais”"
+  ],
+  [
+   "2024-09-25",
+   "Hospitais na mira dos hackers. Mais de 4 mil ataques à saúde nos últimos seis meses"
+  ],
+  [
+   "2024-11-03",
+   "Exame Informática | Lino Santos e o ransomware: \"Temos casos de pequenas e médias empresas que pararam semanas para recuperar deste tipo de ataques\""
+  ],
+  [
+   "2024-11-05",
+   "Quando o ciberataque começa na exploração de fraquezas humanas"
+  ],
+  [
+   "2024-12-09",
+   "Em 2023, houve um ataque informático a bancos a cada 39 segundos"
+  ],
+  [
+   "2024-12-26",
+   "Ciberataque a da Japan Airlines afeta voos e venda de bilhetes"
+  ],
+  [
+   "2025-04-28",
+   "Castro Almeida admite que apagão possa ser devido a ciberataque"
+  ],
+  [
+   "2025-04-28",
+   "Não há indícios de que apagão geral tenha sido provocado por ciberataque"
+  ],
+  [
+   "2025-04-30",
+   "\"As informações de que disponho não indiciam a existência de um ciberataque\""
+  ],
+  [
+   "2025-05-01",
+   "Apagão: ministro Castro Almeida não se arrepende de ter admitido ciberataque"
+  ],
+  [
+   "2025-09-11",
+   "Cibercriminosos vendem kits de phishing por 21 euros"
+  ],
+  [
+   "2025-09-20",
+   "Aeroporto de Bruxelas atingido por ataque informático"
+  ],
+  [
+   "2025-10-01",
+   "“Não é se, mas quando uma organização vai sofrer um ciberataque”"
+  ],
+  [
+   "2025-10-15",
+   "Mango sofre ciberataque a um dos serviços de marketing externo"
+  ],
+  [
+   "2025-12-14",
+   "O primeiro ciberataque aconteceu há mais de 120 anos. O hacker era mágico e estragou os planos a Marconi"
+  ],
+  [
+   "2025-12-23",
+   "Spotify sofre gigante ataque informático: quase todo o catálogo foi ‘roubado’"
+  ],
+  [
+   "2025-12-29",
+   "Dona da Farfetch oferece mil milhões de euros em cupões após fuga de dados"
+  ],
+  [
+   "2026-03-19",
+   "Apagão. Centro de Cibersegurança nunca excluiu ciberataque mas aponta falta de indícios"
+  ],
+  [
+   "2026-04-06",
+   "Ciberataques. Munich Re alerta que ransomware e violações de dados são principais motores de perdas seguradas"
+  ],
+  [
+   "2026-04-13",
+   "Booking alerta para ataque informático que expôs dados de clientes"
+  ],
+  [
+   "2026-04-14",
+   "Booking.com sofre ataque informático e informações de reservas ficam expostas"
+  ],
+  [
+   "2026-04-20",
+   "Ciberataque à Booking expõe novo risco de fraude em viagens"
+  ],
+  [
+   "2026-05-17",
+   "Coimas por violação de dados pessoais ficam por aplicar por falta de funcionários"
+  ],
+  [
+   "2026-06-26",
+   "Polymarket sofre ataque informático com desvio potencial de milhões de dólares"
+  ],
+  [
+   "2026-06-26",
+   "Polymarket sofre ciberataque com perdas potenciais de três milhões de dólares"
+  ],
+  [
+   "2026-06-30",
+   "Detalhes do iPhone 18 Pro expostos na dark web após ciberataque | Apple"
+  ],
+  [
+   "2026-07-17",
+   "Página no Facebook do Presidente de São Tomé e Príncipe alvo de ataque informático"
+  ],
+  [
+   "2026-07-22",
+   "Agente de inteligência artificial da OpenAI \"escapa\" e executa ciberataque durante teste"
+  ],
+  [
+   "2026-07-22",
+   "Modelo avançado da OpenAI quebrou controlos de teste e fez ciberataque a outra empresa de IA"
+  ],
+  [
+   "2026-07-22",
+   "Modelo de IA da OpenAI age por conta própria e lança ciberataque durante testes de segurança"
+  ],
+  [
+   "2026-07-22",
+   "Modelos da OpenAI ‘fugiram’ do laboratório para executar ciberataque"
+  ],
+  [
+   "2026-07-29",
+   "Milhões de clientes da Unitel ainda sem rede após ataque informático"
+  ],
+  [
+   "2026-08-06",
+   "Unitel anuncia reposição dos serviços uma semana depois do ataque informático"
+  ],
+  [
+   "2026-08-07",
+   "Ataque informático origina corrida aos óculos do eclipse"
+  ],
+  [
+   "2026-08-07",
+   "Zeiss esclarece que não houve ataque informático a plataforma de óculos para eclipse"
+  ],
+  [
+   "2026-08-13",
+   "Ciberataques entram numa nova era: hackers usam IA autónoma para atacar um país"
+  ],
+  [
+   "2026-08-14",
+   "Vítima de ciberataque, Liechtenstein descarta pagamento de eventual resgate a hackers | Cibersegurança"
+  ],
+  [
+   "2026-08-26",
+   "Ciberataque à Hugging Face envolveu 700 agentes da OpenAI que coordenaram tarefas entre si"
+  ],
+  [
+   "2026-08-29",
+   "700 agentes de IA da OpenAI coordenaram o ciberataque à Hugging Face num fórum secreto"
+  ],
+  [
+   "2026-09-03",
+   "Motoristas movem ação contra a Uber por violação de dados e remunerações"
+  ],
+  [
+   "2026-09-16",
+   "Altman diz que ciberataque à Hugging Face foi o pior incidente da OpenAI até agora"
+  ],
+  [
+   "2026-09-19",
+   "Modelo de IA da Google levou a cabo ciberataque contra outras empresas"
+  ],
+  [
+   "2026-09-22",
+   "Paulo Macedo teme mais um ciberataque do que uma correção do mercado imobiliário"
+  ],
+  [
+   "2026-09-28",
+   "Valongo testa resposta a ciberataque com impacto na água, energia e escolas"
+  ],
+  [
+   "2026-10-07",
+   "Fuga de dados na EY afeta clientes do Goldman Sachs e do hedge fund Man Group"
+  ],
+  [
+   "2026-10-13",
+   "\"Temos de deitar tudo ao lixo\": após ciberataque, supermercados franceses fazem contas a prejuízos"
+  ],
+  [
+   "2026-10-13",
+   "Como o ciberataque aos supermercados franceses pode estar relacionado com os tumultos no país"
+  ],
+  [
+   "2026-10-13",
+   "Como se aquece um frigorifico até aos 50ºC? Ciberataque foi só um \"balão de ensaio\" e o segredo foram os sistemas de descongelação"
+  ],
+  [
+   "2026-10-30",
+   "Ataque de hackers à Binance tem impacto de 5,6 mil milhões de euros"
+  ],
+  [
+   "2026-10-30",
+   "Binance alvo de ataque informático, desvio ultrapassa 5,5 mil milhões de euros"
+  ],
+  [
+   "2026-10-30",
+   "Binance sofre maior ciberataque de sempre nas criptomoedas"
+  ],
+  [
+   "2026-10-30",
+   "Binance suspende levantamentos e depósitos após suspeita de ataque informático"
+  ],
+  [
+   "2026-10-30",
+   "Binance, alvo de maior ciberataque de sempre, congela contas"
+  ],
+  [
+   "2026-10-30",
+   "Maior ataque informático de sempre no setor cripto afeta 6,3 mil milhões de dólares"
+  ],
+  [
+   "2026-10-30",
+   "Plataforma de criptomoedas Binance, alvo de ciberataque massivo, congela mais de dois mil milhões de euros por segurança"
+  ],
+  [
+   "2026-11-12",
+   "Zombie data : porque uma fuga de dados nunca fica realmente no passado?"
+  ],
+  [
+   "2026-11-13",
+   "Microsoft afasta ataque informático como causa da falha global que afetou Outlook, Teams e outros serviços"
+  ],
+  [
+   "2026-11-13",
+   "Microsoft continua em dificuldades. Afastada hipótese de ciberataque"
+  ],
+  [
+   "2026-11-13",
+   "O que acontece aos dados roubados num ciberataque? \"Podem ser vendidos\" ou usados em \"futuras burlas\""
+  ],
+  [
+   "2026-11-16",
+   "Ciberataques e inteligência artificial mudam o mapa do risco empresarial"
+  ],
+  [
+   "2026-11-17",
+   "Ciberataque a 178 sites permitiu roubar criptomoedas e infetar iPhones. Ikea, Zoom e CNN entre os afetados"
+  ],
+  [
+   "2026-11-17",
+   "Ciberataque atinge 178 sites, incluindo CNN e Zoom, para roubar criptomoedas e infectar iPhones"
+  ],
+  [
+   "2026-11-17",
+   "Hackers atacaram quase 200 sites. IKEA e Zoom entre os alvos"
+  ],
+  [
+   "2026-11-17",
+   "Sites do IKEA, Air France e BBC alvo de ataque informático. Objetivo era \"hackear\" dispositivos Apple"
+  ],
+  [
+   "2026-11-17",
+   "Trump, Epstein e oligarcas: a fuga de dados do Deutsche Bank"
+  ],
+  [
+   "2026-11-18",
+   "Ataque informático afeta cerca de 200 empresas nas áreas da aviação, comunicação e comércio"
+  ],
+  [
+   "2026-11-18",
+   "Dados bancários e pagamentos em risco: ciberataque atinge sites de quase 200 grandes empresas"
+  ],
+  [
+   "2026-11-19",
+   "Ciberataque em Nova Iorque: piratas acedem a dados financeiros de até quatro mil reformados"
+  ],
+  [
+   "2026-11-23",
+   "Parar a atividade por ciberataque tem um custo para as empresas"
+  ],
+  [
+   "2026-11-23",
+   "Seguradora Pelayo sofreu ciberataque que expôs dados pessoais, apólices e IBAN de clientes"
+  ],
+  [
+   "2026-11-24",
+   "CIA e Gabinete do Diretor de Inteligência Nacional alvo de ciberataque"
+  ],
+  [
+   "2026-11-24",
+   "CIA foi alvo de ataque informático que afetou informações não classificadas"
+  ],
+  [
+   "2026-11-24",
+   "CIA foi alvo de ciberataque que causou fuga de informações não classificadas"
+  ],
+  [
+   "2026-11-24",
+   "CIA foi alvo de um ataque informático que afetou informações não confidenciais"
+  ],
+  [
+   "2026-11-24",
+   "CIA sofre ciberataque em serviços de informações não classificadas"
+  ],
+  [
+   "2026-11-25",
+   "Ciberataque à CIA: ainda não se sabe que informação ficou exposta"
+  ],
+  [
+   "2026-11-26",
+   "FIFA alvo de ciberataque que acedeu a dados pessoais e empresariais"
+  ],
+  [
+   "2026-11-26",
+   "FIFA vítima de ciberataque: acedidos ficheiros \"pessoais e comerciais\""
+  ],
+  [
+   "2026-11-28",
+   "Ciberataque atinge infraestrutura digital da Força Aérea norte-americana"
+  ],
+  [
+   "2026-12-11",
+   "Meio milhão de passageiros da Ryanair afetados em \"violação de dados\" de prestador externo"
+  ],
+  [
+   "2026-12-11",
+   "Meio milhão de passageiros da Ryanair afetados em violação de dados de empresa externa"
+  ],
+  [
+   "2026-12-11",
+   "Ryanair confirma fuga de dados de 500.000 passageiros após falha em fornecedor de pagamentos externo"
+  ],
+  [
+   "2026-12-18",
+   "Mais de 600 mil contribuintes belgas afetados por ciberataque ao serviço de finanças do país"
+  ],
+  [
+   "2026-12-18",
+   "O seu banco foi alvo de um ciberataque? Como se preparar"
+  ],
+  [
+   "2026-12-19",
+   "Ciberataque à transportadora GLS expõe dados de clientes e fornecedores em plena campanha de Natal"
+  ],
+  [
+   "2026-12-20",
+   "Ciberataque a fornecedor do grupo Ikea expõe dados pessoais de clientes"
+  ],
+  [
+   "2026-12-20",
+   "Inteligência artificial está a tornar os ciberataques aos bancos mais perigosos. \"É uma corrida contra o tempo\""
+  ],
+  [
+   "2026-12-20",
+   "Prejuízos causados por ciberataque ao Crédit Mutuel são o dobro do inicialmente previsto"
+  ],
+  [
+   "2026-12-21",
+   "Ciberataque a fornecedor do grupo Ikea expõe dados pessoais de clientes"
+  ],
+  [
+   "2026-12-21",
+   "Ciberataques aos bancos podem repetir-se: o que devem fazer os clientes para proteger as suas poupanças?"
+  ],
+  [
+   "2026-12-21",
+   "O Essencial. Caixa alvo de ciberataque e a detenção de um jornalista"
+  ],
+  [
+   "2026-12-21",
+   "Que cuidados devem ter os clientes da Caixa depois do ciberataque?"
+  ],
+  [
+   "2026-12-21",
+   "Ter dinheiro em casa e conta em mais do que um banco: o que fazer para fintar um ciberataque"
+  ],
+  [
+   "2026-12-21",
+   "Um problema muito humano está a impulsionar os ciberataques com recurso à inteligência artificial"
+  ],
+  [
+   "2026-12-21",
+   "É assim que funciona o phishing. Saiba o que deve e não deve fazer"
+  ],
+  [
+   "2026-12-22",
+   "Ciberataque à Caixa testa regras europeias da banca"
+  ],
+  [
+   "2026-12-22",
+   "Ciberataques em crescendo. BCE reforça necessidade de ter dinheiro em casa"
+  ],
+  [
+   "2026-12-22",
+   "O Essencial. O ataque informático à Caixa e crise na habitação"
+  ],
+  [
+   "2026-12-22",
+   "“Ultradesconfiados”, ter dinheiro vivo e acompanhar movimentos na conta: que cuidados ter depois de um ciberataque ao seu banco?"
+  ],
+  [
+   "2022-04-21",
+   "\"Malware mais perigoso do mundo\" registou crescimento de 155% em Portugal"
+  ],
+  [
+   "2023-05-21",
+   "\"Phishing\" é a fraude com cartões mais comum em Portugal"
+  ],
+  [
+   "2024-05-14",
+   "Santander alvo de um ataque informático. Portugal não foi afetado"
+  ],
+  [
+   "2024-07-23",
+   "Lino Santos sobre o ransomware em Portugal: “Não desapareceu e não vai desaparecer enquanto as empresas pagarem os resgates”"
+  ],
+  [
+   "2024-09-16",
+   "Cuidados de saúde em Portugal já sofreram mais de quatro mil ciberataques"
+  ],
+  [
+   "2024-09-28",
+   "Inimigo Público: Ciberataque aos transportes públicos de Lisboa fez com que autocarros chegassem à hora"
+  ],
+  [
+   "2025-02-20",
+   "Ataques de phishing em português estão a aumentar. IA torna as fraudes mais sofisticadas e difíceis de detetar"
+  ],
+  [
+   "2025-04-28",
+   "Possibilidade de ataque informático: Apagão afeta Portugal, Espanha e outros países europeus"
+  ],
+  [
+   "2025-06-20",
+   "Portugal envolvido em nova fuga de dados. Mais de 16 mil milhões de passwords expostas"
+  ],
+  [
+   "2025-09-17",
+   "Das chamadas suspeitas às burlas Olá Pai/Olá Mãe: Incidentes de phishing continuam a dominar em Portugal"
+  ],
+  [
+   "2025-12-03",
+   "54% das PME portuguesas sofreu ciberataques no último ano"
+  ],
+  [
+   "2025-12-15",
+   "54% das PME portuguesas sofreram, pelo menos, um ciberataque no último ano"
+  ],
+  [
+   "2026-01-07",
+   "Phishing cresce em Portugal e foi responsável por um em cada quatro ataques em 2025"
+  ],
+  [
+   "2026-02-23",
+   "Empresas portuguesas pagam resgate depois de ataque informático e perdem os dados na mesma"
+  ],
+  [
+   "2026-04-28",
+   "PME expostas ao risco de ciberataques em Portugal"
+  ],
+  [
+   "2026-09-15",
+   "92% das empresas portuguesas vítimas de ciberataques registaram incidentes ligados a vulnerabilidades de IA"
+  ],
+  [
+   "2026-11-09",
+   "França acusa formalmente o Irão de ciberataque contra supermercados que atingiu frigoríficos em Portugal"
+  ],
+  [
+   "2026-11-16",
+   "Ciberataques cresceram 41% em Portugal no mês de outubro. Ransomware bate recorde a nível mundial"
+  ],
+  [
+   "2026-11-27",
+   "Ciberataque obriga Ministério do Trabalho britânico a suspender serviços online"
+  ],
+  [
+   "2026-12-13",
+   "Ciberataques em Portugal viram isca de golpes a imigrantes, alerta hacker brasileiro"
+  ],
+  [
+   "2026-12-18",
+   "Ciberataques sobem 50% em Portugal e IA agrava risco"
+  ],
+  [
+   "2026-12-19",
+   "Armas químicas enviadas por Portugal e apagões na Europa: como a NATO treina para travar ciberataque da Rússia"
+  ],
+  [
+   "2026-12-20",
+   "\"São muitos dias para um grupo de atacantes estar dentro de uma organização\". O que pode estar em causa no ciberataque à Caixa Geral de Depósitos"
+  ],
+  [
+   "2026-12-20",
+   "BCP descarta possibilidade de ciberataque após restrições de serviços esta manhã"
+  ],
+  [
+   "2026-12-20",
+   "Ciberataque à CGD revela que há \"um potencial de disrupção muito elevado caso haja um ataque em todas as frentes\""
+  ],
+  [
+   "2026-12-20",
+   "Ciberataque à Caixa Geral de Depósitos é \"uma situação grave\": \"Poderá haver uma segunda vaga do ataque\""
+  ],
+  [
+   "2026-12-20",
+   "Ciberataque à Caixa Geral de Depósitos: \"Não haverá uma relação direta entre o que passou na sexta-feira e no domingo\""
+  ],
+  [
+   "2026-12-20",
+   "Ciberataque: Caixa Geral de Depósitos \"tem todas as responsabilidades\" e pode ser \"responsabilizada com processos indemnizatórios\""
+  ],
+  [
+   "2026-12-21",
+   "App do BCP com perturbações mas banco afasta ciberataque"
+  ],
+  [
+   "2026-12-21",
+   "Ataque informático à CGD. Santos Pereira defende importância de aumentar investimento na cibersegurança"
+  ],
+  [
+   "2026-12-21",
+   "BCP descarta possibilidade de ciberataque após restrições de serviços esta manhã"
+  ],
+  [
+   "2026-12-21",
+   "Ciberataque à CGD mostra que \"Portugal não está preparado para ataques desta dimensão\""
+  ],
+  [
+   "2026-12-21",
+   "Ciberataque à CGD: Mais do que perceber se foram roubados dados, especialista questiona resiliência e mecanismos de contingência"
+  ],
+  [
+   "2026-12-21",
+   "Ciberataque à Caixa Geral de Depósitos: o que podem fazer as empresas"
+  ],
+  [
+   "2026-12-21",
+   "Ciberataque à Caixa Geral de Depósitos: quais são os verdadeiros riscos?"
+  ],
+  [
+   "2026-12-21",
+   "Ciberataque: os dados dos clientes da Caixa Geral de Depósitos estão em risco?"
+  ],
+  [
+   "2026-12-21",
+   "Iniciativa critica demora da CGD a admitir ciberataque e defende que clientes merecem \"mais do que um comunicado\""
+  ],
+  [
+   "2026-12-21",
+   "Inimigo Público: Ciberataque à CGD foi feito num computador na cela pelo assaltante do Novo Banco"
+  ],
+  [
+   "2026-12-21",
+   "Millennium BCP descarta possibilidade de ciberataque após restrições de serviços esta manhã"
+  ],
+  [
+   "2026-12-21",
+   "É cliente da CGD? O que deve fazer depois do ciberataque que atingiu o Banco?"
+  ],
+  [
+   "2026-12-22",
+   "\"Muitos anos de desinvestimento\". Portugal \"não está preparado\" para ciberataque coordenado"
+  ],
+  [
+   "2026-12-22",
+   "CGD vítima de ciberataque numa vaga \"sem precedentes\". Leia aqui o JE Diário"
+  ],
+  [
+   "2026-12-22",
+   "Ciberataque na CGD: \"Estamos perante técnicas mais sofisticadas que atingem os objetivos rapidamente\""
+  ],
+  [
+   "2026-12-22",
+   "Ciberataque na CGD: incidentes comunicados pelos bancos duplicaram este ano"
+  ],
+  [
+   "2026-12-22",
+   "Ciberataque à CGD. Podemos confiar nos nossos bancos? | Podcast"
+  ],
+  [
+   "2026-12-22",
+   "Ciberataque à CGD: a gestão da crise mediática começa nos clientes"
+  ],
+  [
+   "2026-12-23",
+   "Ciberataques deixam supermercados australianos sem produtos: em Portugal, distribuição tem planos para operar offline"
+  ],
+  [
+   "2026-12-23",
+   "Houve um ciberataque por dia a bancos em Portugal em Dezembro"
+  ]
+ ]
+}

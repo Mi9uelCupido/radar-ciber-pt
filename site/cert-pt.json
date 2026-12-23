@@ -1,0 +1,22 @@
+{
+  "titulo": "Incidentes registados pelo CERT.PT",
+  "fonte": "CNCS, Relatório Cibersegurança em Portugal – Riscos & Conflitos, 6.ª edição (setembro de 2025), Figura 4",
+  "nota": "Conta incidentes tratados pelo CERT.PT, não notícias. Valores sem fontes automáticas. Em 2024 o CERT.PT registou 11.163 incidentes contando fontes automáticas, mas o CNCS atribui o salto a melhor deteção e não a mais ataques.",
+  "relatorio_ano": 2025,
+  "serie": {
+    "2016": 413,
+    "2017": 501,
+    "2018": 599,
+    "2019": 754,
+    "2020": 1418,
+    "2021": 1781,
+    "2022": 2023,
+    "2023": 2025,
+    "2024": 2758
+  },
+  "origem": {
+    "2016": "relatorio", "2017": "relatorio", "2018": "relatorio", "2019": "relatorio",
+    "2020": "relatorio", "2021": "relatorio", "2022": "relatorio", "2023": "relatorio",
+    "2024": "relatorio"
+  }
+}
