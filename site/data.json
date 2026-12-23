@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T22:28Z",
+ "generated": "2026-12-23T22:33Z",
  "events": [
   {
    "date": "2026-12-23",
@@ -18,6 +18,15 @@
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSElSaHVxd0dhdXNVM3BRa1lBRnpQd1p2Q0djeC01WWM5NHotRmVzLWVFZmt4MXZvN2RUaGNKa1Vxa1hCZ2o1RGd4bFdlWmxYbG1aRXBPYmtGdTNKX0RNM1U0LUVCS195a2VzZTJDdVpycXJ2RGxLUHhfOE1jdHZuU2pOakRiZ0VkTE12amYzUERValRLajFCNGtFWGZxT2hzWmxjSjlTcDBLSlJwcktzZEJ3?oc=5",
    "g": "d01ef05f",
    "gd": "2026-12-21"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "noticia",
+   "title": "Plataforma de clientes da Endesa indisponível após ciberataque em fornecedor",
+   "source": "TSF",
+   "url": "https://www.tsf.pt/economia/artigo/plataforma-de-clientes-da-endesa-indisponivel-apos-ciberataque-em-fornecedor/18162157",
+   "g": "dbcce2fc",
+   "gd": "2026-12-20"
   },
   {
    "date": "2026-12-23",
@@ -202,6 +211,24 @@
   {
    "date": "2026-12-22",
    "kind": "noticia",
+   "title": "País em modo de alerta por temer novos ciberataques",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/nacional/artigo/pais-em-modo-de-alerta-por-temer-novos-ciberataques/18161873",
+   "g": "d6af4064",
+   "gd": "2026-12-22"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "noticia",
+   "title": "Património dos clientes da Caixa \"não foi afetado\" por ciberataque",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/nacional/artigo/patrimonio-dos-clientes-da-caixa-nao-foi-afetado-garante-o-banco-publico/18161678",
+   "g": "dbcce2fc",
+   "gd": "2026-12-20"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "noticia",
    "title": "Governo ativa Gabinete de Crise em \"modo alerta\" após ciberataques",
    "source": "SÁBADO",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOblFlWUlLWHNvVUlqYmlBSzZXT0dORExHS01kV0VlNWM1aDZMMWlYdW1aemNUYnZCUW1KQWxrczM5czluOWhHbzRrUHJkbWlwcFhFTUpvbnV2cmF4T1V3aTF4OXlyXzBvVVBZcG9QVUFXSFVici0yTExJdUQ3cjljdWE2VkRxNHdweHpQZUFrX25DM0VxSS14TGRQbUN0Sm5UZkhNVWtB0gGgAUFVX3lxTFBIQ3Z3dDFFVm15RUF4anJ5ZWk4M29NWmRVVGpUWklZVnlDSldtakhRLXl1aWdIMzA4cE1UemJWQmF4WGktVVVGSGhNZ193RUplaDlRbHlHSzNkSF80NjdocGdFVG9MSXNRNjlmMjROc3NCQjVVRXdnNmlBUmpyTFh1bEdXVVNRM3lRa2pubEJoQzBqUEtZZFBOVTZNLVFrUno?oc=5",
@@ -241,6 +268,15 @@
    "title": "Ciberataques: Portugal ativa Gabinete de Crise no Modo de Alerta",
    "source": "Renascença",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYS1adVI1MXRaZGhGaFhweFVVeHhCQkY0Z3RoelVseWpxZWlSYUNGNlcyU1ROOVJNZ2piSHNiZzRrbERnX0lQdlBzVzlCTmk2b1VWd2g5Y205QjlsQnJMYUVwbTM3VWZnY1c3Q2xHa0gxT0U1QVFPalFzSVJZVkFlVDBGLWlSYWh3VHNlODlHd0FFWEJGZnZFdDFVTFVpREFZSmlHV3FDdmNrRzY3V3pTOVhMbk53bGhp0gG4AUFVX3lxTFBhLVp1UjUxdFpkaEZoWHB4VVV4eEJCRjRndGh6VWx5anFlaVJhQ0Y2VzJTVE45Uk1namJIc2JnNGtsRGdfSVB2UHNXOUJOaTZvVVZ3aDljbTlCOWxCckxhRXBtMzdVZmdjVzdDbEdrSDFPRTVBUU9qUXNJUllWQWVUMEYtaVJhaHdUc2U4OUd3QUVYQkZmdkV0MVVMVWlEQVlKaUdXcUN2Y2tHNjdXelM5WExuTndsaGk?oc=5",
+   "g": "dbcce2fc",
+   "gd": "2026-12-20"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "noticia",
+   "title": "Ciberataque: clientes da CGD podem pedir declaração para justificar falta de pagamentos",
+   "source": "TSF",
+   "url": "https://www.tsf.pt/economia/artigo/clientes-da-cgd-podem-pedir-declaracao-para-justificar-falta-de-pagamentos/18161650",
    "g": "dbcce2fc",
    "gd": "2026-12-20"
   },
@@ -15697,82 +15733,82 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-23T22:28Z"
+   "ultimo_ok": "2026-12-23T22:33Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-23T22:28Z"
+   "ultimo_ok": "2026-12-23T22:33Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-23T22:28Z"
+   "ultimo_ok": "2026-12-23T22:33Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-23T22:28Z"
+   "ultimo_ok": "2026-12-23T22:33Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-23T22:28Z"
+   "ultimo_ok": "2026-12-23T22:33Z"
   },
   "Jornal de Negócios": {
-   "ok": true,
-   "n": 20,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2026-12-23T22:28Z"
   },
   "SÁBADO": {
-   "ok": true,
-   "n": 20,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2026-12-23T22:28Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-23T22:28Z"
+   "ultimo_ok": "2026-12-23T22:33Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-23T22:28Z"
+   "ultimo_ok": "2026-12-23T22:33Z"
   },
   "Diário de Notícias": {
    "ok": true,
    "n": 163,
-   "ultimo_ok": "2026-12-23T22:28Z"
+   "ultimo_ok": "2026-12-23T22:33Z"
   },
   "Jornal de Notícias": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": ""
+   "ok": true,
+   "n": 268,
+   "ultimo_ok": "2026-12-23T22:33Z"
   },
   "TSF": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": ""
+   "ok": true,
+   "n": 112,
+   "ultimo_ok": "2026-12-23T22:33Z"
   },
   "Expresso": {
    "ok": true,
    "n": 198,
-   "ultimo_ok": "2026-12-23T22:28Z"
+   "ultimo_ok": "2026-12-23T22:33Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-23T22:28Z"
+   "ultimo_ok": "2026-12-23T22:33Z"
   },
   "Público": {
    "ok": true,
    "n": 196,
-   "ultimo_ok": "2026-12-23T22:28Z"
+   "ultimo_ok": "2026-12-23T22:33Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 102,
-   "ultimo_ok": "2026-12-23T22:28Z"
+   "ultimo_ok": "2026-12-23T22:33Z"
   }
  }
 }
