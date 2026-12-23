@@ -42,15 +42,15 @@ button{font:inherit;color:inherit}
 .grid{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}
 .dow{color:var(--mut);font-size:.72rem;text-align:center;padding-bottom:.2rem;text-transform:uppercase}
 .day{position:relative;min-height:78px;border-radius:8px;border:1px solid var(--line);background:var(--panel);padding:.35rem .45rem;text-align:left;overflow:hidden;cursor:default}
-.day .n{font-size:.78rem;color:var(--mut)}
+.day .n{font-size:1.05rem;font-weight:500;color:var(--mut);line-height:1}
 .day.blank{visibility:hidden}
 .day.has{cursor:pointer}
 .day.l1{background:color-mix(in srgb,var(--c-ataque) 14%,var(--panel))}
 .day.l2{background:color-mix(in srgb,var(--c-ataque) 30%,var(--panel))}
 .day.l3{background:color-mix(in srgb,var(--c-ataque) 50%,var(--panel))}
 .day.l4{background:color-mix(in srgb,var(--c-ataque) 72%,var(--panel))}
-.day.has .n{color:var(--fg);font-weight:600}
-.day .cnt{position:absolute;right:.45rem;top:.3rem;font-size:.72rem;font-weight:700}
+.day.has .n{color:var(--fg);font-weight:700}
+.day .cnt{position:absolute;right:.4rem;bottom:.35rem;min-width:1.55rem;height:1.55rem;padding:0 .35rem;border-radius:999px;background:var(--fg);color:var(--bg);display:grid;place-items:center;font-size:.78rem;font-weight:800}
 .day .dots{position:absolute;left:.45rem;bottom:.4rem;display:flex;gap:3px}
 .dots i{width:.5rem;height:.5rem;border-radius:50%}
 .day.today-c{outline:2px solid var(--acc);outline-offset:-2px}
@@ -67,7 +67,7 @@ button{font:inherit;color:inherit}
 .tag{display:inline-block;font-size:.68rem;font-weight:700;color:#fff;background:var(--tc);border-radius:4px;padding:0 .4rem;margin-right:.4rem}
 .src{color:var(--mut);font-size:.78rem}
 .note{color:var(--mut);font-size:.78rem;margin-top:1.6rem;max-width:80ch}
-@media (max-width:640px){.day{min-height:54px}.day .cnt{font-size:.65rem}.mo:not(.cur) small{display:none}}
+@media (max-width:640px){.day{min-height:54px}.day .n{font-size:.9rem}.day .cnt{min-width:1.3rem;height:1.3rem;font-size:.68rem;right:.25rem;bottom:.25rem}.day .dots{display:none}.mo:not(.cur) small{display:none}}
 </style>
 </head>
 <body><main>
@@ -92,7 +92,7 @@ button{font:inherit;color:inherit}
 
 <h2>Calendário</h2>
 <div class="grid" id="g"></div>
-<div class="legend"><span>menos</span><span class="sc" id="sc"></span><span>mais registos</span><span>· contorno verde = hoje</span></div>
+<div class="legend"><span>menos</span><span class="sc" id="sc"></span><span>mais registos</span><span>· <b>círculo = nº de registos</b> · contorno verde = hoje</span></div>
 
 <div id="det" hidden></div>
 
@@ -167,6 +167,7 @@ function renderGrid(){
   for(let d=1;d<=n;d++){
     const k=y+'-'+pad(m+1)+'-'+pad(d),ev=by[k]||[];
     const b=el('button','day'+(ev.length?' has l'+level(ev.length):'')+(k===tk?' today-c':'')+(k>tk?' fut':'')+(k===sel?' sel':''));
+    b.setAttribute('aria-label','dia '+d+(ev.length?', '+ev.length+(ev.length>1?' registos':' registo'):', sem registos'));
     b.append(el('span','n',d));
     if(ev.length){
       b.append(el('span','cnt',ev.length));
