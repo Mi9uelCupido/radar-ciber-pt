@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T21:16Z",
+ "generated": "2026-12-23T21:25Z",
  "events": [
   {
    "date": "2026-12-23",
@@ -31,6 +31,33 @@
   {
    "date": "2026-12-23",
    "kind": "noticia",
+   "title": "Endesa volta a ser alvo de ciberataque e deixa plataforma de apoio ao cliente indisponível",
+   "source": "SIC Notícias",
+   "url": "https://sicnoticias.pt/pais/2026-12-23-endesa-volta-a-ser-alvo-de-ciberataque-e-deixa-plataforma-de-apoio-ao-cliente-indisponivel-4eb4ec32",
+   "g": "27202d07",
+   "gd": "2026-12-23"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "noticia",
+   "title": "Endesa bloqueou plataforma digital para clientes após incidente de cibersegurança, mas diz não ter indícios de acesso indevido a dados",
+   "source": "Expresso",
+   "url": "https://expresso.pt/economia/economia_energia/2026-12-23-endesa-bloqueou-plataforma-digital-para-clientes-apos-incidente-de-ciberseguranca-mas-diz-nao-ter-indicios-de-acesso-indevido-a-dados-7f391967",
+   "g": "899b5c15",
+   "gd": "2026-12-23"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "noticia",
+   "title": "Endesa alvo de ciberataque. Dados pessoais não foram acedidos, diz empresa",
+   "source": "Jornal de Negócios",
+   "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/endesa-alvo-de-ciberataque-dados-pessoais-nao-foram-acedidos-diz-empresa",
+   "g": "82e3a223",
+   "gd": "2026-12-22"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "noticia",
    "title": "Ciberataque à Dominios.pt expõe dados pessoais de clientes",
    "source": "SAPO",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcWx3REtlenBGUURFcUtqTVdBZXFOM0FhNEphZHRXWmJGdjVjcm13Nnc1ZGQ5RmVQaENQaGszNGo5c1l3OVBEalBrT0ZMY1I3LU55Si1HUHEzWGVXNklhNFlJQzZGS1pUalZwUFI4ZVlyVkVKaTZZelNXS3NyWC1QNkM2b3VHb1RjNXVYdVZLSWlGeDBFeU93enRMbjJKYWZMQTNIMnkzZmwxZw?oc=5",
@@ -43,6 +70,15 @@
    "title": "Ciberataque à CGD: serviços ao balcão recuperados, operações digitais ainda por normalizar",
    "source": "SIC Notícias",
    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdEVPclhNNkZwYzJrUjEwclJPZlY3OXpLV3M3ZGJBMFczR1RWY2dZMmppbE4xY0tEOFk4LWFiSXJDNDNzUWVvbW9ET1hhWFUzLU13STZ2bHVhbFBoeXVzX2kwUjRkNVB2VUdJUEN6Ql84eTNfN0h2dkJvUERhNUZ1MVJmY1NrRzFVeWxxUnNIUUF3TnF0LUdMUjF5NFVZVlBFUnRNR2dPU2xZeGxHZFBjSmFaTDlpczVzbk40WnhFSUE4aHU3anRDRS15S2phZWVOdUlHVlBrWjhFc0kxUHpSaVdZMUtGbTA?oc=5",
+   "g": "dbcce2fc",
+   "gd": "2026-12-20"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "noticia",
+   "title": "Ciberataque à CGD: serviços ao balcão normalizados, operações digitais ainda não foram retomadas",
+   "source": "SIC Notícias",
+   "url": "https://sicnoticias.pt/economia/2026-12-23-video-ciberataque-a-cgd-servicos-ao-balcao-normalizados-operacoes-digitais-ainda-nao-foram-retomadas-749a1f79",
    "g": "dbcce2fc",
    "gd": "2026-12-20"
   },
@@ -157,6 +193,15 @@
   {
    "date": "2026-12-22",
    "kind": "noticia",
+   "title": "Portugal ativa Gabinete de Crise perante escalada de ciberataques",
+   "source": "SIC Notícias",
+   "url": "https://sicnoticias.pt/pais/2026-12-22-portugal-ativa-gabinete-de-crise-perante-escalada-de-ciberataques-7d180b04",
+   "g": "dbcce2fc",
+   "gd": "2026-12-20"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "noticia",
    "title": "Portugal ativa Gabinete de Crise em modo de alerta perante escalada de ciberataques",
    "source": "SIC Notícias",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOWxOU1Fzc2p2TW1lWHdTVG9BVTAyZm1XVUc1RmR0elg3aUQ2WnJEcVJZZm82TmgzNUdJRjVJeTBhSk9ldDJJQ0Q3eVlVa1N1V2t1cFE1MzdyUVNmWXJEYXIxRjFBdHVFbHhsSmZ5QV9Da2JERzViMTJsWDhQSkVMaG1SSHJDY2RLMWNSVmVScExqWXNnVkdTVjdSVW9XdnAxbkRQaHhqcHdpVDUxbGptRDhpYw?oc=5",
@@ -238,6 +283,15 @@
   {
    "date": "2026-12-22",
    "kind": "noticia",
+   "title": "Ciberataque à Caixa Geral de Depósitos ameaça pagamento de ordenados em dezembro",
+   "source": "SIC Notícias",
+   "url": "https://sicnoticias.pt/pais/2026-12-22-ciberataque-a-caixa-geral-de-depositos-ameaca-pagamento-de-ordenados-em-dezembro-098644f1",
+   "g": "dbcce2fc",
+   "gd": "2026-12-20"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "noticia",
    "title": "Ciberataque à CGD: Mais do que perceber se foram roubados dados, especialista questiona resiliência e mecanismos de contingência",
    "source": "Tek Notícias",
    "url": "https://tek.sapo.pt/noticias/computadores/artigos/ciberataque-a-cgd-mais-do-que-perceber-se-foram-roubados-dados-especialista-questiona-resiliencia-e-mecanismos-de-contingencia/",
@@ -283,6 +337,15 @@
   {
    "date": "2026-12-22",
    "kind": "noticia",
+   "title": "CGD garante que processamento e pagamento de salários estão assegurados apesar do ciberataque",
+   "source": "Expresso",
+   "url": "https://expresso.pt/economia/sistema-bancario/2026-12-22-cgd-garante-que-processamento-e-pagamento-de-salarios-estao-assegurados-apesar-do-ciberataque-b9313647",
+   "g": "dbcce2fc",
+   "gd": "2026-12-20"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "noticia",
    "title": "CGD garante que património de clientes não foi afetado por ciberataque",
    "source": "LUSA",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeU9Uald6eXM2bWxxc2poekZydUJPRTljeVJXQ3FtVjFQOU5wMmdVWV8yNklqaW5Xcl8xS2lGdzEzTEkyQmtaa3pQcTIwLU55MXdoX1RXbnNWUGtxbmxpRndqWkNiajRsVENDVWVhVldaNmxtWHRJTVltS2xmWnVUR1EwcTdmMHRqYWpiZGtpY2E0S1JmQlM5b1pfNU1Yd0NTSE50dUFyVjMyMkFybWg0RkxFWll3SU82?oc=5",
@@ -322,6 +385,24 @@
    "title": "Após ciberataque à CGD. Conselho Superior de Segurança do Ciberespaço aborda \"momento muito perigoso\"",
    "source": "RTP",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQV25BZjdLd3hXaUw0N091ODYxakNXckpzOWNHTkFPVEw3SndKQzRiMGY3WmY2MUdteFNHdzFEdHlJUHpoRzRwcmpOdkxWSFpCZ183YVJWUmZQeks2NExaeGwwZWd2V3d1Zld1VHlRMVRrVnJQYVpEQUFkSWNtQ1piUFlNTUU1bU55M08yUUkwRDY0VVJBSGlnTnpvQlBWMzdkNHRjRTc3b0FraFdQV2tmVVdhV1hLc1BBT1QwbzI0Mzk4UnpVR1JtRlJWekt0QTNQV00yazdZMA?oc=5",
+   "g": "dbcce2fc",
+   "gd": "2026-12-20"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "noticia",
+   "title": "Alargado prazo de pagamentos ao fisco após ataque informático à CGD",
+   "source": "SIC Notícias",
+   "url": "https://sicnoticias.pt/economia/2026-12-22-alargado-prazo-de-pagamentos-ao-fisco-apos-ataque-informatico-a-cgd-f45eddf2",
+   "g": "dbcce2fc",
+   "gd": "2026-12-20"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "noticia",
+   "title": "Adiado prazo de pagamentos ao fisco até 24 de Dezembro após ataque informático à CGD",
+   "source": "Público",
+   "url": "https://www.publico.pt/2026/12/22/economia/noticia/adiado-prazo-pagamentos-fisco-ate-24-dezembro-apos-ataque-informatico-cgd-2199179",
    "g": "dbcce2fc",
    "gd": "2026-12-20"
   },
@@ -677,6 +758,15 @@
    "gd": "2026-12-20"
   },
   {
+   "date": "2026-12-21",
+   "kind": "noticia",
+   "title": "\"São muitos dias para um grupo de atacantes estar dentro de uma organização\". O que pode estar em causa no ciberataque à Caixa Geral de Depósitos",
+   "source": "CNN Portugal",
+   "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQUEg3OWFFeWx2VWlGR2VhM29QUVJBS2k2SmN4cjhnOVZNSE5URlhoRHEwUlI0Zl92aHJBQTZ1cGxsUVd4dWFjc1ZPRVR6WHItd0FndjdEa1gzMi1NWmJsYlFaWFVEZWJvTHY0VjhjdDFwMnVYQnQ2cHJLc052bFZCdlFxY2FFaHhFMXVlanl3djlEWnhKTkNTX1h5RnBwMVBCczJxZU96TlFzTUhtSHBFd2ZXUFdEMVZtUHdCVFpuZFhxUlcxQXZ5LXBNQTZSbUVoa0I0NHNMSVdTMGc4R2tCYkZzR2diVFZ6NFBZc2pjOGFROEZhcXM2LWRheFc5czBnLWF2a2lZOGhrSzBqNGVmTU1BQmxoOTFPQVdDcWJReWdJNlM4bDV4MQ?oc=5",
+   "g": "dbcce2fc",
+   "gd": "2026-12-20"
+  },
+  {
    "date": "2026-12-20",
    "kind": "noticia",
    "title": "Site do Serviço de Proteção Civil dos Açores restabelecido após ataque informático",
@@ -844,7 +934,8 @@
    "title": "Alegada vítima de ransomware (setor: insurance) reivindicada por N0n",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "1e1e6d7c",
+   "rid": "RmlkZWxpZGFkZUBOMG4",
+   "g": "ca5fb983",
    "gd": "2026-12-16"
   },
   {
@@ -916,7 +1007,8 @@
    "title": "Alegada vítima de ransomware (setor: N/A) reivindicada por qilin",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "29d69a6f",
+   "rid": "R3J1cG8gLSBKUkNAcWlsaW4",
+   "g": "edb3735e",
    "gd": "2026-12-14"
   },
   {
@@ -1240,7 +1332,8 @@
    "title": "Alegada vítima de ransomware (setor: thebest3c.pt The Best 3C, Unipessoal Lda (NIF 514252910, reg) reivindicada por thegentlemen",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "a733e772",
+   "rid": "VGhlIEJlc3QgM0NAdGhlZ2VudGxlbWVu",
+   "g": "cbc8cb25",
    "gd": "2026-12-04"
   },
   {
@@ -1339,7 +1432,8 @@
    "title": "Alegada vítima de ransomware (setor: Transportation, Logistics, Supply Chain and Storage Stolen d) reivindicada por Booba Project",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "5cf5a074",
+   "rid": "Qm90ZWxobyAmIFJvZHJpZ3Vlc0BCb29iYSBQcm9qZWN0",
+   "g": "55ed5a37",
    "gd": "2026-11-17"
   },
   {
@@ -1348,7 +1442,8 @@
    "title": "Alegada vítima de ransomware (setor: N/A) reivindicada por qilin",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "1bddfd72",
+   "rid": "U3lzdGVtcyA0UFRAcWlsaW4",
+   "g": "fcf2e4dc",
    "gd": "2026-11-16"
   },
   {
@@ -1519,7 +1614,8 @@
    "title": "Alegada vítima de ransomware (setor: N/A) reivindicada por qilin",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "abe3bc05",
+   "rid": "Si4gSi4gTG91cm8gUGVyZWlyYUBxaWxpbg",
+   "g": "bfef5184",
    "gd": "2026-11-07"
   },
   {
@@ -1618,7 +1714,8 @@
    "title": "Alegada vítima de ransomware (setor: engineering design and installations) reivindicada por N0n",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "d8c33807",
+   "rid": "R1BJQyBQcm9qZWN0b3MgQ29uIEluc3RhbGFjb2VzIExkYUBOMG4",
+   "g": "786351c5",
    "gd": "2026-10-21"
   },
   {
@@ -1636,7 +1733,8 @@
    "title": "Alegada vítima de ransomware (setor: N/A) reivindicada por qilin",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "3403766c",
+   "rid": "Q1JFRElOQHFpbGlu",
+   "g": "715a9778",
    "gd": "2026-10-19"
   },
   {
@@ -1717,7 +1815,8 @@
    "title": "Alegada vítima de ransomware (setor: defencebit.com zoominfo.com/c/defencebit/532842616 DefenceBi) reivindicada por thegentlemen",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "2de8ee40",
+   "rid": "RGVmZW5jZWJpdEB0aGVnZW50bGVtZW4",
+   "g": "0d17a515",
    "gd": "2026-09-29"
   },
   {
@@ -1726,7 +1825,8 @@
    "title": "Alegada vítima de ransomware (setor: grupoligue-se.pt Ligue-se Grupo is a Portuguese IT and busin) reivindicada por thegentlemen",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "2bfda81b",
+   "rid": "TGlndWUgc2UgR3J1cG9AdGhlZ2VudGxlbWVu",
+   "g": "0fe9d30c",
    "gd": "2026-09-24"
   },
   {
@@ -1735,7 +1835,8 @@
    "title": "Alegada vítima de ransomware (setor: Tomix – Indústria de Equipamentos Agrícolas e Industriais, L) reivindicada por spacebears",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "e0e49c68",
+   "rid": "VG9taXggLyBHcnVwbyBKT1BFUkBzcGFjZWJlYXJz",
+   "g": "0ec4d1d9",
    "gd": "2026-09-23"
   },
   {
@@ -1744,7 +1845,8 @@
    "title": "Alegada vítima de ransomware (setor: brancoptica.pt Brancóptica, Lda is a family-owned optical re) reivindicada por thegentlemen",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "64fe7687",
+   "rid": "QnJhbmNvcHRpY2FAdGhlZ2VudGxlbWVu",
+   "g": "34d323a4",
    "gd": "2026-09-21"
   },
   {
@@ -1771,7 +1873,8 @@
    "title": "Alegada vítima de ransomware (setor: Established in 1994, the company has more than three decades) reivindicada por safepay",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "ec2473df",
+   "rid": "aGJwcm8ucHRAc2FmZXBheQ",
+   "g": "1fcaf86d",
    "gd": "2026-09-08"
   },
   {
@@ -1780,7 +1883,8 @@
    "title": "Alegada vítima de ransomware (setor: chip7.pt zoominfo.com/c/chip7/507351948 We have downloaded y) reivindicada por thegentlemen",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "690bb8a8",
+   "rid": "Q2hpcDdAdGhlZ2VudGxlbWVu",
+   "g": "98ec4d0f",
    "gd": "2026-09-07"
   },
   {
@@ -1789,7 +1893,8 @@
    "title": "Alegada vítima de ransomware (setor: The Direção-Geral de Estatísticas da Educação e Ciência (DGE) reivindicada por Panzer",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "3d59ef0a",
+   "rid": "RGlyZWN0b3JhdGUtR2VuZXJhbCBmb3IgRWR1Y2F0aW9uQFBhbnplcg",
+   "g": "c091b7af",
    "gd": "2026-08-28"
   },
   {
@@ -1798,7 +1903,8 @@
    "title": "Alegada vítima de ransomware (setor: Sinarmas Cepsa Pte. Ltd. is a joint venture between Cepsa an) reivindicada por blackwater",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "56a8b1a8",
+   "rid": "d3d3LnB0ZXNtLmNvbUBibGFja3dhdGVy",
+   "g": "333432c4",
    "gd": "2026-08-24"
   },
   {
@@ -1807,7 +1913,8 @@
    "title": "Alegada vítima de ransomware (setor: The Itaguaí Construções Navais S.A. known as ICN, is a Brazi) reivindicada por lockbit5",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "a9bca0c3",
+   "rid": "aWNuYXZhaXMuY29tQGxvY2tiaXQ1",
+   "g": "15b1e329",
    "gd": "2026-08-22"
   },
   {
@@ -1906,7 +2013,8 @@
    "title": "Alegada vítima de ransomware (setor: +351 262187684 , CreateInfor is a company that operates in t) reivindicada por m3rx",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "1fb620c5",
+   "rid": "Y3JlYXRlaW5mb3IucHRAbTNyeA",
+   "g": "d0ff3d29",
    "gd": "2026-07-26"
   },
   {
@@ -1933,7 +2041,8 @@
    "title": "Alegada vítima de ransomware (setor: ***.pt zoominfo.com/c/guerreiros-seguros/483718773 GUERREIRO) reivindicada por thegentlemen",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "fb392cf7",
+   "rid": "R1VFUlJFSVJPUyBzZWd1cm9zQHRoZWdlbnRsZW1lbg",
+   "g": "8671d004",
    "gd": "2026-07-23"
   },
   {
@@ -1942,7 +2051,8 @@
    "title": "Alegada vítima de ransomware (setor: Tèrra Aventura is a free, app-based outdoor treasure hunt in) reivindicada por nova",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "98e80f73",
+   "rid": "VMOocnJhIEF2ZW50dXJhQG5vdmE",
+   "g": "6c983b50",
    "gd": "2026-07-21"
   },
   {
@@ -1951,7 +2061,8 @@
    "title": "Alegada vítima de ransomware (setor: ***.pt zoominfo.com/c/sirl/372746430 Portuguese manufacturin) reivindicada por thegentlemen",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "7fcd4f3a",
+   "rid": "U2lybEB0aGVnZW50bGVtZW4",
+   "g": "c6f68224",
    "gd": "2026-07-20"
   },
   {
@@ -1969,7 +2080,8 @@
    "title": "Alegada vítima de ransomware (setor: ***.pt zoominfo.com/c/metro-mondego-sa/430685182 public tran) reivindicada por thegentlemen",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "81ff8010",
+   "rid": "TWV0cm8gTW9uZGVnb0B0aGVnZW50bGVtZW4",
+   "g": "ff7c2f6b",
    "gd": "2026-07-16"
   },
   {
@@ -1996,7 +2108,8 @@
    "title": "Alegada vítima de ransomware (setor: gemese.ptFounded in 1997, Milenia – Informática e Serviços, ) reivindicada por arcusmedia",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "15079ed6",
+   "rid": "Z2VtZXNlLnB0QGFyY3VzbWVkaWE",
+   "g": "9aa5ff0e",
    "gd": "2026-07-13"
   },
   {
@@ -2005,7 +2118,8 @@
    "title": "Alegada vítima de ransomware (setor: N/A) reivindicada por qilin",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "8e550e8f",
+   "rid": "Q2VudHJvIENpZW50w61maWNvIGUgQ3VsdHVyYWwgZGUgTWFjYXVAcWlsaW4",
+   "g": "03b9fb30",
    "gd": "2026-07-13"
   },
   {
@@ -2014,7 +2128,8 @@
    "title": "Alegada vítima de ransomware (setor: [AI generated] N/A) reivindicada por Deadlock",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "1ed92684",
+   "rid": "QW5pZGFwb3J0IC0gSW52ZXN0aW1lbnRvcyBJbW9iaWxpw6FyaW9zIExkYS4sIExpc2JvbiwgUG9ydHVnYWxARGVhZGxvY2s",
+   "g": "6fa67690",
    "gd": "2026-07-10"
   },
   {
@@ -2023,7 +2138,8 @@
    "title": "Alegada vítima de ransomware (setor: ***.com Aveiro Constructors Limited is a Canadian general co) reivindicada por thegentlemen",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "8be178d5",
+   "rid": "QXZlaXJvIENvbnN0cnVjdG9ycyBMaW1pdGVkQHRoZWdlbnRsZW1lbg",
+   "g": "c1ad874c",
    "gd": "2026-07-10"
   },
   {
@@ -2032,7 +2148,8 @@
    "title": "Alegada vítima de ransomware (setor: Grupo Starfoods is a Portuguese restaurant group founded in ) reivindicada por Majinahanashi",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "7edc6599",
+   "rid": "R1JVUE8gU1RBUkZPT0RTQE1hamluYWhhbmFzaGk",
+   "g": "65dd7d3e",
    "gd": "2026-07-06"
   },
   {
@@ -2041,7 +2158,8 @@
    "title": "Alegada vítima de ransomware (setor: N/A) reivindicada por qilin",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "f3e5b4a7",
+   "rid": "U2lzaW50QHFpbGlu",
+   "g": "27758960",
    "gd": "2026-07-03"
   },
   {
@@ -2050,7 +2168,8 @@
    "title": "Alegada vítima de ransomware (setor: LP Group, founded in 2006, has already completed approximate) reivindicada por nova",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "602e4366",
+   "rid": "bHBncm91cC5wdEBub3Zh",
+   "g": "b4b3fefd",
    "gd": "2026-06-24"
   },
   {
@@ -2059,7 +2178,8 @@
    "title": "Alegada vítima de ransomware (setor: N/A) reivindicada por qilin",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "8f5d6bca",
+   "rid": "TWlzZXJpY8OzcmRpYSBkZSBTYW50byBUaXJzb0BxaWxpbg",
+   "g": "e856248b",
    "gd": "2026-06-16"
   },
   {
@@ -2095,7 +2215,8 @@
    "title": "Alegada vítima de ransomware (setor: N/A) reivindicada por qilin",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "a6994640",
+   "rid": "TUVJU0EgLSBTaW5lc0BxaWxpbg",
+   "g": "1933051c",
    "gd": "2026-06-03"
   },
   {
@@ -2104,7 +2225,8 @@
    "title": "Alegada vítima de ransomware (setor: ***.pt ***.com/c/soja-de-portugal/458493209 \n\n491GB leaked f) reivindicada por thegentlemen",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "5ff01e8d",
+   "rid": "U29qYSBkZSBQb3J0dWdhbEB0aGVnZW50bGVtZW4",
+   "g": "f415bd79",
    "gd": "2026-06-03"
   },
   {
@@ -2113,7 +2235,8 @@
    "title": "Alegada vítima de ransomware (setor: CONDURIL: WHAT THE COMPANY THAT BUILDS EVERYTHING IS BUILDIN) reivindicada por settra",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "205321e4",
+   "rid": "Y29uZHVyaWwucHRAc2V0dHJh",
+   "g": "4ac37777",
    "gd": "2026-06-02"
   },
   {
@@ -2131,7 +2254,8 @@
    "title": "Alegada vítima de ransomware (setor: ***.pt ***.com/c/m-rocha--j-serra-lda/541302825 M. Rocha & J) reivindicada por thegentlemen",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "f522c4ec",
+   "rid": "TSBSb2NoYSBKIFNlcnJhIExkYUB0aGVnZW50bGVtZW4",
+   "g": "862c0865",
    "gd": "2026-06-01"
   },
   {
@@ -2212,7 +2336,8 @@
    "title": "Alegada vítima de ransomware (setor: Appears to be a Portuguese company connected to the Douro re) reivindicada por safepay",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "bd804a03",
+   "rid": "bWFpYWRvdXJvLnB0QHNhZmVwYXk",
+   "g": "37aaae92",
    "gd": "2026-05-04"
   },
   {
@@ -2302,7 +2427,18 @@
    "title": "Alegada vítima de ransomware (setor: setor n/d) reivindicada por qilin",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "27172af4",
+   "rid": "U2Fjb3JAcWlsaW4",
+   "g": "da2180ac",
+   "gd": "2026-03-26"
+  },
+  {
+   "date": "2026-03-26",
+   "kind": "ransomware",
+   "title": "Alegada vítima de ransomware (setor: setor n/d) reivindicada por qilin",
+   "source": "ransomware.live",
+   "url": "https://www.ransomware.live/",
+   "rid": "QXJuYXVkQHFpbGlu",
+   "g": "1c872dfc",
    "gd": "2026-03-26"
   },
   {
@@ -2311,7 +2447,8 @@
    "title": "Alegada vítima de ransomware (setor: microchem.pt zoominfo.com/c/microchem/480964446 Microchem - ) reivindicada por thegentlemen",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "9327d032",
+   "rid": "TWljcm9DaGVtQHRoZWdlbnRsZW1lbg",
+   "g": "ed3779c9",
    "gd": "2026-03-19"
   },
   {
@@ -2320,7 +2457,8 @@
    "title": "Alegada vítima de ransomware (setor: Is a major Portuguese producer of forestry, pulp, paper, tis) reivindicada por safepay",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "719f61cb",
+   "rid": "dGhlbmF2aWdhdG9yY29tcGFueS5jb21Ac2FmZXBheQ",
+   "g": "1b359974",
    "gd": "2026-03-17"
   },
   {
@@ -2329,7 +2467,8 @@
    "title": "Alegada vítima de ransomware (setor: Tal como o nosso vidro, somos transparentes, seguros e resis) reivindicada por lockbit5",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "0f2b6096",
+   "rid": "dml0cm9wb3IucHRAbG9ja2JpdDU",
+   "g": "bd1fcf21",
    "gd": "2026-03-11"
   },
   {
@@ -2347,7 +2486,8 @@
    "title": "Alegada vítima de ransomware (setor: museudocaramulo.pt zoominfo.com/c/museu-do-caramulo/54703245) reivindicada por thegentlemen",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "57f402d8",
+   "rid": "TXVzZXUgZG8gQ2FyYW11bG9AdGhlZ2VudGxlbWVu",
+   "g": "dbbcaec9",
    "gd": "2026-02-10"
   },
   {
@@ -2356,7 +2496,8 @@
    "title": "Alegada vítima de ransomware (setor: Portugal\n\nA teachers' trade union organization that defends ) reivindicada por nova",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "acd5e912",
+   "rid": "U1BaQ0Bub3Zh",
+   "g": "55193822",
    "gd": "2025-12-19"
   },
   {
@@ -2365,7 +2506,8 @@
    "title": "Alegada vítima de ransomware (setor: A empresa MANUAÇO iniciou a sua atividade em 2006 tendo como) reivindicada por lockbit5",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "df695a9e",
+   "rid": "bWFudWFjby5wdEBsb2NrYml0NQ",
+   "g": "b2905a51",
    "gd": "2025-12-07"
   },
   {
@@ -2374,7 +2516,8 @@
    "title": "Alegada vítima de ransomware (setor: setor n/d) reivindicada por qilin",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "508db734",
+   "rid": "RXNwYcOnbyBDYXNhQHFpbGlu",
+   "g": "53dd4150",
    "gd": "2025-12-04"
   },
   {
@@ -2383,7 +2526,8 @@
    "title": "Alegada vítima de ransomware (setor: A Enerre Pharma nasce da necessidade de adaptação aos novos ) reivindicada por dragonforce",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "baa5f524",
+   "rid": "RW5lcnJlIFBoYXJtYSBMZGFAZHJhZ29uZm9yY2U",
+   "g": "de1f701a",
    "gd": "2025-11-27"
   },
   {
@@ -2392,7 +2536,8 @@
    "title": "Alegada vítima de ransomware (setor: Ambisig is a technology company that helps local governments) reivindicada por lockbit5",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "2fc27036",
+   "rid": "YW1iaXNpZy5jb21AbG9ja2JpdDU",
+   "g": "53da49eb",
    "gd": "2025-11-26"
   },
   {
@@ -2401,7 +2546,8 @@
    "title": "Alegada vítima de ransomware (setor: setor n/d) reivindicada por qilin",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "491a2817",
+   "rid": "Q2ltZXJ0ZXhAcWlsaW4",
+   "g": "aa78560b",
    "gd": "2025-11-20"
   },
   {
@@ -2410,7 +2556,8 @@
    "title": "Alegada vítima de ransomware (setor: Armis Group creates smart digital tools that make life easie) reivindicada por ransomhouse",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "d512ac47",
+   "rid": "QXJtaXMgR3JvdXBAcmFuc29taG91c2U",
+   "g": "f9639ba3",
    "gd": "2025-11-20"
   },
   {
@@ -2428,7 +2575,8 @@
    "title": "Alegada vítima de ransomware (setor: Revenue: $<5kk) reivindicada por obscura",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "51c5482b",
+   "rid": "ZXNwZWN0cmFsLnB0QG9ic2N1cmE",
+   "g": "dd6c63fd",
    "gd": "2025-10-13"
   },
   {
@@ -2437,7 +2585,8 @@
    "title": "Alegada vítima de ransomware (setor: [AI generated] N/A) reivindicada por direwolf",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "20a15c2d",
+   "rid": "TWlndWVsIFZlaWdhLCBOZWl2YSBTYW50b3MgZSBBc3NvY2lhZG9zLkBkaXJld29sZg",
+   "g": "2703791b",
    "gd": "2025-10-05"
   },
   {
@@ -2446,7 +2595,8 @@
    "title": "Alegada vítima de ransomware (setor: Ransom: 50000 USD) reivindicada por devman",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "5568541c",
+   "rid": "d3d3LnByb2ZpbWV0cmljcy5jb21AZGV2bWFu",
+   "g": "b0a4f85e",
    "gd": "2025-10-01"
   },
   {
@@ -2455,7 +2605,8 @@
    "title": "Alegada vítima de ransomware (setor: [AI generated] N/A) reivindicada por ciphbit",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "9df6c7aa",
+   "rid": "QW50w7NuaW8gQmVsw6ltICYgQW50w7NuaW8gR29uw6dhbHZlQGNpcGhiaXQ",
+   "g": "f8a9dadd",
    "gd": "2025-09-24"
   },
   {
@@ -2473,7 +2624,8 @@
    "title": "Alegada vítima de ransomware (setor: Espectral specializes in providing testing and measurement e) reivindicada por obscura",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "87ad21a3",
+   "rid": "RXNwZWN0cmFsQG9ic2N1cmE",
+   "g": "cff97ee0",
    "gd": "2025-09-19"
   },
   {
@@ -2509,7 +2661,8 @@
    "title": "Alegada vítima de ransomware (setor: Dualinfor : Desde 1998\n\nOperamos no mercado português desde ) reivindicada por dragonforce",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "6a8def1b",
+   "rid": "RHVhbGluZm9yIGhpdG8gaW5vdmF0aW9uQGRyYWdvbmZvcmNl",
+   "g": "941542ff",
    "gd": "2025-08-21"
   },
   {
@@ -2545,7 +2698,8 @@
    "title": "Alegada vítima de ransomware (setor: 4000000 USD) reivindicada por devman",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "f913aba0",
+   "rid": "cHQuZWxpcy5jb21AZGV2bWFu",
+   "g": "393648b1",
    "gd": "2025-07-20"
   },
   {
@@ -2554,7 +2708,8 @@
    "title": "Alegada vítima de ransomware (setor: Onyria Quinta da Marinha Hotel\nBetween the city and nature, ) reivindicada por qilin",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "65d9a629",
+   "rid": "UVVJTlRBREFNQVJJTkhBLmNvbUBxaWxpbg",
+   "g": "498bed55",
    "gd": "2025-07-02"
   },
   {
@@ -2599,7 +2754,8 @@
    "title": "Alegada vítima de ransomware (setor: Calcadawines (Portugal)) reivindicada por nightspire",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "9ac84b3b",
+   "rid": "Q2FsY2FkYXdpbmVzQG5pZ2h0c3BpcmU",
+   "g": "d97ed411",
    "gd": "2025-05-23"
   },
   {
@@ -2608,7 +2764,8 @@
    "title": "Alegada vítima de ransomware (setor: Selenis is part of the IMG Group, a family-owned multination) reivindicada por akira",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "86fe14e7",
+   "rid": "U2VsZW5pcyAoRXZlcnRpcyBpcyBhbHNvIGludm9sdmVkKUBha2lyYQ",
+   "g": "4a30a0b6",
    "gd": "2025-05-08"
   },
   {
@@ -2617,7 +2774,8 @@
    "title": "Alegada vítima de ransomware (setor: [AI generated] \"Valedolobo.com\" is the online platform for t) reivindicada por BrainCipher",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "ab8bcb83",
+   "rid": "dmFsZWRvbG9iby5jb21AQnJhaW5DaXBoZXI",
+   "g": "1894059e",
    "gd": "2025-05-05"
   },
   {
@@ -2626,7 +2784,8 @@
    "title": "Alegada vítima de ransomware (setor: M'AR De AR Hotels is a hotel group in Portugal, offering a r) reivindicada por nitrogen",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "c7d2d890",
+   "rid": "TSdBUiBEZSBBUiBIb3RlbHNAbml0cm9nZW4",
+   "g": "3e44e2c6",
    "gd": "2025-04-25"
   },
   {
@@ -2635,7 +2794,8 @@
    "title": "Alegada vítima de ransomware (setor: Selenis is part of the IMG Group, a family-owned multin\natio) reivindicada por akira",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "8b1f6ec6",
+   "rid": "U2VsZW5pcyAoRXZlcnRpcylAYWtpcmE",
+   "g": "9601f2b4",
    "gd": "2025-04-22"
   },
   {
@@ -2644,7 +2804,8 @@
    "title": "Alegada vítima de ransomware (setor: Global Media Group (Global Media) is a Portuguese media hold) reivindicada por nitrogen",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "f3841050",
+   "rid": "R2xvYmFsIE1lZGlhIEdyb3VwQG5pdHJvZ2Vu",
+   "g": "103766f2",
    "gd": "2025-04-18"
   },
   {
@@ -2653,7 +2814,8 @@
    "title": "Alegada vítima de ransomware (setor: ​​​​​Data has been leaked shame on you and all who work with) reivindicada por nova",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "ff499727",
+   "rid": "TmV3SG90ZWwgY2xvdWRAbm92YQ",
+   "g": "bca802ec",
    "gd": "2025-04-15"
   },
   {
@@ -2662,7 +2824,8 @@
    "title": "Alegada vítima de ransomware (setor: Companhia Agricola da Quinta de Corona has its headquarters ) reivindicada por akira",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "48d188d7",
+   "rid": "QWdyaWNvbGEgRGEgUXVpbnRhIERlIENvcm9uYUBha2lyYQ",
+   "g": "ffdfb616",
    "gd": "2025-04-14"
   },
   {
@@ -2671,7 +2834,8 @@
    "title": "Alegada vítima de ransomware (setor: [AI generated] N/A) reivindicada por warlock",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "aea0dfc9",
+   "rid": "RXJzYXJAd2FybG9jaw",
+   "g": "79947d5d",
    "gd": "2025-04-04"
   },
   {
@@ -2680,7 +2844,8 @@
    "title": "Alegada vítima de ransomware (setor: Socarpor, as Porto de Aveiro, is a company that has been ope) reivindicada por akira",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "2bfa097e",
+   "rid": "U29jYXJwb3JAYWtpcmE",
+   "g": "22da01a7",
    "gd": "2025-04-02"
   },
   {
@@ -2734,7 +2899,8 @@
    "title": "Alegada vítima de ransomware (setor: Pervedant is a company with 30 years of experience specializ) reivindicada por lynx",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "27e4d56a",
+   "rid": "UGVydmVkYW50QGx5bng",
+   "g": "f6187f68",
    "gd": "2025-03-05"
   },
   {
@@ -2743,7 +2909,8 @@
    "title": "Alegada vítima de ransomware (setor: Extract from Taking stock of 2024 Part 1) reivindicada por akira",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "e70bf35e",
+   "rid": "b21uaWZsb3cuY29tQGFraXJh",
+   "g": "f771bfa0",
    "gd": "2025-01-31"
   },
   {
@@ -2761,7 +2928,8 @@
    "title": "Alegada vítima de ransomware (setor: [AI generated] Kitevuc - Equipamentos E Veículos Utilitários) reivindicada por ciphbit",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "1ea9e4f0",
+   "rid": "S2l0ZXZ1YyAtIEVxdWlwYW1lbnRvcyBFIFZlaWN1bG9zIFV0aWxpdMOhcmlvcyBFIENvbWVyY2lhaXNAY2lwaGJpdA",
+   "g": "79d1f94a",
    "gd": "2025-01-01"
   },
   {
@@ -2770,7 +2938,8 @@
    "title": "Alegada vítima de ransomware (setor: [AI generated] António Belém & António Gonçalves is a compan) reivindicada por ciphbit",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "930d812d",
+   "rid": "QW50w7NuaW8gQmVsw6ltICYgQW50w7NuaW8gR29uw6dhbHZlc0BjaXBoYml0",
+   "g": "f8086fde",
    "gd": "2024-12-13"
   },
   {
@@ -2779,7 +2948,8 @@
    "title": "Alegada vítima de ransomware (setor: The Bébécar Group is a multinational company with more than ) reivindicada por 8base",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "6168ec49",
+   "rid": "R3J1cG8gQsOpYsOpY2FyQDhiYXNl",
+   "g": "f60164e9",
    "gd": "2024-12-01"
   },
   {
@@ -2842,7 +3012,8 @@
    "title": "Alegada vítima de ransomware (setor: O Plano Estratégico de Desenvolvimento do Município de Chave) reivindicada por qilin",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "4043bab2",
+   "rid": "Y2hhdmVzQHFpbGlu",
+   "g": "b4cee202",
    "gd": "2024-11-13"
   },
   {
@@ -3148,7 +3319,8 @@
    "title": "Alegada vítima de ransomware (setor: Perfumes & Companhia is a company that operates in the Cosme) reivindicada por akira",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "6036c0a1",
+   "rid": "UGVyZnVtZXMgJiBDb21wYW5oaWFAYWtpcmE",
+   "g": "5f085ffd",
    "gd": "2024-06-19"
   },
   {
@@ -3166,7 +3338,8 @@
    "title": "Alegada vítima de ransomware (setor: ALOFT\r Manufacturing) reivindicada por incransom",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "f3d3032f",
+   "rid": "YWxvZnRAaW5jcmFuc29t",
+   "g": "70d11219",
    "gd": "2024-05-31"
   },
   {
@@ -3175,7 +3348,8 @@
    "title": "Alegada vítima de ransomware (setor: Mesopolys - Real Estate Mediation, belongs to the Mesopolys ) reivindicada por spacebears",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "65ddecae",
+   "rid": "TWVzb3BvbHlzQHNwYWNlYmVhcnM",
+   "g": "0f97209d",
    "gd": "2024-05-17"
   },
   {
@@ -3193,7 +3367,8 @@
    "title": "Alegada vítima de ransomware (setor: Grupo Cadarso is a family company founded in 1948 by Mr. Ant) reivindicada por blackbasta",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "e3029470",
+   "rid": "Z3J1cG9jYWRhcnNvLmNvbUBibGFja2Jhc3Rh",
+   "g": "da972a00",
    "gd": "2024-05-04"
   },
   {
@@ -3220,7 +3395,8 @@
    "title": "Alegada vítima de ransomware (setor: L-Pimenta is a company that repairs and constructs buildings) reivindicada por qilin",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "ed72a00c",
+   "rid": "TC1QaW1lbnRhIChldGRlbGV0cm9uaWNzKUBxaWxpbg",
+   "g": "b6dc350b",
    "gd": "2024-03-27"
   },
   {
@@ -3229,7 +3405,8 @@
    "title": "Alegada vítima de ransomware (setor: Bwizer is a prominent entity known for its dedication to adv) reivindicada por trigona",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "858df6bb",
+   "rid": "QndpemVyQHRyaWdvbmE",
+   "g": "2807e845",
    "gd": "2024-03-16"
   },
   {
@@ -3247,7 +3424,8 @@
    "title": "Alegada vítima de ransomware (setor: Portline Transportes Marítimos Internacionais, SA., often si) reivindicada por lockbit3",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "52e29fe1",
+   "rid": "cG9ydGxpbmUucHRAbG9ja2JpdDM",
+   "g": "e24e0b68",
    "gd": "2024-02-05"
   },
   {
@@ -3256,7 +3434,8 @@
    "title": "Alegada vítima de ransomware (setor: setor n/d) reivindicada por ranstreet",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "e0f71f15",
+   "rid": "em9uZXNvZnQucHRAcmFuc3RyZWV0",
+   "g": "dd42de61",
    "gd": "2023-12-21"
   },
   {
@@ -3310,7 +3489,8 @@
    "title": "Alegada vítima de ransomware (setor: The mission of the Centro Regional Coordination and Developm) reivindicada por lockbit3",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "86f5ff78",
+   "rid": "Y2NkcmMucHRAbG9ja2JpdDM",
+   "g": "4b9c8747",
    "gd": "2023-11-07"
   },
   {
@@ -3346,7 +3526,8 @@
    "title": "Alegada vítima de ransomware (setor: Camara Municipal de Gondomar Discover Gondomar, a land of hi) reivindicada por rhysida",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "cba4f2f2",
+   "rid": "Q2FtYXJhIE11bmljaXBhbCBkZSBHb25kb21hckByaHlzaWRh",
+   "g": "d54e9e62",
    "gd": "2023-10-06"
   },
   {
@@ -3364,7 +3545,8 @@
    "title": "Alegada vítima de ransomware (setor: Headquartered in Portugal, konkconsulting is an internationa) reivindicada por lockbit3",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "3ddb3813",
+   "rid": "a29ua2NvbnN1bHRpbmcuY29tQGxvY2tiaXQz",
+   "g": "98a9c813",
    "gd": "2023-09-01"
   },
   {
@@ -3373,7 +3555,8 @@
    "title": "Alegada vítima de ransomware (setor: New leakage 3 GB of internal documents .Company must stop ig) reivindicada por everest",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "1810f758",
+   "rid": "QWdyaWxvamEgcHQuM0BldmVyZXN0",
+   "g": "827ceaa6",
    "gd": "2023-08-29"
   },
   {
@@ -3382,7 +3565,8 @@
    "title": "Alegada vítima de ransomware (setor: 464574 internal documents and files stolen.1.2 TBSQL DBs, Em) reivindicada por everest",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "8b0573be",
+   "rid": "QWdyaWxvamEucHRAZXZlcmVzdA",
+   "g": "ec4811ec",
    "gd": "2023-08-14"
   },
   {
@@ -3499,7 +3683,8 @@
    "title": "Alegada vítima de ransomware (setor: Portugal) reivindicada por play",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "b434cc0d",
+   "rid": "QXF1YXRsYW50aXNAcGxheQ",
+   "g": "ec4029ac",
    "gd": "2023-08-01"
   },
   {
@@ -3508,7 +3693,8 @@
    "title": "Alegada vítima de ransomware (setor: Luna Hotels & Resorts is one of Portugal's most famous hotel) reivindicada por medusa",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "fdaefc58",
+   "rid": "THVuYSBIb3RlbHMgJiBSZXNvcnRzIEBtZWR1c2E",
+   "g": "a766224e",
    "gd": "2023-07-03"
   },
   {
@@ -3526,7 +3712,8 @@
    "title": "Alegada vítima de ransomware (setor: Portugal) reivindicada por play",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "9eaba08a",
+   "rid": "THXDrXMgU2ltb2VzQHBsYXk",
+   "g": "fa53389a",
    "gd": "2023-06-21"
   },
   {
@@ -3535,7 +3722,8 @@
    "title": "Alegada vítima de ransomware (setor: ERT is a Portuguese multinational company with its core busi) reivindicada por darkrace",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "358cf9b3",
+   "rid": "RVJUQGRhcmtyYWNl",
+   "g": "69bd52b8",
    "gd": "2023-05-30"
   },
   {
@@ -3652,7 +3840,8 @@
    "title": "Alegada vítima de ransomware (setor: Aguas do Porto is a municipal water utility company that man) reivindicada por lockbit3",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "45b2abfe",
+   "rid": "YWd1YXNkb3BvcnRvLnB0QGxvY2tiaXQz",
+   "g": "cc765593",
    "gd": "2023-02-18"
   },
   {
@@ -3688,7 +3877,8 @@
    "title": "Alegada vítima de ransomware (setor: C.M. Vimioso : Início Termas de Vimioso 1 2 3 4 Mensagem do ) reivindicada por lockbit3",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "679becb0",
+   "rid": "Y20tdmltaW9zby5wdEBsb2NrYml0Mw",
+   "g": "12f44e70",
    "gd": "2023-01-30"
   },
   {
@@ -3796,7 +3986,8 @@
    "title": "Alegada vítima de ransomware (setor: DATA PART 1: https://anonfiles.com/O7N1M7Tfy2/bomcalcado1_zi) reivindicada por mallox",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "7763fb8d",
+   "rid": "Qk9NQ0FMQ0FET0BtYWxsb3g",
+   "g": "a75df6d8",
    "gd": "2023-01-25"
   },
   {
@@ -3823,7 +4014,8 @@
    "title": "Alegada vítima de ransomware (setor: Auto Delta is a company that operates in the Automotive indu) reivindicada por royal",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "e2fac35b",
+   "rid": "QXV0b2RlbHRhQHJveWFs",
+   "g": "ca336bd3",
    "gd": "2023-01-16"
   },
   {
@@ -3877,7 +4069,8 @@
    "title": "Alegada vítima de ransomware (setor: Apl Administrao Do Porto De Lisboa SA is a company that oper) reivindicada por lockbit3",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "74602f39",
+   "rid": "cG9ydG9kZWxpc2JvYS5wdEBsb2NrYml0Mw",
+   "g": "1355fa32",
    "gd": "2022-12-29"
   },
   {
@@ -3886,7 +4079,8 @@
    "title": "Alegada vítima de ransomware (setor: Inforlandia is a leading European Original Equipment Manufac) reivindicada por royal",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "df84bf11",
+   "rid": "SW5mb3JsYW5kaWFAcm95YWw",
+   "g": "b0d30595",
    "gd": "2022-12-27"
   },
   {
@@ -4336,7 +4530,8 @@
    "title": "Alegada vítima de ransomware (setor: setor n/d) reivindicada por lockbit3",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "9c9e59a6",
+   "rid": "ZGl2dWx0ZWMucHRAbG9ja2JpdDM",
+   "g": "7c3400f5",
    "gd": "2022-09-05"
   },
   {
@@ -4435,7 +4630,8 @@
    "title": "Alegada vítima de ransomware (setor: setor n/d) reivindicada por lockbit2",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "db4b6c93",
+   "rid": "c2VhdGFycmFiaWRhLnB0QGxvY2tiaXQy",
+   "g": "c9ce6271",
    "gd": "2022-05-22"
   },
   {
@@ -4498,7 +4694,8 @@
    "title": "Alegada vítima de ransomware (setor: setor n/d) reivindicada por lockbit2",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "0a671c7d",
+   "rid": "c210dWMucHRAbG9ja2JpdDI",
+   "g": "8b1a2c05",
    "gd": "2022-05-01"
   },
   {
@@ -4768,7 +4965,8 @@
    "title": "Alegada vítima de ransomware (setor: setor n/d) reivindicada por lockbit2",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "e03d814e",
+   "rid": "dHJ1c3Rpbm5ld3MucHRAbG9ja2JpdDI",
+   "g": "a1585e16",
    "gd": "2022-02-14"
   },
   {
@@ -5182,7 +5380,8 @@
    "title": "Alegada vítima de ransomware (setor: setor n/d) reivindicada por lapsus$",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "c3a45584",
+   "rid": "SW1wcmVzYUBsYXBzdXMk",
+   "g": "6e2e7947",
    "gd": "2022-01-01"
   },
   {
@@ -5515,7 +5714,8 @@
    "title": "Alegada vítima de ransomware (setor: setor n/d) reivindicada por ragnarlocker",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "63255c33",
+   "rid": "RW5lcmdpYXMgZGUgUG9ydHVnYWwgKEVEUClAcmFnbmFybG9ja2Vy",
+   "g": "6689dbef",
    "gd": "2020-04-01"
   },
   {
@@ -5875,7 +6075,8 @@
    "title": "Alegada vítima de ransomware (setor: setor n/d) reivindicada por wannacry",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "g": "375d55bf",
+   "rid": "UG9ydHVnYWwgVGVsZWNvbUB3YW5uYWNyeQ",
+   "g": "fb122a09",
    "gd": "2017-05-12"
   },
   {
@@ -5978,18 +6179,87 @@
    "gd": "2016-10-18"
   }
  ],
- "quarentena": [
-  {
-   "date": "2026-12-23",
-   "title": "Endesa alvo de ciberataque. Dados pessoais não foram acedidos, diz empresa",
-   "source": "Jornal de Negócios",
-   "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/endesa-alvo-de-ciberataque-dados-pessoais-nao-foram-acedidos-diz-empresa"
+ "quarentena": [],
+ "fontes": {
+  "Google Notícias": {
+   "ok": true,
+   "n": 6,
+   "ultimo_ok": "2026-12-23T21:25Z"
   },
-  {
-   "date": "2026-12-09",
-   "title": "Ria Júdice diz que ataque informático à plataforma da Justiça não afetou tribunais nem processos",
-   "source": "SÁBADO",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWXhLTUpFM2w0dWJJU2doSkpzdGtWU0JGTkduT3pUMExVVWFJNlJCNTl0eUJZOUVGMU1icnprNWMxNjlQYVRTWTk2LVdJX1RYM2J3LVpJTHJjb3BUXzlfQ1VuZ0NQcWl4WkltUWI0R3pJNXNvQ0NuNmxpSjFMNng1N2xKYkw1TGFDeDFSc2tIU3lRUlRlTFV1a0JKVWpxVGVIYWdNRDNvT3o1cWdHb1NyQWRlcVgtWlptX1c2RmZrcXlRdHg1Q3JxQmFORXJGbzQ10gHLAUFVX3lxTE51SWtIVldoSVpKNmFNRXVRakhDNS1BUlNpbEczNmxZZGRZMGVxV0FNTnhOUnE1MDUwOGNyTW5Dd09EcjBadWdlRnVLR3h2Z18xNlA2R0Q5cXo0M0staVF3SFluZU40a3ZQdDVBYkNXYnJ2VG5qWUc0OUtBWnBSaHNSRm5IN0JFOU1HQlBsR2JtUzlNUkxFLW8xYWtYQVNqQ0s5QmhtUWlSVTJpS0pSZW5rQUg0aFN6VDhsNDVOR05NX1IwX1M0WGd4ejlZ?oc=5"
+  "Observador": {
+   "ok": true,
+   "n": 51,
+   "ultimo_ok": "2026-12-23T21:25Z"
+  },
+  "ECO": {
+   "ok": true,
+   "n": 22,
+   "ultimo_ok": "2026-12-23T21:25Z"
+  },
+  "CNN Portugal": {
+   "ok": true,
+   "n": 50,
+   "ultimo_ok": "2026-12-23T21:25Z"
+  },
+  "RTP": {
+   "ok": true,
+   "n": 50,
+   "ultimo_ok": "2026-12-23T21:25Z"
+  },
+  "Jornal de Negócios": {
+   "ok": true,
+   "n": 20,
+   "ultimo_ok": "2026-12-23T21:25Z"
+  },
+  "SÁBADO": {
+   "ok": true,
+   "n": 20,
+   "ultimo_ok": "2026-12-23T21:25Z"
+  },
+  "Tek Notícias": {
+   "ok": true,
+   "n": 24,
+   "ultimo_ok": "2026-12-23T21:25Z"
+  },
+  "Pplware": {
+   "ok": true,
+   "n": 12,
+   "ultimo_ok": "2026-12-23T21:25Z"
+  },
+  "Diário de Notícias": {
+   "ok": true,
+   "n": 165,
+   "ultimo_ok": "2026-12-23T21:25Z"
+  },
+  "Jornal de Notícias": {
+   "ok": false,
+   "n": 0,
+   "ultimo_ok": ""
+  },
+  "TSF": {
+   "ok": false,
+   "n": 0,
+   "ultimo_ok": ""
+  },
+  "Expresso": {
+   "ok": true,
+   "n": 198,
+   "ultimo_ok": "2026-12-23T21:25Z"
+  },
+  "SIC Notícias": {
+   "ok": true,
+   "n": 200,
+   "ultimo_ok": "2026-12-23T21:25Z"
+  },
+  "Público": {
+   "ok": true,
+   "n": 197,
+   "ultimo_ok": "2026-12-23T21:25Z"
+  },
+  "ransomware.live": {
+   "ok": true,
+   "n": 102,
+   "ultimo_ok": "2026-12-23T21:25Z"
   }
- ]
+ }
 }
