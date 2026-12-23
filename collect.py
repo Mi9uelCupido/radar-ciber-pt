@@ -28,7 +28,29 @@ KW = re.compile(r"ciberataque|ciber-ataque|ataque inform|ransomware|fuga de dado
                 r"phishing|burla digital|incidente de ciberseguran|malware|"
                 r"vazamento|ataque de negação", re.I)
 PT_HINT = re.compile(r"portug|lisboa|porto\b|\bcncs\b|câmara municipal|hospital|"
-                     r"\bsns\b|\bmeo\b|\bnos\b|vodafone|\bedp\b|ctt\b", re.I)
+                     r"\bsns\b|\bmeo\b|\bnos\b|vodafone|\bedp\b|ctt\b|\bcgd\b|"
+                     r"caixa geral|millennium|\bbcp\b|novo banco|altice|\btap\b|"
+                     r"impresa|\.pt\b|polícia judiciária|\bpj\b|junta de freguesia|"
+                     r"autarquia|universidade", re.I)
+# Só Portugal: notícias sobre outros países/UE só passam se o título também
+# referir algo português. Agendas e conteúdos que não são incidentes caem.
+FOREIGN = re.compile(r"união europeia|\bUE\b|comissão europeia|parlamento europeu|"
+                     r"europol|enisa|estados unidos|\beua\b|china|chinês|chineses|"
+                     r"rússia|russo|ucrânia|israel|irão|coreia|índia|japão|brasil|"
+                     r"reino unido|frança|alemanha|espanha|itália|holanda|polónia",
+                     re.I)
+NOISE = re.compile(r"vai marcar o dia|o que marca|\bagenda\b|para que serve|webinar|"
+                   r"conferência|workshop|cursos? (de|gratuit)|\bformação\b|"
+                   r"candidaturas|prémio|como se proteger|\bdicas\b|\bguia\b", re.I)
+
+
+def keep_title(title):
+    """Filtro só por título; usado na recolha e ao reavaliar registos antigos."""
+    if NOISE.search(title):
+        return False
+    if FOREIGN.search(title) and not PT_HINT.search(title):
+        return False
+    return True
 
 
 def get(url, timeout=30):
@@ -65,7 +87,7 @@ def from_news():
             src_url = (src.get("url") if src is not None else "") or ""
             if not (title and link and pub and link.startswith("https://")):
                 continue
-            if not KW.search(title):
+            if not KW.search(title) or not keep_title(title):
                 continue
             if not (src_url.rstrip("/").endswith(".pt") or ".pt/" in src_url
                     or PT_HINT.search(title)):
@@ -128,6 +150,8 @@ def main():
             pass
     new = from_news() + from_ransomware()
     seen, merged = set(), []
+    # reavalia notícias já guardadas com o filtro atual (limpa falsos positivos antigos)
+    old = [e for e in old if e.get("kind") != "noticia" or keep_title(e["title"])]
     for e in old + new:
         key = (e["date"], e["kind"], e["title"])
         if key in seen:
