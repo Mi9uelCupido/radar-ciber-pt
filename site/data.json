@@ -1,6 +1,83 @@
 {
- "generated": "2026-12-22T19:43Z",
+ "generated": "2026-12-23T14:30Z",
  "events": [
+  {
+   "date": "2026-12-23",
+   "kind": "noticia",
+   "title": "Um por dia: Ciberataques atingem pelo menos 20 bancos em Portugal num só mês - Executive Digest",
+   "source": "Executive Digest",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNHdYWHliLXhYNzZfYTBkZE9EdjlUUmVWNkg5UFBtZXdZR2pKdm1TU0RWSWZvV05ZVVZ6TE5kc3RvOTJZT1pGOV9XWVV5NlZQMjZ3T05FNGxVR19MLWpHMnRaeEZhUV9JbVZ3Z0Zrd1Zwb2UyVUhwMGc2UXhqY2RzR1hleEQ5X010REpkS0RtZXluTWJIcDIzMHhFOTV4ZXVwMkctUEtqSEV5MG94?oc=5"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "noticia",
+   "title": "Poucos portugueses sabem o que acontece ao dinheiro num ciberataque ao banco - 4gnews",
+   "source": "4gnews",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVEc2eThWNlk1TW0xZ0hHeDZNYmNxZlJKR0tPeGV6RDlJMlBqVm5EZElqN0VZZEhydkZEV0c4d3JGaklsRmRYekh2YXhHTHZ1WFFUam5HMFdXWWtVOWF2bmxLVUtmY2s1SHZNaDZ4ajlKd2J3aG5PbXJ0bG4xUXlCd2RSXzZLS0tRZ3lDRE1pY29MRVFyanZYbUJjVQ?oc=5"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "noticia",
+   "title": "Portugal em alerta máximo com a vaga de ciberataques: Presidente avisa que os ataques vão ser cada vez mais frequentes - Marketeer",
+   "source": "Marketeer",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQXN0MnphbnFaR24wODIwaDFHRlEwdVZ1N2RHR2RacEpqUG5zSU45QTVqUlNKSTRzR21xNGFYRHlvSENZVU0weV85SWs0WEdaSjVURXBBWWFBTHk2b1pzN3NYZ3VuVksxbkctdzdhUG9veTdfWl9YVjBGc2dxcFAzaE9PUTlPbUJITmVRVG9vWEhwTGRRWHNpRDdhNXJZdVhDUXVhTW92d1pEYkdOeWtkcjlXSzdkT2ViMlNNZzBfbklIdlU1TDQ4X2lFc0FydW1pNGN4MVFuLVRUWVZ0?oc=5"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "noticia",
+   "title": "Houve um ciberataque por dia a bancos em Portugal em Dezembro - Público",
+   "source": "Público",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTjJOY2xBYUhUOU02NzEtWkVIZzFXWExwN2k2QlpNMzJUWFNCRXN6eVFkMXlfMlJELXpOazZxWi1rMmpoN1UxRlA1bHdqUk12LV91OEU5Sk11c3FtaXg5NXNPWVAxX3BhZzlmNjJsOGJxUTNWLVEzdUUwb0RFMllyVnJIbUVxRGNrSFA3aG94Qnk5T0FMOTAyNzE5NTFWUkFy?oc=5"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "noticia",
+   "title": "Ginásio GoFit sofre ciberataque que permitiu acesso a dados pessoais - Correio da Manhã",
+   "source": "Correio da Manhã",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQM3VXQmhxeDZYOHZyZnhqUFFzTEdNcmdUU1U1MmhmU1BaXzI5TG1QeDNZMGxibERWeEpqUkVaZEpWZ0Zyb3FIaEtwN1Bya2tqUGJVYjc3R0Rzb0gtMmRta0U0cmM3OVR4aTFfYUdpN0lCYWRLQVNtbnc1WUpSTXVxeGxXUFM3ZFMzRjduUlpWS1NabUYxSnBULTBfcmhGT1RvRHVhNC1TUWowOXRWTkHSAagBQVVfeXFMT2o3OHdxcGpudkh4eF9KTFZaemVfNXdzRWhsY3JlYlIybVAyY2VWMy1kY04yR2JsSGJ6TTBLSkFvcV9JRm1qLTF6S0RQT2NiaU05RVgwN1hKMi1STVVILUllSmx3WEFIekFSZFRwU2NKQ2NSRkxyMFRUUnhyVDAzT2RsQ0Q0TXBEX1U0UW1MU0hDWVlLQjRkWW5RQ2VzUnhaYkxGSFlhY3I5?oc=5"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "noticia",
+   "title": "Ciberataques: Portugal em Modo Alerta. Situação pode piorar nos próximos dias - ZAP Notícias",
+   "source": "ZAP Notícias",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE82TzVPNnpqYkpOaDJMS0tXbXRDQlh0YjAtTWdxYnlralo5Nkg4amJCUlBiX0puT0d2YThPb0loaWRMNjI0UkFURWJza0dSXzlteDhKRVBQVDVNSW14WWl6bEFjX2dDMXc1aTBuY0dVZm94UzQwTkNQbA?oc=5"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "noticia",
+   "title": "Ciberataques em Portugal - R7",
+   "source": "R7",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMDdiNi1aQmF5cXlGeG51enA1dW1iWDFPOWFMSW16TjZVc0VFdDA4X2FJUlF4dW1KcjhYVktvbjRwQWZCdlZIVF9zWG01LThiNHdoeUZzLWxlRjhyelBMWldGV3pNOVZ2S1lZUzNXSUtwV24xcHpjcmNKTnh4WHFPQXp0bDhNX09TTWcyOA?oc=5"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "noticia",
+   "title": "Ciberataques deixam supermercados australianos sem produtos: em Portugal, distribuição tem planos para operar offline - Expresso",
+   "source": "Expresso",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPVFRRVzZUNi1VRFJyQ3NwNk5aSUZZR2JLM09EMGRKLUpnLWZDdHkzZ2Z3OE9yUVVmclhtb0J2Mk1aMVNvOEhNMjRiZE5NSW02TlhZT3BGeTQycXlBU3B2RzFTYzlYNzl5c1RwU2l4d2N4akhMWnczdVo1eGlLWlRNMV9ROGIwQktxRDVSWVdnM3pUaHdXU2FEOEx1LXBlLVBfMDJpejV0MU1JS2xMVk9hcnRtczZqalBqc0NVd1diWmRrNXlSZktjanN1RjNpTzJkWVh3TnNNbzdhbnRLc1pJZzZkSkZhZURkNC1kbDh5dXVJd285NURF?oc=5"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "noticia",
+   "title": "Ciberataques aumentam 50% em Portugal e multiplicam-se as burlas informáticas no distrito - | Mensageiro de Bragança",
+   "source": "| Mensageiro de Bragança",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRkNYV2xhRzdHdGlpUW9kc3p0LU5XemIzaWt6UkZ4VkgzNEJzeGVnNmh0bTlibzJyMlJ1cnRwaHN0Mk40QmlNZVNfUHlaaDN5RjFMVE5CY3dMdkVua0tnTEVXZ3Y5bkMzZVB3d0F5dzVNUVE5cWw0N200ZHp4WWpxaGpPR3U4cUpLR1p6MDhWX1dPTGdLLTVSYVg0T0tuZHFjSER4ell2b3owQ1NUYXQtWnRB?oc=5"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "noticia",
+   "title": "Ciberataque à Dominios.pt expõe dados pessoais de clientes - SAPO",
+   "source": "SAPO",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcWx3REtlenBGUURFcUtqTVdBZXFOM0FhNEphZHRXWmJGdjVjcm13Nnc1ZGQ5RmVQaENQaGszNGo5c1l3OVBEalBrT0ZMY1I3LU55Si1HUHEzWGVXNklhNFlJQzZGS1pUalZwUFI4ZVlyVkVKaTZZelNXS3NyWC1QNkM2b3VHb1RjNXVYdVZLSWlGeDBFeU93enRMbjJKYWZMQTNIMnkzZmwxZw?oc=5"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "noticia",
+   "title": "Ciberataque a supermercados esvazia prateleiras e obriga lojas a trabalhar com papel e caneta - Portal Impala",
+   "source": "Portal Impala",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5hREtVbnhjeVdnSXltWkYzeXY3VTJrWnBjdlAyRkRZWWNBWF90RTd6VVJrZHF1MTFtS19sOVZDS0hKRE9id2dVcW9mUkRPNldJb2dKLVVSbnRVWHNZeUdjcldqQUFXODJjWWVXYlpuX3ZEVi1QRjhR?oc=5"
+  },
   {
    "date": "2026-12-22",
    "kind": "noticia",
@@ -18,9 +95,30 @@
   {
    "date": "2026-12-22",
    "kind": "noticia",
+   "title": "Vaga de ciberataques atinge vários países - RTP",
+   "source": "RTP",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTFpPaEpxbUg0WFV3TFhQWmI2Y1FNaTYyZmdnZVNERTczLTB5QzdYMzdySy1PWWg5clcteXhiQnhxc0VjV2xZMHV1Mk5WNFM0dEpVMkhlYXY5XzdLMW1yYVA5UHIwdTkwQmliLWJMUllNdFVMbWE4bnQ4T1ZuWHNncUZka3Z4bGs0b3V3?oc=5"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "noticia",
    "title": "Tecnológica Dominios.pt foi alvo de ciberataque. Piratas acederam a dados dos clientes - Jornal de Notícias",
    "source": "Jornal de Notícias",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOM29DZjVxLWlkeVBvcGhkNXVqaFZVOFk0ZHB4NlQyalRzSVN5eEZKM0FhcjlMLTZqY3hZYzA3eVc4bElVVnlBTGpkQmwxYmZBT29UbzJNSzJLajg0RHVnNlh0TURPeFhvLVhPX194U3hCRlotQ0N6R2xHV0ZmS2tZZm9mMEtVZ1Uxa2c5dTRucVN6X0lHQnJEZWdKVEZHUFFsWEE4V0hZTDg2dGhOekZGeWVkRW1lV3g1S1BBSURFd2JuZ0hM0gG2AUFVX3lxTE92OHlOSzVybkRLVVVBMG9UNHhwSDI0aTNQWEJVeDVZWU5ZSkRzMkxabF8wYy0wU2x1bUJQazNkLWYtelVSQzN0TDg3ZWtpS0JXRnJhOS13Z3lmdUZVS1pUX0ZUWTNhVnI3OEpCeGJPbWVyRUEtZFVNLWpQR05LSVFHcXVVM1JBaDAwX2Z3MjVQaEhReHcyemRzWFFJZkg2aHUyTHNuRk5jaXJmRGZkaFV2WkRSV3VB?oc=5"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "noticia",
+   "title": "Tecnológica Dominios.pt alvo de ciberataque que acedeu a dados pessoais de clientes - ECO",
+   "source": "ECO",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ3BOaGJMTVp0QlFQMDh0SlRtMVRiWG9uX3F0a0tqTkJaVlpqNEo1SktUczdoQjBYbEFBdWZ2RnFVMnlvR1c3VGZ5cktPYWxtbVhwYWxnRHc1TnQ1M3ktbXgyWmU0MTFWNXZ3YmtvX1FTazV4TV9ZXzNBc0V5TU01SzlpN2xscm8yWTNzN0F6bmZqbFB2VTNoX3FsMTNqWWQxdl94c3gxcElRN2Q0MlE3U3RrNzc?oc=5"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "noticia",
+   "title": "Tecnológica Dominios.pt alvo de ciberataque que acede a dados pessoais de clientes - Lusa",
+   "source": "Lusa",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQc2g5ZzBHWFAxTTdiR2stRHRBMV9qVmNjTXo4YlBmb2w0a0FCRE9iUzBzVG5tdkVoVE9NTmFGQV9Jek5xenAyNTA5YWN5MGJ1cU1KZHJLR3hCREVPcWVEa19OYjlNRFN5SHNsaXY1VW9Scmc5ODR6b04yTXZCX1BrZzktekhKQVoyTHBrWGczNXFRNjZLOElYV1NBd01kZU4zYUx1Wnpkc05iREY1dnZMWTlPVkE4dUFzeXZCZzRtTXg0UQ?oc=5"
   },
   {
    "date": "2026-12-22",
@@ -35,6 +133,13 @@
    "title": "Site da CGD volta a estar disponível após ciberataque - Jornal PT50",
    "source": "Jornal PT50",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUDQ1SkdaSTh1NkRfcV9xbF9od1A5eW5LRC1LcTNrVUtGNURHOFFxN0JBOVNnYXBVYVhxR25QUHpEblp2Zk9DMVNFVXBycFlEZ0VoZFBLT1cwZF9kc3RoWF9ZWEsxeWlmTkQtWXFZRDRlSF92RDYyVVBRM3R3S09UTUFNQlpXMGdzVlptcw?oc=5"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "noticia",
+   "title": "Segurança Social alarga prazo de pagamento após ciberataque à CGD - SIC Notícias",
+   "source": "SIC Notícias",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQclNhT3NoendJNTVfbHhIZWQwV1dhN1hZOEZNOFhtclRmZ1BfUWU3dUl6bGEyT1U1ei1GTHByYTNnN2pveDB0SndreXpVamZfUU9RTHR5Yk5DOVd4Wlh0dm5qREI3VWdULUZBRGs2OW9qUHlLSGpHV2FoZVZqQTJwb1B0N3RHR2tLc1RvVmpMbjFicXJoVWlCVXltOENveWNkbElQbXNhOC03VVhUNW9oY0pyemNTLXFU?oc=5"
   },
   {
    "date": "2026-12-22",
@@ -81,6 +186,20 @@
   {
    "date": "2026-12-22",
    "kind": "noticia",
+   "title": "Governo ativa Gabinete de Crise em \"modo alerta\" após ciberataques - SÁBADO",
+   "source": "SÁBADO",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOblFlWUlLWHNvVUlqYmlBSzZXT0dORExHS01kV0VlNWM1aDZMMWlYdW1aemNUYnZCUW1KQWxrczM5czluOWhHbzRrUHJkbWlwcFhFTUpvbnV2cmF4T1V3aTF4OXlyXzBvVVBZcG9QVUFXSFVici0yTExJdUQ3cjljdWE2VkRxNHdweHpQZUFrX25DM0VxSS14TGRQbUN0Sm5UZkhNVWtB0gGgAUFVX3lxTFBIQ3Z3dDFFVm15RUF4anJ5ZWk4M29NWmRVVGpUWklZVnlDSldtakhRLXl1aWdIMzA4cE1UemJWQmF4WGktVVVGSGhNZ193RUplaDlRbHlHSzNkSF80NjdocGdFVG9MSXNRNjlmMjROc3NCQjVVRXdnNmlBUmpyTFh1bEdXVVNRM3lRa2pubEJoQzBqUEtZZFBOVTZNLVFrUno?oc=5"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "noticia",
+   "title": "Governo ativa Gabinete de Crise em \"modo alerta\" após ciberataques - Jornal de Negócios",
+   "source": "Jornal de Negócios",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSjJ6b0w5eWJLSFNTVEpUT3psUlRmeTlPMF9vbkxGMlRXdjhyd1EtV0V2VHRqdEt2N2VBVm1JMEFmQTA0SWdUakxtR0Zpeko3R3J1SUVJd1hzNnROZU5OVFFGNnhTcm9KWHBIb3JESnhXb2k2dTVtU04xN0lTOE5DT2szMHVySVpvWVBiNk1FbEJLTEp3Y00zTmdhd01UUDZNNnhwM1NLc1RFNjJuVWNRbjdIWdIBrgFBVV95cUxQQ0tfci1ldnItamRpY0U0TlIxUjhlNXR4eUhpdHVxeTlXTWFfVGx4bHV6TlBnQ1NxWU9zTDlCOThWR1pVYkljcHc0TkItcEJ3NGp1aHZTc0I4bWV4Vm1UaDZCM19qaW9ZMjlwLWxLM3lOVko1cVhKZldOODdsbG1KN2hnVkJIRXFTUndrMVZ6cUh4LTEyRDVqQ0IxLXNzeURpRXhvY1JVQWlaVjF6V3c?oc=5"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "noticia",
    "title": "Gabinete de Crise em alerta perante ciberataques: o que significa e para que serve? - SIC Notícias",
    "source": "SIC Notícias",
    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPdjNJa1p6STFQa25ka0h6UVVQY19mVC1tdXZxVTg3M1lsQzlScThWbWhlZGJLV0hxNjBVYjIxRFRNbzlVdmdoT3laUmFZY2tQaVlrYl9zQUlQTi1Yb01nZDRDbzRpZGFrb1NGOVdqNmtmNzdIem1UUVVpcW95NG5YVUN6d2p1SWR2NXJrNVNJNVVrRWliaDJUc01PWWpObzFFaC1vclVuYmNuMDRyMFhfVndxMlNDbmJpbFFJa2VuM09NclVOeDYzXzhCR2tXOHVqTWhMd0xjdjRESllhM1hVNGVqaFRuY1d2eFdnWTd3?oc=5"
@@ -105,6 +224,13 @@
    "title": "Depois da Caixa Geral de Depósitos, há mais uma empresa portuguesa alvo de ciberataque: dados dos clientes foram roubados - Notícias de hoje - IOL",
    "source": "Notícias de hoje - IOL",
    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdkVveE80VTdhMHl5TVZIanBIakEyZDYyYWtLZl9YN2VrMnhBZ0xVZFpYRzUzX0F5cThDc0lGOURkdUVybEg5bjJsSExoVVZoNXR5OW5ReXh6NkJ1SUIxakJfWl9SeFZpeXZ5ZXJ0M0YxdVJKNDFRdzkycEpWQVRtUURmWnZxVTBzMVdqRTM4VGZuMjBSblRMMVp4WmprdGNpVmJ2amJ1eTN4WDRudGczc280TUYyc0M3am11WE9GY05OcXVBNmZJTTF4ZG5xZmpvUUpDM2xyc0tXTW1yRU9vR2VOUzBYaUNmWHJzTFFfeXM?oc=5"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "noticia",
+   "title": "Conselho Superior de Segurança do Ciberespaço reúne-se esta terça-feira após ataque informático à CGD - Diário de Notícias",
+   "source": "Diário de Notícias",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNamRSYTMxT2VTbWloeGxYX0JaU2JkNjNoZ2R2aDB2aHhLREZZS2d2OEJSbTR3ZWI1RFZFeUFqZEdPc0NTR2RIblM4SDVYdUpZUHRBNjZPZTRBYzRxU2dnX2t2bW5hOFVqU3NKVGtiME9TSDBKMG5mT09VeDBjU0NvSEVCVURfbnQ0eGNmZnVpclJRNmJ6X1RrNHUtdWViWFJsS3lienZ6YjllTGhVcVBYY0l6YjNxZlRzQ0pGM2RB?oc=5"
   },
   {
    "date": "2026-12-22",
@@ -193,6 +319,20 @@
   {
    "date": "2026-12-22",
    "kind": "noticia",
+   "title": "Ciberataque leva Caixa Geral de Depósitos a travar acesso a contas online - Correio da Manhã",
+   "source": "Correio da Manhã",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdzBpM2ZGaWJIcF9VbWZIVVJnV19XN1Vvel9pWXRZYjl2MzZwcjBoMFB6Ym56V3VnOHdhLUFncTFpbkJJSzg4VnlpcW94WnlTN2lrc09XOGZnbERtdkEzUmtZS3p1aVJha2JMVFE1dXBqWkJqMmdYMVhKNzdVeGlfSzk1V1dHbWhFaTZvRFZ2bm9RbGdqekJwVFY4U3d5YTg4Mjc1VDlDMTRXdHFmangwSVVMRzE?oc=5"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "noticia",
+   "title": "Caixa Geral de Depósitos: o que se sabe do ataque informático que provocou a suspensão temporária do site e da App - TVI",
+   "source": "TVI",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNaEt4UGpXbEppNlk2V3RLbG41OXRRbVB0QllpYWpUbWpFZE5vemRoX1QxLUJPYjFEeFhlZVk0WWJHUmxCZGhOdEF3YUlkUGNkOU0wSlRlcEt6TmdpdTJuZmlDTkgyaDZ1dzY5RGM0Q1pYaFZScTdqeS03UUltMi1xWjFycU8zRGttb3ZHV0N5c2h4bTBycHBBeml1VmkyS1A4d21oOUdySmhwRlFFOGtITDZtb2MzWEJ4THRoWTZJWE5WNHY3YzJ0WjZMN3l1Y21lTlBNaFdHSWRSeWJaVGIyYndldFdMTW5qemE0M01FSTFuaTJQMTNnMXVkcjdqVkRWTEE?oc=5"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "noticia",
    "title": "CIBERATAQUES: PORTUGAL ACIONA GABINETE DE CRISE - 24Horas.pt",
    "source": "24Horas.pt",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE91UWdhX09VYUFoS1ZES1VVVmI2VWMxU3pyQmo4d05oWWFYZnp6VFg3UHZKTTRKSmp2THB0Y3dkZ0EycFo1WjZXcmFET2dJOGpmdnJVd0tOVVA2NGUyZ2RpNTdWQ2ZLb0QtTnpoV3BuRDFWTHNHQVA2T2pIY3hfZw?oc=5"
@@ -256,6 +396,13 @@
   {
    "date": "2026-12-22",
    "kind": "noticia",
+   "title": "Ataque informático à CGD. Governo ativa gabinete de crise em modo alerta - RTP",
+   "source": "RTP",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTU1TTW9KaFhfSjdqNjJDZUFIWnh4bTlPQ0ZFd2ZCVURXYkVITHdIUVBRQTQxS1dvWWJPWHVESjJuSlFremhRMWNLNmZpUjZnRzJYWDVobFl1TGRwaEZhOU1Oc0prQTR2My1aSTR5UV9IYlZvRC1nMFc5azhvVHR6R2NyTGVKeFVFbDZER2VfSG5fS2Q2ZDJUelU4SmlmZW1uS283TW9tQlVrM2FscjZFNjJjaw?oc=5"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "noticia",
    "title": "Ataque informático deixa clientes da Caixa Geral de Depósitos sem acesso às contas online - Notícias de Coimbra",
    "source": "Notícias de Coimbra",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTXNoWHI4T0dYYk1xOUNyNjFsaERTSWpDYktfakVGZEZHSW5oOVhaSUFhZGg2SFk1czFQOUxRUGdKOTFMd0VsSVVseE11emFZM0FqZmxIclRadzdoWnJoc3hLOVZpS3YtV3BwN05Zelg0SjhIZXZtNjc4ZDQwRENNVFU3VDlZb2FsRkdLMjFwaVVNWDhmVG42ZjlRaVk4Ukpzbk16NmxvZWtvRVdwcS1va19DeUpjUk1aUjFzdHhqdUY?oc=5"
@@ -273,6 +420,13 @@
    "title": "Adiado prazo de pagamentos ao fisco até 24 de dezembro após ataque informático à CGD - Correio da Manhã",
    "source": "Correio da Manhã",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSlBwRXMySlpielROSkRuUTBxa0I0RnhYaVBMbFdCNHRsSWlIcDVfV0pOdng4WFp3UUxYcXBOWFVMdlZselpxVWxDaUJuU215dHNYVGpYS2hzd0FEUHpSb3dzSG1PdTIxMnN4c3NHLUpKUFNDVHpscXlMdUU2LWJzQnhOSUZRcEF5Q3Nhdkc3dlVMMk16ZmdENzVDRi1OVUhNLXJlbExrWFZEakc1MFJpVUowa2pMdWswSjZIamVpQ3J6azjSAb4BQVVfeXFMT0JJcmFRaS00cHA2VVJDekFuUVk5TFozczJQRXdrdGc0VU1RLUpSSWdYNl83S1BmSlFYa0ZhOG1OMW5wa0JtWE41bmhGUjRpMDlnMVRsMlFiM29MdFZGa3RyZmhzNlVhUEdqV05KcGh5UWpIVVYzbF9iTFNEWGtzUk0yVjJIUmxocTczUHRGRTRWMWE5N1Q4RVNJZi1sUTFaX1UxOS1jVndEdVh5R3BkLXA4YV9EMlNkcW1IRHpRZw?oc=5"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "noticia",
+   "title": "15 minutos: ciberataques levam Portugal a ativar Gabinete de Crise - SIC Notícias",
+   "source": "SIC Notícias",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNTk1LbjlrX1dNSnZUNEFxOFFPNGp5ZVFqRV9Oc3E1UGhGbmRSa0NEemx6S0w3bkxIM3huNThmSVFKVG1yalhVQXo3dzVpUGxjSGRwc01UemZON1hsc0VxVE5henlmM3NGNXRuUk1teUV2WjZGWDloSEIweEUtaFpDeUxXWmFqMHJSUEM0VS1va3ZTcDU2SUp6clhhRVJhaTN1dDZhVVhWTGstaGNlby04LVdMSU8yR2JZU2xVTlVjTEplZ3k2Y2V2Nk45cTZVZVhkcGxwckpsb01JTXRqOWgyaTNLNzRwZTNucU45TkNkS3RQcjEwREZv?oc=5"
   },
   {
    "date": "2026-12-22",
@@ -301,6 +455,20 @@
    "title": "É cliente da CGD? O que deve fazer depois do ciberataque que atingiu o Banco? - Tek Notícias",
    "source": "Tek Notícias",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSERmajh4LUkwd3UtSGpmSVNTMVg4TkdHcnRZY3lWNmpfaGJ6RkhQMWtwaHp4UTVIN19GZHhqMG9oVDZnd1NGQjVUVUtmLW94U0RmMGVKZjNnWDZlQzM4eFlidF9BVElzNlp2UDZfQU9JTnVNOHRCS3JKc0RyNEN0WXpMeUk3TGtUdFRCbEZ3cThmSDRORk8tWm1KaWUzZUtFMGM5bnliaU5nUjVjSC04QW4teUUzR3dQRGEtVm0zOA?oc=5"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "noticia",
+   "title": "Um problema muito humano está a impulsionar os ciberataques com recurso à inteligência artificial - CNN Portugal",
+   "source": "CNN Portugal",
+   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOSE1wdEtVT0Z1Zmt0ZThMV29WbjVJaVkwYnVpUTN0aWszTVYtOUE1MXFraFR5SlVPelY2RlBlbDNIb3hLX2NMem5PV0kxNU5mUFYzUFA4S2JKMHVGeWN6N1JoWXUyLUQ5NnZKV2JWUVRBZ0xqR2FHRm5ndWFXUVFZTVZXZEhjY3hFbmJKb1liNFZkVTRTZ3NTZEt3aG9qbnhkaGs2bzVJVlQ3bGxsQWk1dzRtMVNLT3ZMQkFnSGJ3ZWxLeVdkMmxLcVZnajJZQXl4V2tNMi15clhnOFJqR3BSM2JyMWFNeWlOWGVHeWZYVXZ6VkVtOFo5SmNTbFd2bWNoRW5FNVhPdnN4Y0ZxRzltZU9ZNmxxektEb20zNGNhRG8?oc=5"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "noticia",
+   "title": "Tecnológica Dominios.pt alvo de ciberataque que acede a dados pessoais de clientes - CNN Portugal",
+   "source": "CNN Portugal",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxORGNXdkt6UWFjcThCbXN4V2hjLWcwWEN6YWcxM29kSUNqRWFwcDlPVWJKSE53aDJpaFctUU4zd1NwdVlrcnNqNVdKd2p5SVRTVGdkRElnYVZMSlhCeE56dnVTV21sYk5oTXQwV1ZxSzdkTm5NeW9sakhxa2dwZjc3NkJnZERVRzRYNVJnLXJsTlRBeE1YcWZTMExqSC13TEZWcTFfb1BlalpBUThGSk14WVdXaTBBVThOdU10VHh1eDJSTzR1Q3ZCZVM5Ty0tN3hyMjd0bVFfREYzUWJKbDJBTWpJaVB6TVByYzc5UHJlRU91emZNeS1pM0FIUQ?oc=5"
   },
   {
    "date": "2026-12-21",
@@ -389,6 +557,13 @@
   {
    "date": "2026-12-21",
    "kind": "noticia",
+   "title": "Escalada dos ciberataques na Europa faz parte da \"guerra híbrida\" da Rússia: \"Uma ação concertada para disromper a vida dos europeus\" - CNN Portugal",
+   "source": "CNN Portugal",
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOcEVQWGt3TzVoOVJOOUdFYVdnU01xenRFaWI4Nm1qaTR0VXZxTFRORmxWcmtKb3lUUHdaMV9DRFRXUkk2bkw0TFlUYV83QWFNLWtTYWRfVlQwQVJRV0R0Tlo5OTZ0M1czOUJnRDFDZXd6VEZIUGY5ZG5OdnY0V3lKWkNNRUs1RzBPel9OZGp6NnViTE1SVjgtVURfZ3BpNlBlSlBaR3lpNVBodkktZzMtMWcxWDVROGVRNHdGVzIxOVhRblFNOGJvLW5wNXB5dW1WbjN5RnZoV01XV2ZNQjR3YzB6cUhhN0gxdWRDSmJGMlVuMzVfQ0d1am5DMlhGVXNKWkI4dGRTam5aTkJOdGpEdTVnMUVCQQ?oc=5"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "noticia",
    "title": "EPAL: ciberataque mantém portal da empresa de águas fora do ar - Distrito Online",
    "source": "Distrito Online",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVzd1QTFtMGtiRXRUVlE0TVgybllrTzdKM3AxNEU1cEJpSXBnUHB4bnhlZDBTZHNOSXB0WHZPWkJ1Z0VyZ2Fpa0p0cU5BN2pMa3lkSkJYNjJ1Ui1vaWF3T3ZTQXpaYlpUWmxyU1NtTDR5bEV6bW5lZW1HM1BFTmdUem53aDJUUUk4aGlHMkpqcXUtOG5wbDJFcFRQNHBWZw?oc=5"
@@ -406,6 +581,13 @@
    "title": "Cidadãos pela Cibersegurança exigem à CGD mais do que um comunicado após ataque informático - Correio da Manhã",
    "source": "Correio da Manhã",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMTVwNGpFUXFtX0JrM3FXcWFKWFZBdW15ODFFTVJhX3l1Q19NY3duV25vanFwalVsQjdHMkxQQ2RYRkpxRlQxNV9nYUNDZHZlZDZBUFl6Yktzb1MwNjlKRFBaNUsySGxER1RLbWZUV3ByNDJJbGhIdVBBaE9XWEVFVE5GVWlsT2RNd054SGZKN01UNTRWbF9yOHhlSVNRNjhrZ29Nc0JaV1VOaHZDcUVvVXBLQXl3WFZQOWgwRDk2VVdaTkZGU1NFOGNSWVhsRzjSAcoBQVVfeXFMT3ZVM3ZmX3VwVFBhTHdlWVY3aWhBQW9uN19oSUVGdnFtSkxBdXpYNGJUcllmZlE2RHNaY1FyQWhvdFdndFktSS04Mk81RjN4ZnI5V2IzaHpNcnY5QnZDLXVPTGRtWHFLV2xROWpkaWwxQ3FRSUU4UC1BRmt2RTVSanpaOFJoVEk4Snc1MWJOaWZhYzduWm5oMTVDSzFIMS1IV21rUVlLdE5UQlJzMXdCaWdmV3RNVmNNZkp5VjhubjdTOHdvcmpyNklkZw?oc=5"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "noticia",
+   "title": "Ciberataques aos bancos podem repetir-se: o que devem fazer os clientes para proteger as suas poupanças? - SIC Notícias",
+   "source": "SIC Notícias",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNZkNXbVpod1pia3lidFhxVGR0c1l4Q2RxTFBtRXJwc3lkb2ctSmF3LXcyUEZBZ2dCdk51RzU1blcwM0hsYkdpRU5fWjdKQVN3azBZNlI0cDlDZ1ZZSVhWc2l3R29wUmN0MWU4Z25QaDVOU25sUkdLakFlTE1sOWVOdE9zVjlyTFFOQ015YnFldmpBOHRZSGdyNG4xWGFzMmJEYlRjMC1CcV9BRmo1RElXRzJnM0F3ekttMjhqZUR5NE5jZFhBOWZiUllMUXhERjZOYThfemM5cnhjLU1XOXFiSjRwQkZMUkhpME9WQzNR?oc=5"
   },
   {
    "date": "2026-12-21",
@@ -431,6 +613,20 @@
   {
    "date": "2026-12-21",
    "kind": "noticia",
+   "title": "Ciberataque à CGD: Governo reúne órgão máximo de segurança do ciberespaço - Expresso",
+   "source": "Expresso",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOVEM5Y090TmRKbHNHNlh3RzFONS04dklCT3hyRWVlTmZCZlBVaUplbkttUkg2QW5iVlF0SmllWFJhSmtDSFlxUnY1NXdyQ2ZLTHB0cC0zRzFFNDNZZEdKaFZxSEFyUHl0QldDUEtUY1NIblpkMGZBQ3FNam12UWdYbmRBRS11QnFQdUxnTUlIcTZSMno5cXBONnhHLWpLal9JRDNKdi1QNW1NRnp4RzZCU3RqVjFHekk3X2pmSU9qRzBZcEI4VkJiMDU5VVg3RlBDNGg2cjh0TjFuWS1pb1VreXdJYnB4eUEtZlU4MkYzVWtzWWE3?oc=5"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "noticia",
+   "title": "Ciberataque à CGD: \"não há indícios de entrada nas contas e fuga de dados\" - SIC Notícias",
+   "source": "SIC Notícias",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOE5heHpsWTZZVWR6S2czRkFQUUJEbFlJS0JZZHY1bnRIbTktLUlIazVaeC1wM29sSDluUWlBMTgtaGpVTWd5d0hQbTE4STlod1o5YXRRM2c2V2NKZm1RZlFHcHdKLS1DSk82OWpjTTdneXNjT0JNOVFfUGNhTXZfVG1neG91RW1rT2V6OHd0Tk55V3dkQ3FaaTU2ZFpmSWJuU2NoSmxLaWVDNWJIaUYwbjkzcGV6ak9fQWdyYkFWXy1rNnc?oc=5"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "noticia",
    "title": "Ciberataque à CGD obriga à suspensão do site e da aplicação do banco - Jornal SOL",
    "source": "Jornal SOL",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNME12Y0FyNDRxcnpTdzYzN1QtTDZBZEgzZ1l3SS1tSWZLVVRtVFlmYzJLbm1kZFpCSHI2VmlhT01rUVRwa0h4b0FWQ2I5ZzBsWjBqSVZFVUVPMjhjM0JhN1BMSkhmMDJMa0x4V082Tjd2djZjWjRKdU9sZmNGc1ZyZVR5X2NqcTk1ZFNEMVU0UklIdFRUSWlFdGU2cElFenlQMWxlcEJsYW1xaVZQcFVFbEFaTFRXRV9FdE5kSjRQUUkyMVpTUUZTLUlkbUdRZFdVZ25xV0xMOA?oc=5"
@@ -452,6 +648,13 @@
   {
    "date": "2026-12-21",
    "kind": "noticia",
+   "title": "Ciberataque a fornecedor do grupo Ikea expõe dados pessoais de clientes - CNN Portugal",
+   "source": "CNN Portugal",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOU2pIemtQX2RzM2FkQ1g4OWtLd0JVaEtqaS01OUdSdHNDNkFLLTFWZnM0TnJ2SHVmVFRiVUZEWEJtS1dKb0dQaXllSl93b0FlSkFRTWZESU9VeXg5RUQ1WlRqLUVQNUhKR2g5aWt4SGN6b0RlNjhRMlUwcndTbEZ5anRTTF9hNUtuUHh6S0tDQzl3UVVrcjUwaWFHMUFfVElHU2xyVFhWUGVfb2VqbXoyazQwT3hrTHJ5T1JnYWhiOUJudW5ocFNCdlVmVkR0U3paNDBuTVBtN3hyUGtoeGViWXhyMA?oc=5"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "noticia",
    "title": "Caixa alvo de ciberataque. Serviços devem regressar em dois dias - Jornal Económico",
    "source": "Jornal Económico",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUVV1ZDhmaUhSbXFzQ3BfN3VrNzh2clg5eVVnMnF3WTF2SXlKOVV0UTFPd2hQOGRDS0gwQ05ORF84VnBFZXBJNDhjYlUweWNEaTZ5b1dkN01DWFlnTWtpTmtjQXhIcDVXZk10QjFET093SjV1a0xsMnlCb2pFLVg3RmhialE1NFJjLW5wWGVIRExNWDZKRFVOb3Zmd3hYNnM3eWdLc0dfeWdoZWtFQ2hMRkZn?oc=5"
@@ -459,9 +662,23 @@
   {
    "date": "2026-12-21",
    "kind": "noticia",
+   "title": "Caixa Geral de Depósitos é alvo de ciberataque e deixa 2,6 milhões de clientes sem canais digitais - Público",
+   "source": "Público",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOLUJac2pUQUdTbUdWcWZxUWw0Z0xqeVlTMm56cmRxNlZpZkV6TFpZcl9aRVZtT2pHYW5PSTdHNEtoMGE1Um9Od05EWXVrVFdpQWYyX1hDLUd2M1VfcFhvcjJpczhudkZTb05WVGh2RGNrcGJ5c2ZSWXZXT3pON2NESk1lT25WWWZnNkZNMzRJZWtJMk51VE9vamVUbU1jd216LW1OWUUtMXRRVExYcFpSYXE4WjRjdW16bnkyRnY0ZnFhRE4tQzhZ?oc=5"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "noticia",
    "title": "Caixa Geral de Depósitos confirma que foi vítima de ciberataque. Site e aplicação estão indisponíveis há três dias - ECO",
    "source": "ECO",
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMEF3QkkyM1o0ZC04M0ViZkNmSnVRekMxNVBBTFljUnFzVG9CYzhNd25tWnFJeWdQdjZQamM4V3lVLVgwSXI4Q0tXUmlrRmxCVGZ1TjZLOE5xenlwOEpPWFlCVEVCT0JkS25ORTJTUEtuWWNOWHlsWkV2dXpKMWtFQUdIUm9YakpLZ0hTMEc1SE83QXBBdzdGUERKb25YVmc4VElqNnJ0NmljS3M0TkxHU01sRDZzQTJKNTh1akgxdGwxeWdINkdHT3Jzb1FHS1V3dElpOFF3UU1mUXNTa2c?oc=5"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "noticia",
+   "title": "Caixa Geral de Depósitos confirma que foi alvo de ciberataque. Planos de contingência \"ativados de imediato\" - RTP",
+   "source": "RTP",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQREhBZGxPT0hPSkQzYmxhOExwYnliTlRSdFJPT3RTN0pnWjdHNVRLVjB3MVlQalRMWk5sV2pPN1NKZUpBMDgybTFaSXRZVXlUaVpFN3VpMk5YUTlqX3BTTmg5d3BEU3NyMEwtVFp6cTQyUkZHcVUzSld4Ny1TNldnVHNLMVNieXp4aHRYRjZuMDhaMk1waUJSdGNBUm5wNl9SVVNSdDI5a0dkS2NET3FvTkVEQnJtUGt4QlZkWnU0cEtSdk5ja2U5QW9Bc3hkdEQ0UlVmWjlQWlo4cU5nQ19lTDhQbkVZdw?oc=5"
   },
   {
    "date": "2026-12-21",
@@ -522,6 +739,13 @@
   {
    "date": "2026-12-21",
    "kind": "noticia",
+   "title": "CGD retoma progressivamente a disponibilização de serviços afetados por ciberataque - CNN Portugal",
+   "source": "CNN Portugal",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNcWZyU3VPR1pqaFdCV01YOTBnd0pkOUd1MHNxSkh4cmRXd0pFSVdsTUpyY2tRcFJNN1U5WEd4cUwyTDdRd2V5RTlVNHYtd0ZNSGZJNWczNV9rMFJ4MlJkYUZTcXR4NGpmYmRlTi1MSE1nYlp1RGc1Wk1VazZrc1liV3BvSV9qVktjcmZOUFh2eUJzdjlFTlpKUlIwMUV1VjF6ZUY2ZlVDUHBWdFJOV2pZdUNTTGY3QlNyR1FvVDhCcnJIUEhCdlhNNWZuVDRxdkZWa2s2QlMydnpsTXM5cVR6Vy0zNGhwYnZ3ZDVaLV8xV1NWQUkxRXhucnBZTlNqTjZabUNj?oc=5"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "noticia",
    "title": "CGD faz (novo) ponto de situação sobre resposta ao ataque informático - SIC Notícias",
    "source": "SIC Notícias",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQajh1X0dCbm95QlhkZi1qbGhEWTBuTjJtczdQR3RTaTQtZ09yM1pMdkdPOXFGcWFJYWY0RU9ienhmM0pUQVZiQlhiYzNIdkZhMnZMVTFrNmpfdkYtMWZDMHFqMDVuWTBfcVp3OGdTZGhuSmxWbktUVFdWTnhpTWRWYmxzQlZvOFBqN3JYbkRORHhmZUFINW9Gd1JqM0NjcG9nUDZ2WTJadkJMNDNMZVF2ZFN6S2xobFo2WnhPYlQycEk0dw?oc=5"
@@ -532,6 +756,13 @@
    "title": "CGD alvo de ciberataque: instituições bancárias “estão devidamente protegidas” e preparadas - SIC Notícias",
    "source": "SIC Notícias",
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTEVaaF8talhrSXlnUy02amVxQlo5M1BlWXRNSnZ2Wld6VDBncWcxWF9MZEFHQzlpbmI1blk4TEZGYThWS1ZOM29rVU1PQURTeWpheDZqMDQ5cmhaWlpQeG9aSzktMW9HMnBOX09tTE1udmtVVGdVT2RRZHVxWUM3M0FOOFJiZ1Q1NzVoSWFpWU9uSmEwa2V0Z3prdEE2dFdEMXJ6R0NZbnJKdmp1LWdITnB4Y295Ynh5ekM0dWpWeTItczN1ZHFTVnNOVjRYRXd4RFBJT0pMa1Z6Zw?oc=5"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "noticia",
+   "title": "Bruxelas disponível para apoiar UE face a ciberataques à banca e serviços públicos - CNN Portugal",
+   "source": "CNN Portugal",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNS2U0T0p3UlpGY1FkVXo4VzdTUUZFQVdWbkpZQTJKUVR3OGR0LVJMYjloQkx4MkdVdjlvRHNMUzdESjFockFMZ29kM3ZnTWd3RmtXejlQc2RrVlJVcld3amZZaWthX0h1LUNYbUZ6R2t5OGdWVVpmRFpZaWh5MmcwSHVrczY0M3hRR2kwbHp3NEpDVU9oTFZtcl9UeHR0VnF4cmY1QVpCMER4dmJHcVlJRVRGeTBnUl9GQ0tZa0VSRlBFYUFFZGZFTW1LZ0VvZllUY2RaMmhtU2d2T1FMMHI3cVVxLTcyNlU2MlJPZWRUVjl6X1BOYk0wY1hpMkhMQ2VQNlZFRQ?oc=5"
   },
   {
    "date": "2026-12-21",
@@ -837,6 +1068,13 @@
   {
    "date": "2026-12-18",
    "kind": "noticia",
+   "title": "Ciberataques sobem 50% em Portugal e IA agrava risco - Observador",
+   "source": "Observador",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNUEJ4bnFWNGpzZ3gtWWJOYV9YRmpKVFNhemdSVnlHcWRUTGVjMnAzRlRBUy01dllRa2lmWHowTXhhVUJyem52LThxQ0Z0d2xIcVZzX0xQbjV6RU1XaVlzQUhCWEd0ajFtVDZiUFhXdlpQc2dzdzBPT0k2YUxoVFFWU2tNbk9tWjZBT2k1Vmh0NElRaG5xLWkxWjdjV0ZXZHYzcTNwSEc3OG5kRFgzWmJyUU5uR3dxME5KdG5GcWhFcXpRSE9rWjRoQXBESDdyaUZuZ3BnZi1yVVdndTc0MjJORDJR?oc=5"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "noticia",
    "title": "Ciberataques aumentam 50% em Portugal - Renascença",
    "source": "Renascença",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOU3hwck5LSjJQLUEtRjNpcVVFaGhQdEJlNWhNNFExMzdQcmVJbDNBVnZWLXhLUzFoWXRkejZtOEZqSXRoS3dWOGdzVGs1OW1NNGxFcTNtbWUwUjNyNkpybkI2cjRWUjhTSTA3MXdUUGNobUdsaTN4TW5uRW1PYl82U2pIYTlhY0ZEUXfSAY8BQVVfeXFMTVZ5UG5YRjNmMm8wVHdOc0Nobkc1MEFodXhjQWR6REk2eVppSEFfSklHaDRMcFlEYi13MUt5SEFpbW43T3pET3NEeTNJOWFmTlFGZ3FJR2NXQkRYdGY2d054ZE1HRnpyd0JYdC1aMy02MFhSejh0YlEtSXYyMlZZaXlhbFpxelRpNl9nc3B6dms?oc=5"
@@ -875,6 +1113,20 @@
    "title": "Tem uma Bimby? Empresa investiga possível fuga de dados de clientes - SAPO",
    "source": "SAPO",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOHFsVEtmNTVHYWN6VGV5SmdFVzVfZGJ5MXo1VnJoWVp5cnNMcHA4X2x2TnlBTXpMcHRURWZNUVZiMm9KMjM2Z1BZdVVDQnpKQ08yZlpKT3RKTkJCYU1CSXVmVTA1cm1xM2k1YXh4SFZ5THo3bzVyX0p5aTBadXdYTVN2Q1FqMGVDVFM3ODYzTE9lOWxERFJaaVZsQ1JDUjh2RE13ZmhZR2t0RUNJbllMSFhmU00?oc=5"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "noticia",
+   "title": "Dados pessoais expostos após ataque informático à Universidade da Madeira - RTP",
+   "source": "RTP",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUThxaHJ0WHhFRkIwbWxFNGRmY0QyVzlLdFhmRlpOaUxqaFNIWVJCR2pBejRSd0VSb0NPeXFlOGkybTFybTNMTmZLb2RCeVpaS1ZCcUdzUm84NEhmUHVlQ1lOa1BXd0hxeThJZ25yQmpYVXFXUmhVNkJhcktWbU9nY2RZSHpyR1Q5WlFfaUpFMEo0OVBIU2JxbFg4bThQbUZUaUpmZENJRHMwTDVsQ1ZQN3FoMzJndw?oc=5"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "noticia",
+   "title": "Ciberataque à Bimby expõe quase 5 milhões de dados de clientes e agentes - Correio da Manhã",
+   "source": "Correio da Manhã",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObHRsZG0wYlhzaUVZSlRGY2lOb2pDdjRyb1U4N0Z0M2oyTnZwYi1hdXI0WU5KNTdhcDVJcW5yOV9Bb3hnNVBNaE15T1U5S0t2azI4TzVKU3FaS2MtNzR2MGFtTmx2NXdtdUFoc2JoUmtVbFJuMzJUVXNqWS15b1ozMTk3QzdUMWh6cDlkZ0F2a054Z3pOYlZ4QzVkemYwRldYaDNLMjJ1VGMzeV9FOFIxcUtWSdIBrgFBVV95cUxNR2R1dWZIRld5UGdqU3VlU1FPc0FQSDNfd0N0QXl4X045SHVqOG5KOE1SeXpkQVR6RU9QYWYxa2VTRGpteThNZ0JMMU1ZVGhkYlItT19MYlBMVDF2MDRKN1Y3ajdiZWZfUzNqZ1ZtWmpKOTlSS2V2MXhvYkNUR0xHTDV6ZEhWejVUVlVwUFNoNEhCYXlrRTNoY1NHbnRUdVlPOVh2N1lNTG9YYUdfY1E?oc=5"
   },
   {
    "date": "2026-12-16",
@@ -1117,6 +1369,13 @@
   {
    "date": "2026-12-08",
    "kind": "noticia",
+   "title": "Site do Ministério da Justiça português alvo de ciberataque - Euronews",
+   "source": "Euronews",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPLVc4NXZadDdJQUJZemRjSTZNcDhaOXNfemxtODhQdVYtQ2thbk1DM2tDRW5qQ0JjWmZ3dEpXRFU0ZzV6a0VZQnBadU12Mm04a01NVlB6UTA3eG5Kcm52QkRnbGtzQjNkVU1hX1RGZENWelRjQnI0akVZR1QzM1BKNEdvcDdKRm1wVmJjZXVDRldvRExWNV9Cak1n?oc=5"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "noticia",
    "title": "Site do Ministério da Justiça alvo de ataque informático - Jornal de Notícias",
    "source": "Jornal de Notícias",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa1VYSkVndjFMQTdmRWdfX084bFRacXJUazUxNnZLN2NZRm4tQ2c1VHhWWjJqRTNyd2t0eEotLXJMUmhpbEFyQkJJTGFOOUx6cG10akZEVE5Tb1JjYm1Zb1ppeVhIZHVnRTlsNFh5Vlg2UEVjUWpWZ0NYWTNOWGdMb2t6TU1JTkF2Wks0TklZcmNIWHo3VFV0bU1vZUUxWEnSAZABQVVfeXFMUE1DQjFESmxOZEZsVGNaSnFGQzlCWEwweWlOYkRobjdoc1E1dE1aWnVpSHYzTS1USzdyTU1jU2hLVWc2X245XzR2cXJWM3otVGVuTVNxV2lVSGY5aHFnamdzZG5aWEN0cThVSmVBVkQtbGhBMldZN3pPS2F6WFBfOEYyeFNMMGRlSTFIbUVlaUx0?oc=5"
@@ -1155,6 +1414,13 @@
    "title": "Ministério da Justiça confirma “incidente de cibersegurança”, Centro de Cibersegurança e PJ estão a acompanhar - SIC Notícias",
    "source": "SIC Notícias",
    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQS1lmUkdXczVWYW03THJpay1RZjJnWmtmMHUwd1dPdmQxM3dvYWFxYnV1bGgwQlJENVpqRlFLVjRkQ1UwcUgzSnJvYWZHVEludUp5dnpEUFJIZDNSVHZ1d2cwYmtSS2hYWFQwNGEtUVE5RHZBOUZyLUdjQkFBTzRPNjlwUEZtMkZTNUs5dy1vTUNXeDJOa2lUdV9kWGczUDhCVkczYUtROU5kYU5saFhtN1VuZWdlTDQxVUVHVUZqVTJCZzlrOTV3ZVM4bG9xRFZaS052S1JrNXFUZXQ3OWdaa3Jfb2N5VWtqdElj?oc=5"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "noticia",
+   "title": "Justiça recupera, EPAL visada. Empresa do Grupo Águas de Portugal debate-se com ciberataque - RTP",
+   "source": "RTP",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVG01em5OMWV5RkphUm5CZlhJNUdxQmlkbzJqS2kycGxGWnpUaGtyUWp3LUp1UEVKUEpsVDgxUUhGekFsRV9IOUgxX3ZiOF9nY1NsMUQzd2pUT3ktVXIyeWlkaXdlNnA2Q3lhczI3Y2p2RHduSmJReW01OXFxQXJGQk9JcENxUHN5UGZKTTlZRkpkenI5UWQ1R3UxOGdyWEVJVkoxUkp3VG1pYlJhcTZzZlJiRDE5cEk4dUFyTUZhWUFSSFlHRS1ZNkk3bWdISzg?oc=5"
   },
   {
    "date": "2026-12-08",
@@ -1234,11 +1500,25 @@
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONTF3a0VfZzJIbi1uZHd3bDExZFd2dkg1VVhleHdVZlNaQVAwZE1TYUVMQTNIREdCQjVNeHI1X2RVQUVsZ0RpLWJlOFQteEtvdjRicEhLREsxNWVxbXFsRlFmekpUTzhVVmppcnVJZ1lqdF9GcHk3bVJtc0RCQTl3cDd6V2dJeTM2VDIxY0xWT1pZLTNBWWZsNGwyR21uRUNTLWdHd0tCenRRZExFRldmUEpCUzhDbGdBV3JtRXVrY0Nqd184?oc=5"
   },
   {
+   "date": "2026-11-24",
+   "kind": "noticia",
+   "title": "CIA foi alvo de um ataque informático que afetou informações não confidenciais - CNN Portugal",
+   "source": "CNN Portugal",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOdEd5Qi1iMl90STNLbGp0Tkg1TkpWT2dGVXI4TW5CYmJjQVl5RktlOVQ0d3VvbzlqMG5PWktkUTlsT25pY0c5NnhIdlVNZkFFWE9BV0ZSTlY2dWV5N1NZYVc5VUVBYm5uVFpPOTFaRmU2aVNlTmZPa1M5ZlgwOVVfYTQ0MFdyeDlVb29qU25TSnV5d1NUUVp4bk13RUU3bHYzanBCTHhZeEUyNDJwWHhsR0NiNGVZZ2NIbUM1TmJhNnlrU01raFp0MEhaOUpROUVIel8wNDVBTUVNdnR2UThCNVg5Z25xOE1aNnEybUZFWlBRcDJk?oc=5"
+  },
+  {
    "date": "2026-11-18",
    "kind": "noticia",
    "title": "Dark Web: alegada fuga de dados do Novo Banco expõe 55 mil registos de clientes - Pplware",
    "source": "Pplware",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPX3JDVlFuUlIwTDRwTmNpNWM2TWFWMnlmQ1J6NlgwN0t2YUs2M3lwV2lMdllaTjhOdWxwRjdNNTlUdTJTRlduc1JjSHpQUi1RUjZKeTZRb3Q1SjZPRDd2RlpRcFdWY0FiVmxEYnRpemRKcDF5R0doTXV4VlR5SDBEcEppTlJvMjg3OVprcHR6Mk9CMXRIYVRxNV9WMzBxS21iQTVmWjFveUlvdURtLVlMVTNlaGPSAboBQVVfeXFMTVdDcklNUWpod2ZQRWduMnBvd3hyY1RkWGt3c0wta1BoaHZXazZRdDBlXzgzT25XTml0SUpFWUZZSGxVTncxVjY4VTNuS2l5U0F6bzJzbDdtTFpIeWk3bDJSV3RrNFR0NDdEQVlKa3BwWmZjc2UzSHp3WjdPdkQ5SHk0alhtUTNHLTllWkpPeVF3N21nUnBkU0F3cXlpN241NnZKTTFNd004YUcySE9mbWRQY214cVBVTkRR?oc=5"
+  },
+  {
+   "date": "2026-11-18",
+   "kind": "noticia",
+   "title": "Ataque informático afeta cerca de 200 empresas nas áreas da aviação, comunicação e comércio - RTP",
+   "source": "RTP",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZ2Y4b0NkdkhVWi1USnQ2ME5oVXA1Tkw4dW04LVV6Nl9Ic0o5a0w3Z2NSZ2Rzc3BXQTd6WEc5U19SYkVhWVJIYzFPVkpFT3lmUjZKS1VRVm1mOGM2ekJiYllBcjRZQ3RLR1ZsVHhVUUFRdUZNbjEwWUsxSHRvb2dxbTU2MzFnNnAyYk9YNkVVU1V0b01SSDZEbE9IZU40cXNHNlNNTzFyYkZ3c1ZaRWNFdS1NY05YM2phSW12OWFOZUhEdXRuazVDZ2VzX05wRkpuQkE?oc=5"
   },
   {
    "date": "2026-11-17",
@@ -1330,6 +1610,13 @@
    "title": "Ciberataque à Worten expõe dados de clientes e prestadores de serviços - Expresso",
    "source": "Expresso",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeGN3aF9PVURqbnlabmViaEhGV1k4ZHJ0a2JrNy1nQWpKbVNBaExlTjhmSkRDajlrSVpKVkdtWlVMbENEdWNpeEVNTDFLOG0zX1oxQlFfb3dMSkZvYUZZOXFPdE0tU3JGYjcyOXgzNzJqR2xpWV9hVGRKOFFmRWhtb2R3MGhTTkM1YWgyQ2VwWEJ6Z1F5MTk1U3VhSkZ3Wm40ajlTV0czMFRnSEdUSUxxOGJDRm9qNGhCcHBkejJZelE0bWxaTzZj?oc=5"
+  },
+  {
+   "date": "2026-11-11",
+   "kind": "noticia",
+   "title": "Worten alvo de ataque informático. Dados pessoais de clientes afetados - Jornal de Negócios",
+   "source": "Jornal de Negócios",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQME9xQk5Xd3N4TUtoZk5vVXp6YmZzUlBVR2tZcEdPaFVoYTMyb2owV0ExUDRxZTZnUlZpcXc1ZU01QmFia2FQTkRVR0YyT1hBV3hDRWY5M255bW12cjhRZmM5RURESXpwcEpFeE0wRkg1Q0VnVFp4ZlVsUW04TUlZenM4NU8wWlpSNEtsX1drUHl6R21YenfSAZABQVVfeXFMT3dJSXBYRWtGYTJXc0syZnZDdmwxdVg4XzV6YXA1WVJQQXZEMWNJd3YwWlkzR013TThEdVJHMVJ1T3ZuZlZ5ZUJCb0dzeTNCQVQxa2thVzhxdXRHaG5hSlY0RWFwSUJtdk5udTJVTXVVbkJzb2tZdEFhWkJ2ZVpYd21KQ1QtOFlYRjV4VmtJdWlR?oc=5"
   },
   {
    "date": "2026-11-11",
@@ -2562,6 +2849,13 @@
    "title": "\"Ransomware\". Operação internacional com participação da PJ desfez rede de cibercrime - RTP",
    "source": "RTP",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTW5iMHZ4c0pkTi1qRU9DY2RWSnBLMkZTNVZ4YUFOM1pxLXk4RGNrcjBPN2VoN2Yxa1Zsekc0T0dpLWhEdkpaZXNaWmpqQ3pXWm53T2J1OUx1aWpJMzczVkVGUk1pVS1hU1F4ZTY3YXc2RFdYYW1PNE9pLWZ3c3FnZU5BUm1EOExmOWVrRHVTRDJubk0xOF9KYUUxMV9tLWJEN2pqXzJjREN5YTA2QlpPaWZQbkVDb1BKekkyMUpMUmUxUQ?oc=5"
+  },
+  {
+   "date": "2023-01-26",
+   "kind": "noticia",
+   "title": "Polícia de Portugal anuncia o desmantelamento do grupo Hive-Ransomware - CISO Advisor",
+   "source": "CISO Advisor",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUE9zNXlxbW1pdlhxSmZLSndSakZOcUVQa2FyUFFTQ05tcXBYM0ljdi0tUWlGNmpQLWVwMEtQbWt0ZGxJeXNOazdsVDBsZ2Z4T1lodzEyZkgxWVFnQ1cyaTdGeVE4RXVXX2ZwWElLN0ZUZkNHS21aOUJBQlRNbU90SlN0MmNnNXZfU2pVR1BBRGtmOUFRaEV3V20yZw?oc=5"
   },
   {
    "date": "2023-01-26",
