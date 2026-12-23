@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T16:46Z",
+ "generated": "2026-12-23T17:02Z",
  "events": [
   {
    "date": "2026-12-23",
@@ -5933,5 +5933,12 @@
    "gd": "2016-10-18"
   }
  ],
- "quarentena": []
+ "quarentena": [
+  {
+   "date": "2026-12-21",
+   "title": "Todas as empresas alvo de ciberataque \"comunicam da mesma forma\": \"Não dizem a verdade, dizem 'o site está em manutenção'\"",
+   "source": "CNN Portugal",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPZ0xZNmlYMm9uaEVGNmxacTQzQW9UMTFqVWJkT1FhSFUzN3FQMWNQa21yZTIxOWctTXUwMk51N0hybWNsX3VZdlZUVW16X09oQjUzR1Q3dnZNbG1WcXNnenlVVkkxSnZqY3JpVmo1SFNsTElmdW9RNndkbWpvZThQSUZvQmc2RHFWbEdZQ19GVlpJRmFyTldZRGhRY1BVTElWOUJPZXFVYXdqTjl5RWt4cXRsZ3dQeGJHazFhelIwMklacjV3VGxUWXFwcWs3eGo4WkNOSExqZkVRN1BINUhMNFEwbXk3azBZZkRTQW5nTm1SbTVIVktHX2RUeVFuRlpodG5N?oc=5"
+  }
+ ]
 }
