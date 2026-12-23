@@ -4,3 +4,4 @@ gh_token
 .env
 __pycache__/
 .backfill_state.json
+.arquivo_state.json

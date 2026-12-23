@@ -1,5 +1,5 @@
 {
- "_nota": "Curadoria manual (títulos revistos um a um): estrangeiros, explicações, opinião, estatísticas, simulacros. Aplicada pela recolha em cada execução.",
+ "_nota": "Curadoria manual. 'excluir': títulos rejeitados. 'aprovar': títulos sem sinal português explícito que revi e aceitei. Títulos novos sem sinal PT e fora das duas listas vão para quarentena.json.",
  "excluir": [
   [
    "2019-01-17",
@@ -640,6 +640,1624 @@
   [
    "2026-12-23",
    "Houve um ciberataque por dia a bancos em Portugal em Dezembro"
+  ],
+  [
+   "2014-01-20",
+   "Supremo condena BPI num caso em que empresa foi vítima de ataque informático"
+  ],
+  [
+   "2014-12-26",
+   "Xbox e Playstation foram alvo de ataque informático no dia de Natal. E depois veio Kim Dotcom resolver a situação"
+  ],
+  [
+   "2015-07-07",
+   "Detetados mais de 440 mil novos programas ‘malware’ para Android em 2015"
+  ],
+  [
+   "2016-10-21",
+   "Twitter, Spotify, PayPal e SoundCloud foram afetados por um ataque informático"
+  ],
+  [
+   "2016-12-12",
+   "Ransomware: uma pessoa atacada a cada 10 segundos"
+  ],
+  [
+   "2017-05-13",
+   "Ataque informático. O que foi, como se espalhou, quem o travou"
+  ],
+  [
+   "2017-05-14",
+   "Ciberataque pode regressar com uma segunda versão melhorada"
+  ],
+  [
+   "2017-05-15",
+   "Ataque informático roubou filme da Disney. Hackers pedem resgate"
+  ],
+  [
+   "2017-05-15",
+   "Ciberataque do vírus informático ‘WannaCry’ alastra-se à Ásia"
+  ],
+  [
+   "2017-05-15",
+   "Infografia: Como funcionou o ataque de ransomware?"
+  ],
+  [
+   "2018-02-19",
+   "António Guterres: “A próxima guerra será precedida de um ciberataque”"
+  ],
+  [
+   "2018-04-10",
+   "Vídeos de música no YouTube alvo de ciberataque"
+  ],
+  [
+   "2018-08-01",
+   "Um ataque informático levou os funcionários de uma cidade no Alasca de volta às máquinas de escrever"
+  ],
+  [
+   "2018-09-06",
+   "British Airways investiga ataque informático que terá afetado 380 mil cartões de pagamento"
+  ],
+  [
+   "2018-09-28",
+   "Ataque informático ao Facebook expôs 50 milhões de contas"
+  ],
+  [
+   "2018-09-28",
+   "Ataque informático ao Facebook expôs 50 milhões de contas. “Isto é sério”, diz Mark Zuckerberg"
+  ],
+  [
+   "2018-11-17",
+   "Partidos admitem mexer na lei para evitar nova fuga de dados em 2019"
+  ],
+  [
+   "2018-12-05",
+   "Centenas de milhares de emails roubados em ataque informático ao Partido Republicano"
+  ],
+  [
+   "2018-12-18",
+   "Um terço dos consumidores foi vítima de ciberataques enquanto fazia compras de Natal"
+  ],
+  [
+   "2018-12-27",
+   "Uma falha global, problemas no Facebook e dados roubados: a ciberinsegurança de 2018"
+  ],
+  [
+   "2019-01-06",
+   "O cérebro humano pode ser alvo de um ciberataque?"
+  ],
+  [
+   "2019-01-31",
+   "Airbus alvo de ataque informático. Contactos e dados de funcionários afetados"
+  ],
+  [
+   "2019-02-11",
+   "As notícias também são alvo de ciberataques"
+  ],
+  [
+   "2019-03-06",
+   "Cibercriminosos trocam ataques de ransomware por criptojacking"
+  ],
+  [
+   "2019-07-08",
+   "British Airways multada em 204 milhões após ataque informático a 380 mil cartões de pagamento"
+  ],
+  [
+   "2019-07-23",
+   "Ciberataques custaram, em média, 4,2 milhões de euros"
+  ],
+  [
+   "2019-07-24",
+   "Equifax com acordo de 700 milhões após ciberataque"
+  ],
+  [
+   "2019-08-07",
+   "AIG responde primeiro pelo ciberataque ao Capital One"
+  ],
+  [
+   "2019-08-12",
+   "Telemóveis e relógios inteligentes são cada vez mais alvo de ciberataques"
+  ],
+  [
+   "2019-08-21",
+   "Mais de duas dezenas de cidades no Texas “reféns” de ciberataque coordenado"
+  ],
+  [
+   "2019-09-12",
+   "AON com novos números: Ciberataques podem atingir 6 biliões"
+  ],
+  [
+   "2019-10-21",
+   "Bancos cada vez mais vulneráveis a ciberataques com digitalização"
+  ],
+  [
+   "2019-10-28",
+   "Empresa alemã é a mais recente vítima de “ransomware”"
+  ],
+  [
+   "2019-11-26",
+   "Ciberataques a governos estão a aumentar, mas colocam riscos limitados aos ratings"
+  ],
+  [
+   "2020-01-12",
+   "Travelex fica offline após ciberataque"
+  ],
+  [
+   "2020-01-19",
+   "Investigação internacional e fuga de dados revelam como Isabel dos Santos construiu fortuna"
+  ],
+  [
+   "2020-01-25",
+   "Sonangol alega que foi um ataque informático que destruiu documentos financeiros da petrolífera"
+  ],
+  [
+   "2020-02-05",
+   "Bouygues Construction é vítima de ‘ransomware’, cibercriminosos pedem 10 milhões"
+  ],
+  [
+   "2020-03-31",
+   "Teletrabalho: phishing e ransomware espreitam, avisa Beazley"
+  ],
+  [
+   "2020-03-31",
+   "“Pandemia está a originar o maior volume de ciberataques que já vimos”"
+  ],
+  [
+   "2020-04-17",
+   "Covid-19: Centro Nacional de Cibersegurança identifica 71 casos de phishing até Abril"
+  ],
+  [
+   "2020-05-19",
+   "Dados de cerca de 9 milhões de clientes da EasyJet comprometidos devido a ciberataque"
+  ],
+  [
+   "2020-05-19",
+   "EasyJet alvo de ciberataque. Dados de 9 milhões de clientes em risco"
+  ],
+  [
+   "2020-05-19",
+   "EasyJet foi alvo de ciberataque “altamente” sofisticado. Dados de nove milhões de clientes comprometidos"
+  ],
+  [
+   "2020-05-19",
+   "Companhia EasyJet diz que foi alvo de ciberataque"
+  ],
+  [
+   "2020-07-03",
+   "Ciberataque: porque é que as empresas atacadas não"
+  ],
+  [
+   "2020-07-03",
+   "Ciberataque: porque é que as empresas atacadas não falam?"
+  ],
+  [
+   "2020-07-15",
+   "Contas de Twitter de várias personalidades, incluindo Barack Obama, Joe Biden, Bill Gates e Elon Musk, alvo de ataque informático"
+  ],
+  [
+   "2020-08-12",
+   "Plataforma No More Ransomware bloqueou 140 famílias de ransomware"
+  ],
+  [
+   "2020-09-02",
+   "Mapfre vai compensar clientes após estancar ciberataque"
+  ],
+  [
+   "2020-10-01",
+   "Uma das maiores cadeias de hospitais americanas alvo de ciberataque"
+  ],
+  [
+   "2020-10-13",
+   "Cibercrime: Líder britânica na corretagem de seguros sofre ransomware"
+  ],
+  [
+   "2020-12-01",
+   "Embraer revela ter sido vítima de ataque informático"
+  ],
+  [
+   "2020-12-01",
+   "Embraer alvo de ataque informático"
+  ],
+  [
+   "2020-12-01",
+   "Fabricante de aeronaves Embraer sofre ataque informático"
+  ],
+  [
+   "2020-12-09",
+   "Agência Europeia de Medicamentos foi vítima de um ciberataque"
+  ],
+  [
+   "2020-12-09",
+   "Agência Europeia do Medicamento foi alvo de um ciberataque"
+  ],
+  [
+   "2020-12-09",
+   "Agência Europeia do Medicamento foi alvo de um ciberataque que pirateou documentos ligado à vacina da Pfizer"
+  ],
+  [
+   "2020-12-10",
+   "Agência Europeia do Medicamento garante que ciberataque não afeta a aprovação de vacinas"
+  ],
+  [
+   "2020-12-10",
+   "Ciberataque à agência europeia pirateou documentos ligados a vacinas"
+  ],
+  [
+   "2021-01-11",
+   "Banco central da Nova Zelândia foi alvo de ciberataque"
+  ],
+  [
+   "2021-02-23",
+   "Fuga de dados e espionagem chinesa? Os problemas de segurança da app Clubhouse"
+  ],
+  [
+   "2021-02-25",
+   "Ciberataques a indústrias que tentam dar resposta à Covid-19 duplicaram em 2020"
+  ],
+  [
+   "2021-03-23",
+   "AEPD aponta Mapfre como exemplo de resposta a ciberataque"
+  ],
+  [
+   "2021-04-27",
+   "Ransomware cresce 400%. É principal risco cibernét"
+  ],
+  [
+   "2021-04-27",
+   "Ransomware cresce 400%. É principal risco cibernético nos seguros"
+  ],
+  [
+   "2021-05-12",
+   "Ciberataque a oleoduto desencadeia pânico e escassez de combustível"
+  ],
+  [
+   "2021-05-17",
+   "Axa Partners sofre ataque de ransomware na Ásia"
+  ],
+  [
+   "2021-06-17",
+   "Biden deu a Putin lista de infra-estruturas críticas “fora de limites” a ciberataques"
+  ],
+  [
+   "2021-07-05",
+   "Joe Biden ordena investigação a ataque informático que parou centenas de empresas"
+  ],
+  [
+   "2021-07-05",
+   "Rede social lançada por ex-conselheiro de Trump alvo de ataque informático"
+  ],
+  [
+   "2021-08-02",
+   "Covid-19. Maioria das empresas sofreram aumento de ciberataques"
+  ],
+  [
+   "2021-10-07",
+   "Twitch confirma que teve fuga de dados"
+  ],
+  [
+   "2021-10-08",
+   "Ciberataque à plataforma de videojogos Twitch revela salários e código fonte"
+  ],
+  [
+   "2021-10-28",
+   "Accenture admite que impacto de ciberataque pode m"
+  ],
+  [
+   "2021-10-28",
+   "Accenture admite que impacto de ciberataque pode materializar-se nos clientes"
+  ],
+  [
+   "2021-12-02",
+   "Dona da Verlingue deteta e trava tentativa de ciberataque"
+  ],
+  [
+   "2022-01-20",
+   "Cruz Vermelha quer explicar a piratas informáticos riscos do roubo de dados de 515 mil pessoas"
+  ],
+  [
+   "2022-02-03",
+   "Microsoft intercetou 35,7 mil milhões de e-mails de phishing"
+  ],
+  [
+   "2022-02-04",
+   "Grupo de media News Corp foi alvo de ciberataque e"
+  ],
+  [
+   "2022-02-09",
+   "Líderes de tecnologia avisam: ransomware é ameaça real à segurança pública"
+  ],
+  [
+   "2022-02-22",
+   "Falhas afectaram 40% da rede de pagamentos da SIBS. “Não foi ataque informático”"
+  ],
+  [
+   "2022-02-23",
+   "Novo ciberataque a sites de bancos e ministérios u"
+  ],
+  [
+   "2022-03-31",
+   "Ciberataque na Iberdrola afeta dados de 1,3 milhõe"
+  ],
+  [
+   "2022-03-31",
+   "Ciberataque na Iberdrola afetou dados de 1,3 milhões de clientes"
+  ],
+  [
+   "2022-04-08",
+   "Site do PCP indisponível. Partido não confirma ataque informático"
+  ],
+  [
+   "2022-04-18",
+   "Projeto de financiamento descentralizado perde 182 milhões de dólares em ataque informático"
+  ],
+  [
+   "2022-04-18",
+   "Grupo Baloise sofre ciberataque com efeitos nos me"
+  ],
+  [
+   "2022-04-18",
+   "Grupo Baloise sofre ciberataque com efeitos nos mediadores"
+  ],
+  [
+   "2022-07-30",
+   "Theresa Payton: “Quando as criptomoedas estão em alta, os ataques de “ransomware” também estão”"
+  ],
+  [
+   "2022-08-12",
+   "Estou preparado para um Ciberataque?"
+  ],
+  [
+   "2022-08-27",
+   "Ciberataque atinge instituições governamentais do Montenegro"
+  ],
+  [
+   "2022-09-05",
+   "Ciberataques ao sector da saúde são uma realidade à escala mundial"
+  ],
+  [
+   "2022-09-05",
+   "TikTok nega boatos de ciberataque"
+  ],
+  [
+   "2022-09-16",
+   "Uber atacada por pirata informático. O motivo? O tratamento da empresa aos motoristas"
+  ],
+  [
+   "2022-09-16",
+   "Uber a investigar incidente de cibersegurança. Falha afetou sistemas de comunicação e engenharia"
+  ],
+  [
+   "2022-09-20",
+   "Revolut alvo de ataque informático na segunda semana de setembro. Dados de mais de 50 mil clientes afetados"
+  ],
+  [
+   "2022-09-20",
+   "Revolut confirma que foi alvo de ataque informático"
+  ],
+  [
+   "2022-09-25",
+   "Dados de saúde divulgados após ciberataque a hospital perto de Paris"
+  ],
+  [
+   "2022-10-07",
+   "Plataforma de criptomoedas Binance roubada em 103 milhões após ataque informático"
+  ],
+  [
+   "2022-11-12",
+   "Plataforma FTX investiga possível ataque informático após o seu colapso"
+  ],
+  [
+   "2022-11-30",
+   "Portal das Finanças ficou inoperacional, mas a culpa não foi de um ataque informático"
+  ],
+  [
+   "2022-12-06",
+   "“Todas as organizações devem preparar-se para um ciberataque”"
+  ],
+  [
+   "2022-12-16",
+   "Abanca multado em 3 milhões de euros pelo BCE por atraso a comunicar ciberataque"
+  ],
+  [
+   "2022-12-27",
+   "“Cada vez mais as organizações aceitam que serão alvo de um ciberataque”"
+  ],
+  [
+   "2023-01-06",
+   "Expostos 235 milhões de emails do Twitter após um ataque informático"
+  ],
+  [
+   "2023-01-24",
+   "Com ciberataques a aumentar, empresas não estão preparadas para a “guerra híbrida”"
+  ],
+  [
+   "2023-01-25",
+   "UNA nega roubo de dados de clientes após ciberataq"
+  ],
+  [
+   "2023-02-03",
+   "Proteção de Dados emite recomendações às empresas sobre segurança em ciberataques"
+  ],
+  [
+   "2023-02-22",
+   "Ataque informático leva rádios russas a alertarem para bombardeamento"
+  ],
+  [
+   "2023-05-25",
+   "Brilhante Dias pede desculpa mas insiste que fuga de dados da sala secreta é possível"
+  ],
+  [
+   "2023-06-07",
+   "Novo ataque informático derruba a plataforma de autenticação da Microsoft"
+  ],
+  [
+   "2023-06-25",
+   "Ano 2022 foi dos que mais ciberataques “de grande"
+  ],
+  [
+   "2023-06-25",
+   "Ano 2022 foi dos que mais ciberataques “de grande impacto” registou"
+  ],
+  [
+   "2023-08-07",
+   "Comunicação pode fazer a diferença para as marcas em caso de ciberataque"
+  ],
+  [
+   "2023-10-05",
+   "Ciberataques atingiram 120 países em atos espionagem impulsionados por próprios nacionais"
+  ],
+  [
+   "2023-11-02",
+   "Boeing investiga ataque informático que atingiu negócio de componentes"
+  ],
+  [
+   "2023-12-19",
+   "Presidente Lula da Silva defende regulação de redes sociais após ataque informático à sua mulher"
+  ],
+  [
+   "2026-12-23",
+   "\"Ensaios\" de guerra total? Os ciberataques do eixo do mal"
+  ],
+  [
+   "2026-12-23",
+   "Ciberataques. Construção Civil alerta para aumento de riscos"
+  ],
+  [
+   "2026-12-23",
+   "Ciberataques. Está a IA a facilitar o crime?"
+  ],
+  [
+   "2022-01-04",
+   "Revista da Galp indisponível mas empresa garante não ter sido alvo de ciberataque"
+  ],
+  [
+   "2022-01-05",
+   "Risco de ciberataques a empresas portuguesas é permanente"
+  ],
+  [
+   "2022-02-09",
+   "WannaCry? NotPetya? Estes foram alguns dos ciberataques mais mediáticos dos últimos anos em Portugal"
+  ],
+  [
+   "2022-02-14",
+   "CGD retoma serviços ao balcão e “online” e afasta cenário de ataque informático"
+  ],
+  [
+   "2022-02-15",
+   "“Sites” do Ministério da Defesa e de bancos ucranianos alvos de ciberataque"
+  ],
+  [
+   "2022-02-15",
+   "Portugal é o 31.º país mais afetado por ataques de ransomware"
+  ],
+  [
+   "2022-02-15",
+   "EUA é o maior alvo mundial de “ransomware”. Portugal ocupa o 31.º lugar"
+  ],
+  [
+   "2022-07-28",
+   "Impresa perde 2,2 milhões no semestre do ciberataque. Horta Osório será vice-presidente"
+  ],
+  [
+   "2023-01-06",
+   "Football Leaks. Defesa de Aníbal Pinto pede perícia e acusa PJ de descobrir identidade de Rui Pinto através de ataque informático"
+  ],
+  [
+   "2023-06-25",
+   "2022 com recorde de ciberataques em Portugal. Banca foi o principal alvo"
+  ],
+  [
+   "2014-12-17",
+   "Sony: Hackers ameaçam ataque terrorista"
+  ],
+  [
+   "2016-10-21",
+   "Depois do terceiro ataque informático, incidente terá sido resolvido"
+  ],
+  [
+   "2016-10-21",
+   "Twitter, Github, Airbnb... Grande ataque informático paralisa gigantes da Internet"
+  ],
+  [
+   "2016-10-24",
+   "Síria faz ciberataque aos meios de comunicação belgas por ocultarem atentado a Aleppo"
+  ],
+  [
+   "2016-12-02",
+   "Ciberataques: preparado para o próximo?"
+  ],
+  [
+   "2016-12-28",
+   "OSCE foi alvo de ataque informático"
+  ],
+  [
+   "2017-02-18",
+   "Empresa responsável por armazéns de enxofre alvo de ataque informático"
+  ],
+  [
+   "2017-03-14",
+   "Malware instalado de origem detetado em 36 smartphones Android"
+  ],
+  [
+   "2017-05-05",
+   "Campanha de Macron alvo de ataque informático"
+  ],
+  [
+   "2017-05-05",
+   "Campanha de Macron diz que foi vítima de um ataque informático \"sem precedentes\""
+  ],
+  [
+   "2017-05-06",
+   "Hollande promete resposta a ataque informático à campanha de Macron"
+  ],
+  [
+   "2017-05-12",
+   "Ataque informático. O Twitter enche-se de memes"
+  ],
+  [
+   "2017-05-12",
+   "Microsoft reforça segurança depois de ataque informático em larga escala"
+  ],
+  [
+   "2017-05-13",
+   "O herói anónimo que travou (ou não) o ataque informático sem querer e com 10 euros"
+  ],
+  [
+   "2017-05-13",
+   "Por dez euros, um \"herói acidental\" de 22 anos travou o ciberataque mundial"
+  ],
+  [
+   "2017-05-13",
+   "Renault admite ter sido afetada pelo ciberataque"
+  ],
+  [
+   "2017-05-13",
+   "Um ataque informático à escala global que dá vontade de chorar"
+  ],
+  [
+   "2017-05-14",
+   "Ciberataque atingiu 150 países. Teme-se nova vaga na segunda-feira"
+  ],
+  [
+   "2017-05-14",
+   "Microsoft considera ciberataque mundial um \"alerta\" aos governos"
+  ],
+  [
+   "2017-05-14",
+   "Perito que travou ciberataque avisa para o risco de novos ataques"
+  ],
+  [
+   "2017-05-15",
+   "Ciberataque ainda só rendeu 50 mil euros"
+  ],
+  [
+   "2017-05-15",
+   "Ciberataque é uma “chamada de atenção”, alerta Microsoft"
+  ],
+  [
+   "2017-05-15",
+   "Ciberataque: piores receios não se estão a confirmar"
+  ],
+  [
+   "2017-05-15",
+   "Revelada a identidade do “herói acidental” que travou ciberataque com 10 euros"
+  ],
+  [
+   "2017-05-15",
+   "Segunda-feira calma no rescaldo de um enorme ciberataque"
+  ],
+  [
+   "2017-06-08",
+   "Al Jazira alvo de ataque informático"
+  ],
+  [
+   "2017-07-05",
+   "Responsáveis do ciberataque NotPetya começaram a usar o dinheiro do resgate"
+  ],
+  [
+   "2017-08-01",
+   "Ataque informático na HBO: há informações de “A Guerra dos Tronos”"
+  ],
+  [
+   "2017-08-08",
+   "Guerra dos Tronos. Ataque informático à HBO agora ameaça números de telefone de atores"
+  ],
+  [
+   "2017-09-25",
+   "Ataque informático na Deloitte expõe emails e dados confidenciais de clientes"
+  ],
+  [
+   "2017-10-03",
+   "Yahoo confirma que ataque informático de 2013 afetou todas as suas 3 mil milhões de contas"
+  ],
+  [
+   "2017-10-17",
+   "Todas as redes wi-fi do mundo estão em risco de sofrer um ataque informático"
+  ],
+  [
+   "2017-11-21",
+   "Uber escondeu ciberataque que expôs dados de 57 milhões de utilizadores"
+  ],
+  [
+   "2017-11-22",
+   "Joe Sullivan, o ex-procurador que escondeu o ciberataque da Uber (e que esteve para vir à Web Summit)"
+  ],
+  [
+   "2024-01-03",
+   "O que acontece se o seu banco for alvo de um ciberataque? É o que o BCE quer saber"
+  ],
+  [
+   "2024-02-13",
+   "Vítimas de ransomware pagaram cerca de mil milhões de euros em 2023"
+  ],
+  [
+   "2024-02-23",
+   "O que fazer se foi vítima de ransomware?"
+  ],
+  [
+   "2024-03-22",
+   "Ataque informático ao parlamento cabo-verdiano atrasa salários"
+  ],
+  [
+   "2024-04-03",
+   "Ciberataque: propaganda russa no canal infantil Baby TV está a ser investigada"
+  ],
+  [
+   "2024-04-05",
+   "Propaganda russa no Baby TV? Rede de satélites Eutelsat não revela origem do ciberataque, mas mantém “alto nível de vigilância”"
+  ],
+  [
+   "2024-05-07",
+   "Ursula von der Leyen denuncia ciberataque contra o seu site de campanha"
+  ],
+  [
+   "2024-05-31",
+   "Dados de 560 milhões de clientes da Ticketmaster terão sido roubados em ataque informático"
+  ],
+  [
+   "2024-06-03",
+   "Milhões de clientes da Ticketmaster podem ter sido afectados por roubo de dados"
+  ],
+  [
+   "2024-07-19",
+   "“Não se trata de um incidente de segurança ou ciberataque”, diz CEO da CrowdStrike. Garante que problema está corrigido"
+  ],
+  [
+   "2024-07-26",
+   "Bancos conseguem resistir a um ciberataque? Sim, mas têm de melhorar resposta, diz BCE"
+  ],
+  [
+   "2024-10-01",
+   "Ciberataque é o maior risco para as PME"
+  ],
+  [
+   "2024-10-01",
+   "Ciberataque é o maior risco para as PME October 1s"
+  ],
+  [
+   "2024-10-16",
+   "Ciberataques: todos os cuidados são poucos contra os crimes na Internet"
+  ],
+  [
+   "2024-10-19",
+   "ECO Quiz. Trabalhadores pobres, Caso BES e ciberataque"
+  ],
+  [
+   "2024-10-23",
+   "Empresas deparam-se com ciberataques cada vez mais sofisticados e falta de profissionais"
+  ],
+  [
+   "2024-12-26",
+   "Ciberataque atrasa voos e interrompe venda de bilhetes da Japan Airlines"
+  ],
+  [
+   "2013-01-16",
+   "PJ acredita que ataque informático ao Tribunal da Relação do Porto foi crime de sabotagem"
+  ]
+ ],
+ "aprovar": [
+  [
+   "2026-12-22",
+   "Vaga de ciberataques atinge vários países"
+  ],
+  [
+   "2026-12-22",
+   "Governo ativa Gabinete de Crise em \"modo alerta\" após ciberataques"
+  ],
+  [
+   "2026-12-22",
+   "Ciberataques: ativado Gabinete de Crise em modo alerta por \"agravamento significativo\" na cibersegurança"
+  ],
+  [
+   "2026-12-21",
+   "Reuniões e plano para catástrofe. Como o Governo se está a preparar para \"perigosos\" ciberataques"
+  ],
+  [
+   "2026-12-21",
+   "Caixa foi alvo de ciberataque"
+  ],
+  [
+   "2026-12-21",
+   "Caixa alvo de ciberataque. Serviços devem regressar em dois dias"
+  ],
+  [
+   "2026-12-21",
+   "Após ciberataque à Caixa, Governo apela a atualização de softwares “com toda a rapidez possível”"
+  ],
+  [
+   "2026-12-20",
+   "\"BicPhish\". Doze detidos em operação contra \"phishing\" bancário"
+  ],
+  [
+   "2026-12-17",
+   "Vários detidos em operação contra esquema de phishing que terá lesado clientes do Eurobic"
+  ],
+  [
+   "2026-12-17",
+   "Esquema de phishing lesa clientes do Eurobic em mais de dois milhões | Crime"
+  ],
+  [
+   "2026-12-17",
+   "Doze detidos em operação contra phishing bancário com prejuízo superior a 2 milhões de euros"
+  ],
+  [
+   "2026-12-17",
+   "Doze detidos em operação contra 'phishing' bancário com prejuízo superior a 2ME"
+  ],
+  [
+   "2026-12-17",
+   "Doze detidos depois de 40 buscas devido a esquemas de phishing bancário"
+  ],
+  [
+   "2026-12-16",
+   "Ciberataque à Libax usou servidor para minerar criptomoedas. Hiscox quer investigar"
+  ],
+  [
+   "2026-12-12",
+   "Dados de \"pequena fração\" de apostadores foram expostos no ciberataque aos Jogos Santa Casa"
+  ],
+  [
+   "2026-12-11",
+   "Site e aplicação afetados. Portal dos Jogos Santa Casa alvo de ciberataque"
+  ],
+  [
+   "2026-12-11",
+   "António Costa está entre dirigentes vítimas de fuga de dados"
+  ],
+  [
+   "2026-12-09",
+   "Estado está a ser alvo de um ciberataque?"
+  ],
+  [
+   "2026-12-09",
+   "Ciberataque. Plataforma Digital da Justiça e 'sites' institucionais \"novamente acessíveis\""
+  ],
+  [
+   "2026-12-08",
+   "Governo diz que ciberataque não afetou Citius nem portal dos registos"
+  ],
+  [
+   "2026-12-08",
+   "Ciberataque à Justiça: se os hackers não acederam aos dados, \"foi por simpatia\""
+  ],
+  [
+   "2026-11-27",
+   "Plataforma da Câmara de Oeiras alvo de ciberataque que obteve dados de utilizadores"
+  ],
+  [
+   "2026-11-24",
+   "Sistema de Certificação Energética dos Edifícios continua suspenso após ciberataque"
+  ],
+  [
+   "2026-11-24",
+   "Adene suspende acesso ao Sistema de Certificação Energética dos Edifícios após ciberataque"
+  ],
+  [
+   "2026-11-24",
+   "ADENE suspende acesso ao Sistema de Certificação Energética dos Edifícios após ciberataque"
+  ],
+  [
+   "2026-11-23",
+   "ADENE sofre ataque informático e Portal do Sistema de Certificação Energética está temporariamente indisponível"
+  ],
+  [
+   "2026-11-19",
+   "IMT suspende serviços devido a ciberataque"
+  ],
+  [
+   "2026-11-19",
+   "IMT alvo de ataque informático. Serviços suspensos por precaução"
+  ],
+  [
+   "2026-11-16",
+   "Site da ASAE alvo de ataque informático. \"Hackers\" usam imagem alusiva a José Sócrates"
+  ],
+  [
+   "2026-11-16",
+   "Ataque informático à ASAE poderá ter comprometido segundo sistema ligado ao Estado"
+  ],
+  [
+   "2026-11-15",
+   "Site da ASAE alvo de ciberataque"
+  ],
+  [
+   "2026-11-15",
+   "Site da ASAE alvo de ataque informático com imagem alusiva a José Sócrates"
+  ],
+  [
+   "2026-11-15",
+   "Página oficial da ASAE foi alvo de ataque informático"
+  ],
+  [
+   "2026-11-12",
+   "Ciberataque ao Intermarché “foi situação pequena, mas um acesso perturbador”, diz líder dos Mosqueteiros"
+  ],
+  [
+   "2026-11-12",
+   "Ataque informático nos SMAS de Sintra divulga dados de clientes"
+  ],
+  [
+   "2026-11-12",
+   "Ataque informático ao SMAS de Sintra expôs dados de clientes"
+  ],
+  [
+   "2026-11-10",
+   "Web Summit foi alvo de seis milhões de tentativas de ciberataque em dois dias"
+  ],
+  [
+   "2026-10-27",
+   "Credenciais, endereços de email e números de telefone: o que o ciberataque 'roubou' aos bombeiros"
+  ],
+  [
+   "2026-10-24",
+   "Proteção Civil confirma ciberataque e aconselha “atenção redobrada” aos bombeiros"
+  ],
+  [
+   "2026-10-24",
+   "Proteção Civil confirma ciberataque e aconselha \"atenção redobrada\" aos bombeiros"
+  ],
+  [
+   "2026-10-24",
+   "Bombeiros de todo o país alvo de ataque informático"
+  ],
+  [
+   "2026-10-24",
+   "Base de dados dos bombeiros foi alvo de ciberataque comprometendo dados pessoais"
+  ],
+  [
+   "2026-10-24",
+   "13h Liga dos Bombeiros preocupada com o ataque informático"
+  ],
+  [
+   "2026-10-21",
+   "Ataque informático à Câmara de Ovar pode ter comprometido dados pessoais"
+  ],
+  [
+   "2026-10-18",
+   "Câmara de Ovar foi alvo de ataque informático e terá serviços encerrados até quarta-feira"
+  ],
+  [
+   "2026-10-08",
+   "Dados em segredo de Estado ficaram a salvo de ciberataque"
+  ],
+  [
+   "2026-10-08",
+   "Dados dos serviços secretos roubados em ataque informático"
+  ],
+  [
+   "2026-09-16",
+   "Comunidade Intermunicipal da Região de Leiria alvo de ataque informático"
+  ],
+  [
+   "2026-07-26",
+   "Metro Mondego sofre ataque ransomware e dados pessoais dos titulares de passe podem ter sido copiados"
+  ],
+  [
+   "2026-07-26",
+   "Metro Mondego admite roubo de dados pessoais de clientes em ataque informático"
+  ],
+  [
+   "2026-06-16",
+   "Alerta para campanha de \"phishing\" por falsos agentes bancários"
+  ],
+  [
+   "2026-06-15",
+   "MP alerta para forte ataque de phishing : burlões fazem-se passar por agentes bancários"
+  ],
+  [
+   "2026-06-09",
+   "Santa Casa da Misericórdia de Santo Tirso alvo de ciberataque"
+  ],
+  [
+   "2026-05-31",
+   "Fisco alerta para mensagens fraudulentas: AT avisa contribuintes sobre esquemas de phishing e links maliciosos"
+  ],
+  [
+   "2026-04-27",
+   "Ataque informático pode ter resultado em mais de um milhão de dados roubados dos cacifos Locky"
+  ],
+  [
+   "2026-04-16",
+   "Ciberataque expõe contratos e dados da Navigator na dark web"
+  ],
+  [
+   "2026-04-08",
+   "Secretas russas lançam ciberataque global para roubar informação governamental e militar, alerta o SIS"
+  ],
+  [
+   "2026-04-08",
+   "SIS alerta contra ciberataque das secretas russas"
+  ],
+  [
+   "2026-03-11",
+   "Ciberataque global tenta roubar dados sensíveis de governantes e militares, avisa SIS"
+  ],
+  [
+   "2025-10-28",
+   "Ministério Público alerta para esquema fraudulento de \"phishing\" que usa nome da plataforma judicial Citius"
+  ],
+  [
+   "2025-09-11",
+   "Clínica dentária Santa Madalena sofre “grave ataque informático”. Dados dos clientes em risco"
+  ],
+  [
+   "2025-06-28",
+   "Site do Conselho Superior da Magistratura alvo de ataque informático"
+  ],
+  [
+   "2025-06-28",
+   "Conselho Superior da Magistratura alvo de ataque informático"
+  ],
+  [
+   "2025-06-24",
+   "Dados de clientes da Generali Tranquilidade expostos em ciberataque"
+  ],
+  [
+   "2025-03-30",
+   "Jornal de Notícias, O Jogo e TSF alvo de ataque informático"
+  ],
+  [
+   "2025-03-30",
+   "Ataque informático afeta sites do Jornal de Notícias e TSF"
+  ],
+  [
+   "2024-10-17",
+   "INTELIGÊNCIA ARTIFICIAL • Veja aqui se o seu número de contribuinte/password foram apanhados na fuga de dados"
+  ],
+  [
+   "2024-10-17",
+   "Ataque informático. Várias plataformas do Estado estão inoperacionais"
+  ],
+  [
+   "2024-10-16",
+   "O que se sabe até agora sobre o ciberataque que afetou serviços do Estado"
+  ],
+  [
+   "2024-10-16",
+   "AMA sofre ciberataque. Roubaram os meus dados? E afetou o Portal das Finanças?"
+  ],
+  [
+   "2024-10-15",
+   "Dados do Portal das Finanças expostos na internet sem relação com ciberataque à AMA"
+  ],
+  [
+   "2024-10-11",
+   "Chave Móvel Digital. AMA alerta para eventuais falsos pedidos de senhas após ciberataque"
+  ],
+  [
+   "2024-10-10",
+   "AMA alvo de ciberataque. Várias plataformas do Estado não estão a funcionar"
+  ],
+  [
+   "2024-10-10",
+   "AMA alvo de ciberataque. Autenticação.Gov e o Gov.ID estão indisponíveis"
+  ],
+  [
+   "2024-10-10",
+   "AMA alvo de ciberataque e Centro Nacional de Cibersegurança está a prestar apoio"
+  ],
+  [
+   "2024-10-01",
+   "Aplicação Navegante alvo de ataque informático"
+  ],
+  [
+   "2024-04-29",
+   "\"Ataque informático\" exibe filme pornográfico nos ecrãs da cidade de Fafe"
+  ],
+  [
+   "2024-03-13",
+   "Ministério Público alerta para campanha de “phishing” a clientes da Caixa"
+  ],
+  [
+   "2023-11-24",
+   "Site da Sport Zone alvo de ataque informático. Dados de login e de encomendas comprometidos"
+  ],
+  [
+   "2023-10-09",
+   "Ataque informático à Câmara de Gondomar: dados roubados estão em leilão na dark web"
+  ],
+  [
+   "2023-08-07",
+   "Ciberataque: hospitais não conseguem contactar utentes que se deslocam para consultas"
+  ],
+  [
+   "2023-05-13",
+   "Politécnico de Leiria entre as vítimas da operação de ransomware Akira"
+  ],
+  [
+   "2023-01-28",
+   "Supremo Tribunal de Justiça alerta para campanha de phishing que usa logótipo do STJ"
+  ],
+  [
+   "2022-09-28",
+   "Forças Armadas alvo de ataque informático"
+  ],
+  [
+   "2022-09-15",
+   "Site do Sporting alvo de ataque informático"
+  ],
+  [
+   "2022-04-28",
+   "Ataque informático: Garcia de Orta garante que os dados dos utentes não foram comprometidos"
+  ],
+  [
+   "2022-04-28",
+   "Ataque informático. Garcia de Orta diz “não ter evidências, até à data, de que os dados dos utentes tenham sido comprometidos"
+  ],
+  [
+   "2022-04-26",
+   "Hackers exigem resgate para devolverem acesso a dados do Garcia de Orta"
+  ],
+  [
+   "2022-04-26",
+   "Garcia de Orta. Hospital sofreu ataque informático"
+  ],
+  [
+   "2022-02-11",
+   "Laboratórios Germano de Sousa estão encerrados esta sexta-feira devido ao ciberataque"
+  ],
+  [
+   "2022-02-10",
+   "O que se sabe sobre o ataque informático ao laboratório Germano de Sousa"
+  ],
+  [
+   "2022-02-10",
+   "Laboratórios Germano de Sousa foram alvo de ataque informático"
+  ],
+  [
+   "2022-01-05",
+   "Ataque informático destruiu arquivos do Expresso e da SIC"
+  ],
+  [
+   "2021-06-08",
+   "Seis mil certificados passados à mão após ataque informático"
+  ],
+  [
+   "2020-12-19",
+   "Ataque informático à Navigator obriga a encerrar servidores"
+  ],
+  [
+   "2020-01-19",
+   "APAF repudia ataque informático e apresenta queixa às autoridades"
+  ],
+  [
+   "2019-11-25",
+   "Operações da Edenred estão normalizadas após ataque informático"
+  ],
+  [
+   "2019-07-03",
+   "Fundação Champalimaud alvo de ataque informático “sem precedentes”"
+  ],
+  [
+   "2019-03-12",
+   "Cuidado. Há uma nova campanha de phishing que usa a imagem do Montepio Geral"
+  ],
+  [
+   "2019-03-06",
+   "Empresa de Santa Maria da Feira com prejuízos após ataque informático"
+  ],
+  [
+   "2019-01-07",
+   "Ataque informático expõe documentos da PLMJ sobre casos mediáticos"
+  ],
+  [
+   "2017-05-12",
+   "Ataque informático mundial. Também pedem resgate de bitcoins à PT"
+  ],
+  [
+   "2017-05-12",
+   "Ciberataque: Ministério Público a \"acompanhar atentamente\" a situação"
+  ],
+  [
+   "2017-05-16",
+   "Ciberataque: julgamentos em Guimarães com interrupções para actualizar computadores"
+  ],
+  [
+   "2018-05-11",
+   "Lusitânia esteve dois dias sob ciberataque"
+  ],
+  [
+   "2018-09-24",
+   "MP acusa 23 arguidos por ataque informático"
+  ],
+  [
+   "2018-10-02",
+   "\"Estrela\" do Técnico suspeita de ciberataque ao Ministério Público"
+  ],
+  [
+   "2019-01-07",
+   "Pinho, Salgado e Granadeiro expostos em ataque informático à PLMJ"
+  ],
+  [
+   "2019-01-07",
+   "PLMJ alvo de ataque informático. Há duas semanas emails do e-toupeira foram revelados num blogue"
+  ],
+  [
+   "2019-01-10",
+   "Ordem dos Advogados repudia e considera “inaceitável” ataque informático à PLMJ"
+  ],
+  [
+   "2019-04-17",
+   "Forças Armadas foram alvo de um ataque informático"
+  ],
+  [
+   "2019-07-03",
+   "Fundação Champalimaud foi alvo de um ataque informático “sem precedentes”"
+  ],
+  [
+   "2019-07-03",
+   "Fundação Champalimaud queixa-se de ataque informático sem precedentes"
+  ],
+  [
+   "2019-07-04",
+   "Fundação Champalimaud alvo de ataque informático sem precedentes"
+  ],
+  [
+   "2019-07-05",
+   "Montepio lança auditoria a fuga de dados de clientes"
+  ],
+  [
+   "2019-10-16",
+   "Ataque informático à Câmara de Vinhais paralisa serviços"
+  ],
+  [
+   "2020-01-28",
+   "Advocatus: VdA afasta-se do “Luanda Leaks”. Nega ataque informático"
+  ],
+  [
+   "2020-01-28",
+   "Vieira de Almeida também foi vítima de ataque informático, mas não apresentou queixa"
+  ],
+  [
+   "2020-04-16",
+   "António Mexia sobre o ataque informático: \"A nossa base de clientes funciona numa plataforma que não foi atacada\""
+  ],
+  [
+   "2020-06-25",
+   "Plataforma de jogo digital da Estoril-Sol alvo de tentativa de ataque informático"
+  ],
+  [
+   "2020-07-08",
+   "Ataque informático ao Portal das Matrículas não comprometeu dados pessoais"
+  ],
+  [
+   "2020-09-16",
+   "PLMJ desvaloriza ataque informático de Rui Pinto"
+  ],
+  [
+   "2020-12-02",
+   "INAPA confirma que “está a ser alvo de um ataque informático” - houve pelo menos um caso de “violação de dados”"
+  ],
+  [
+   "2020-12-02",
+   "Inapa alvo de ataque informático com violação de dados"
+  ],
+  [
+   "2021-04-16",
+   "Ciberataque à Coindu “custou” 2,5 milhões de euros na produção"
+  ],
+  [
+   "2022-01-02",
+   "Ataque informático é um “atentado à liberdade de imprensa”, diz dona da SIC"
+  ],
+  [
+   "2022-01-02",
+   "Sites do Expresso e da SIC alvo de ataque informát"
+  ],
+  [
+   "2022-01-02",
+   "Sites do Expresso e da SIC alvo de ataque informático"
+  ],
+  [
+   "2022-01-02",
+   "“Sites ”do “Expresso ”e da SIC indisponíveis após ataque informático"
+  ],
+  [
+   "2022-01-04",
+   "Página de fotografia “Olhares” alvo de ataque informático"
+  ],
+  [
+   "2022-01-04",
+   "“Expresso” e SIC criam sites temporários em resposta ao ataque informático"
+  ],
+  [
+   "2022-01-05",
+   "Dona da SIC e “Expresso” comunica à CMVM ataque informático ao fim de três dias"
+  ],
+  [
+   "2022-01-05",
+   "Dona do Expresso e da SIC notifica CNPD de que houve violação de dados pessoais no ataque informático"
+  ],
+  [
+   "2022-01-05",
+   "Sites da SIC e Expresso voltam em formato provisório após ataque informático"
+  ],
+  [
+   "2022-01-08",
+   "Francisco Louçã sobre o ataque informático: “A possibilidade de impor a censura é um enorme perigo”"
+  ],
+  [
+   "2022-01-13",
+   "Público e Global Media apertam segurança após ciberataque à SIC/Expresso"
+  ],
+  [
+   "2022-01-21",
+   "Chega diz que foi alvo de ataque informático no “site” e portal"
+  ],
+  [
+   "2022-01-31",
+   "Parlamento “desliga” website enquanto investiga se houve ciberataque"
+  ],
+  [
+   "2022-02-02",
+   "Restabelecido acesso ao “site” do Parlamento após alegado ataque informático"
+  ],
+  [
+   "2022-02-02",
+   "Site do Parlamento já está disponível após alegado ciberataque"
+  ],
+  [
+   "2022-02-09",
+   "Dona da Visão alvo de tentativa de ciberataque esta madrugada"
+  ],
+  [
+   "2022-02-09",
+   "Grupo da revista Visão alvo de tentativa de ciberataque"
+  ],
+  [
+   "2022-02-10",
+   "Laboratórios Germano de Sousa alvo de ataque informático"
+  ],
+  [
+   "2022-02-14",
+   "Germano de Sousa adia reabertura enquanto recupera do ciberataque"
+  ],
+  [
+   "2022-02-15",
+   "Ciberataque à Germano de Sousa impede mais de 30 mil testes PCR à Covid-19"
+  ],
+  [
+   "2022-02-23",
+   "Ministério dos Negócios Estrangeiros alvo de ciberataque"
+  ],
+  [
+   "2022-04-27",
+   "Jornal Económico alvo de ataque informático com envio de “phishing”"
+  ],
+  [
+   "2022-05-14",
+   "Ataque informático à agência Lusa causa instabilid"
+  ],
+  [
+   "2022-05-14",
+   "Ataque informático à agência Lusa causa instabilidade no serviço"
+  ],
+  [
+   "2022-05-14",
+   "Lusa com serviço estável desde a manhã, apesar do ataque informático"
+  ],
+  [
+   "2022-05-25",
+   "Agência Lusa alvo de novo ciberataque"
+  ],
+  [
+   "2022-05-25",
+   "Agência Lusa alvo de novo ciberataque May 25th, 7:"
+  ],
+  [
+   "2022-05-31",
+   "Serviços farmacêuticos do Garcia de Horta estão a recuperar gradualmente do ataque informático"
+  ],
+  [
+   "2022-06-29",
+   "Semanário Nascer do Sol e jornal i alvo de ciberataque"
+  ],
+  [
+   "2022-06-30",
+   "Ataque informático impede produção do jornal “i”"
+  ],
+  [
+   "2022-07-26",
+   "Grupo de recrutamento Egor alvo de ataque informático"
+  ],
+  [
+   "2022-09-08",
+   "PSD pede audição urgente da ministra da Defesa, CEMGFA e outros responsáveis sobre ciberataque"
+  ],
+  [
+   "2022-09-10",
+   "Ataque informático na Defesa: funcionário usou rede não segura para transmitir documentos classificados"
+  ],
+  [
+   "2022-09-22",
+   "Câmara de Loures alvo de ciberataque “malicioso e deliberado”"
+  ],
+  [
+   "2022-09-22",
+   "Ciberataques: Câmara de Loures alvo de ataque “malicioso e deliberado”"
+  ],
+  [
+   "2022-09-23",
+   "Dados de Costa e Marcelo expostos após ciberataque"
+  ],
+  [
+   "2022-09-29",
+   "Sistemas informáticos da Câmara de Loures normalizalizados após ciberataque"
+  ],
+  [
+   "2022-10-03",
+   "Município de Barcelos vítima de ataque informático"
+  ],
+  [
+   "2022-10-18",
+   "Universidade da Beira Interior sofre ataque informático"
+  ],
+  [
+   "2022-11-07",
+   "Câmara da Figueira da Foz alvo de ciberataque"
+  ],
+  [
+   "2022-11-07",
+   "Câmara da Figueira da Foz alvo de ciberataque Nove"
+  ],
+  [
+   "2022-12-15",
+   "INEM e Universidade Católica foram alvo de ciberataques"
+  ],
+  [
+   "2022-12-15",
+   "INEM alvo de ataque informático. Atividade de emergência “não foi comprometida”"
+  ],
+  [
+   "2022-12-15",
+   "INEM foi alvo de ataque informático"
+  ],
+  [
+   "2023-01-06",
+   "Ex-advogado de Rui Pinto acusa Doyen de lhe ter feito ataque informático"
+  ],
+  [
+   "2023-01-28",
+   "Supremo Tribunal de Justiça alerta para campanha de phishing"
+  ],
+  [
+   "2023-01-29",
+   "Ciberataques: Direção-Geral da Saúde foi alvo de ataque mas ‘site’ está funcional"
+  ],
+  [
+   "2023-01-29",
+   "Direcção-Geral da Saúde foi alvo de ciberataque"
+  ],
+  [
+   "2023-01-30",
+   "Grupo Super Bock alvo de ataque informático. Situação provoca “grandes restrições”"
+  ],
+  [
+   "2023-01-30",
+   "Super Bock alvo de ataque informático. Abastecimento sofre “grandes restrições”"
+  ],
+  [
+   "2023-02-08",
+   "Global Media alvo de ciberataque em alguns sites. Presidente garante que não há constrangimentos"
+  ],
+  [
+   "2023-02-09",
+   "Alguns sites do grupo Global Media foram alvo de ciberataque"
+  ],
+  [
+   "2023-02-13",
+   "Grupo Visabeira com sede em Viseu alvo de ciberataque"
+  ],
+  [
+   "2023-03-26",
+   "Câmara de Odemira alvo de ciberataque que afetará serviços nos “próximos dias”"
+  ],
+  [
+   "2023-03-27",
+   "Ciberataque à Câmara de Odemira afeta serviços nos “próximos dias”"
+  ],
+  [
+   "2023-04-06",
+   "Câmara de Odemira continua com ação \"condicionada\" após ciberataque"
+  ],
+  [
+   "2023-05-03",
+   "Suspeita de ataque informático condiciona atividade do Politécnico de Leiria"
+  ],
+  [
+   "2023-05-12",
+   "Politécnico de Leiria entre as vítimas da operação de ransomware Akira"
+  ],
+  [
+   "2023-05-13",
+   "Politécnico de Leiria sem evidências de roubo de informação sensível após ataque informático"
+  ],
+  [
+   "2023-06-22",
+   "Grupo Luís Simões alvo de ciberataque reivindicado na Dark Web"
+  ],
+  [
+   "2023-08-10",
+   "Registadas 46 tentativas de ataque informático durante a JMJ"
+  ],
+  [
+   "2023-11-08",
+   "Ataque informático na Câmara de Alcanena"
+  ],
+  [
+   "2023-11-16",
+   "Ciberataque de “grande gravidade” condiciona serviços da Câmara de Alcanena"
+  ],
+  [
+   "2023-11-24",
+   "Sport Zone foi alvo de ciberataque. Dados de login e de encomendas comprometidos"
+  ],
+  [
+   "2026-12-16",
+   "Ex-cliente norueguês da OutSystems denuncia roubo de dados de 28 mil pessoas: empresa devia tê-los apagado em setembro"
+  ],
+  [
+   "2026-12-17",
+   "Esquema de phishing lesa clientes do Eurobic em mais de dois milhões"
+  ],
+  [
+   "2026-12-23",
+   "Ginásio GoFit sofre ciberataque que permitiu acesso a dados"
+  ],
+  [
+   "2017-05-12",
+   "Centro Nacional Cibersegurança garante que a Administração Pública não foi afetada por ciberataque"
+  ],
+  [
+   "2017-05-15",
+   "Ciberataque. Hospitais e centros de saúde sem acesso a e-mail continuam a dar consultas normalmente"
+  ],
+  [
+   "2017-05-15",
+   "Ciberataque. Justiça sem registo de incidentes mas com medidas de precaução"
+  ],
+  [
+   "2017-05-15",
+   "Ciberataque. Justiça toma medidas preventivas"
+  ],
+  [
+   "2017-05-16",
+   "Ciberataque. Centro Nacional de Cibersegurança desativou o estado de alerta"
+  ],
+  [
+   "2017-05-17",
+   "Claranet diz que piratas informáticos aproveitaram descuidos humanos no ciberataque"
+  ],
+  [
+   "2017-05-19",
+   "Hackers atacaram o instituto que gere o sistema informático dos tribunais"
+  ],
+  [
+   "2017-05-19",
+   "Ministério Público foi alvo de ataque informático"
+  ],
+  [
+   "2017-05-19",
+   "Ministério Público sofreu ataque informático, mas normalidade está reposta"
+  ],
+  [
+   "2024-10-01",
+   "Aplicação do passe de transportes Navegante sob ataque informático"
+  ],
+  [
+   "2024-10-01",
+   "O estranho ciberataque aos passes do Navegante que manteve a TML em silêncio"
+  ],
+  [
+   "2024-10-02",
+   "App Navegante volta a funcionar, mas TML ainda não sabe se foi alvo de ciberataque"
+  ],
+  [
+   "2024-10-10",
+   "AMA alvo de ciberataque e Centro Nacional de Ciber"
+  ],
+  [
+   "2024-10-10",
+   "Agência para a Modernização Administrativa alvo de ciberataque. Serviços como a Chave Móvel Digital atingidos"
+  ],
+  [
+   "2024-10-10",
+   "Chave móvel digital e plataformas do Estado bloqueadas por ciberataque contra AMA"
+  ],
+  [
+   "2024-10-14",
+   "Chave Móvel Digital: detetadas mensagens fraudulentas a pedir credenciais e dados pessoais após o ciberataque"
+  ],
+  [
+   "2024-10-15",
+   "Fuga de dados do Fisco a circular online “não está relacionada” com ataque à AMA. Senhas de acesso comprometidas têm de ser renovadas"
+  ],
+  [
+   "2024-10-15",
+   "Governo diz que “não existe evidência” de roubo de dados pessoais” no cibertaque à AMA até ao momento"
+  ],
+  [
+   "2024-10-15",
+   "Plataformas e serviços do Estado ainda estão em baixo após ciberataque"
+  ],
+  [
+   "2024-10-16",
+   "Ciberataque à AMA: IL quer saber se houve fuga de dados pessoais e que medidas estão a ser tomadas"
+  ],
+  [
+   "2024-10-17",
+   "AMA faz ajuste direto de 193 mil euros para prevenir novo ciberataque"
+  ],
+  [
+   "2024-10-17",
+   "AMA promete normalidade esta quinta-feira, mas continua o mistério sobre ciberataque"
+  ],
+  [
+   "2024-10-17",
+   "Agência alvo de ciberataque faz ajuste directo “urgente” para “evitar novo ataque”"
+  ],
+  [
+   "2024-10-18",
+   "Ataque à AMA. Ministra diz que “não há evidência” de roubo de dados pessoais e afasta “ilusão” de que país ficará “imune a incidentes”"
+  ],
+  [
+   "2024-11-12",
+   "Fundação Salesianos foi alvo de ciberataque. Não há confirmação de dados pessoais expostos"
+  ],
+  [
+   "2024-11-14",
+   "Câmara de Chaves alvo de ciberataque que afeta serviços e atendimento ao público"
+  ],
+  [
+   "2024-11-18",
+   "Câmara de Chaves restabeleceu comunicações telefónicas após ciberataque"
+  ],
+  [
+   "2024-11-19",
+   "Câmara de Alcobaça recupera parte dos serviços afetados por ataque informático"
+  ],
+  [
+   "2024-11-20",
+   "Fidelidade alerta clientes para ataque informático"
   ]
  ]
 }

@@ -60,7 +60,7 @@ NOISE = re.compile(
     r"cursos? (de|gratuit)|\bformação\b|candidaturas|prémio|como se proteger|\bdicas\b|"
     r"\bguia\b|falso ataque|simulacro|simulação|exercício (de|para)|"
     r"inquérito|estudo|barómetro|sondagem|quase metade|metade das|"
-    r"\b(crescem|aumentam|aumentaram|aumentou|disparam|dispararam|subiram|subiu)\b|"
+    r"\b(crescem|aumentam|aumentaram|aumentou|disparam|dispararam|disparar|subiram|subiu)\b|"
     r"ciberataques? em portugal (crescem|aumentam)|tendências?|previsões|o que é\b|"
     r"como funciona|especialistas explicam", re.I)
 # Sites de tecnologia/segurança: cobrem muito incidente global, por isso aqui o
@@ -88,24 +88,35 @@ def _norm(s):
 def _load_excl():
     try:
         j = json.loads((ROOT / "curadoria.json").read_text())
-        return {(d, _norm(t)) for d, t in j.get("excluir", [])}
+        return ({(d, _norm(t)) for d, t in j.get("excluir", [])},
+                {(d, _norm(t)) for d, t in j.get("aprovar", [])})
     except Exception:
-        return set()
+        return set(), set()
 
 
-EXCL = _load_excl()  # curadoria manual: (data, título normalizado) a excluir
+EXCL, APROV = _load_excl()  # curadoria manual: (data, título normalizado)
+QUARENTENA = ROOT / "quarentena.json"
+_quar_new = []  # itens ambíguos desta execução (sem sinal PT e ainda não revistos)
 
 
 def excluded(date, title, source=None):
     return (date, _norm(clean_title(title, source))) in EXCL
 
 
+def approved(date, title, source=None):
+    return (date, _norm(clean_title(title, source))) in APROV
+
+
 def clean_title(title, source):
     """O Google acrescenta ' - <fonte>' ao título; 'CNN Portugal' fazia
-    qualquer título parecer português. Retira o sufixo antes de filtrar."""
+    qualquer título parecer português. Retira o sufixo antes de filtrar.
+    Títulos do Arquivo.pt trazem '<fonte> | ' à frente ou ' | <secção>' atrás:
+    fica o segmento mais longo (o título real)."""
     suf = " - " + (source or "").strip()
     if len(suf) > 3 and title.endswith(suf):
-        return title[: -len(suf)].rstrip()
+        title = title[: -len(suf)].rstrip()
+    if " | " in title:
+        title = max(title.split(" | "), key=len).strip()
     return title
 
 
@@ -117,7 +128,14 @@ def keep_title(title, source=None):
         return False
     if FOREIGN.search(title) and not PT_STRONG.search(title):
         return False
+    # "Ministério da Saúde brasileiro" casa com 'ministério da' (sinal fraco):
+    # nacionalidade estrangeira explícita sem 'Portugal/portugueses' no título = fora.
+    if HARD_FOREIGN.search(title) and not re.search(r"portug|lisboa|\.pt\b", title, re.I):
+        return False
     return True
+
+
+HARD_FOREIGN = re.compile(r"brasil|brasileir|angolan|moçambican|espanhol|espanhola", re.I)
 
 
 def get(url, timeout=30):
@@ -130,47 +148,99 @@ def iso_day(dt):
     return dt.astimezone(timezone.utc).strftime("%Y-%m-%d")
 
 
+def make_event(title, link, day, src_name):
+    """Aplica TODOS os filtros a um artigo (venha do Google ou de um feed direto).
+    Devolve o evento, ou None (rejeitado, excluído ou enviado para a quarentena)."""
+    if not (title and link and link.startswith("https://")):
+        return None
+    if not keep_source(src_name):
+        return None
+    title = clean_title(title.strip(), src_name)
+    if not KW.search(title) or not keep_title(title, src_name):
+        return None
+    if excluded(day, title, src_name):
+        return None
+    # Só entra sem revisão quem tiver sinal português explícito ou já aprovado;
+    # o resto vai para quarentena (revisão manual) em vez de aparecer na página.
+    if not (PT_STRONG.search(title) or approved(day, title, src_name)):
+        _quar_new.append({"date": day, "title": title, "source": src_name, "url": link})
+        return None
+    return {"date": day, "kind": "noticia", "title": title, "source": src_name, "url": link}
+
+
+def _parse_xml(raw):
+    # Mitigação XXE/billion-laughs sem dependências: um RSS legítimo
+    # não declara DOCTYPE nem entidades; rejeitar se aparecerem.
+    if re.search(rb"<!\s*(DOCTYPE|ENTITY)", raw, re.I):
+        raise ValueError("XML com DOCTYPE/ENTITY rejeitado")
+    end = raw.rfind(b"</rss>")  # alguns feeds (CNN) trazem lixo depois do fecho
+    if end != -1:
+        raw = raw[:end + 6]
+    return ET.fromstring(raw)
+
+
 def news_events(q):
     """Notícias do Google Notícias RSS para uma pesquisa; None se falhar."""
     url = ("https://news.google.com/rss/search?q=" + urllib.parse.quote(q) +
            "&hl=pt-PT&gl=PT&ceid=PT:pt-150")
     try:
-        raw = get(url)
-        # Mitigação XXE/billion-laughs sem dependências: um RSS legítimo
-        # não declara DOCTYPE nem entidades; rejeitar se aparecerem.
-        if re.search(rb"<!\s*(DOCTYPE|ENTITY)", raw, re.I):
-            raise ValueError("XML com DOCTYPE/ENTITY rejeitado")
-        root = ET.fromstring(raw)
+        root = _parse_xml(get(url))
     except Exception as e:  # uma fonte em baixo não deve parar as outras
         print(f"aviso: RSS '{q[:60]}' falhou: {e}", file=sys.stderr)
         return None
     events = []
     for it in root.iter("item"):
-        title = (it.findtext("title") or "").strip()
-        link = (it.findtext("link") or "").strip()
         pub = it.findtext("pubDate")
         src = it.find("source")
         src_name = (src.text if src is not None else "") or ""
-        src_url = (src.get("url") if src is not None else "") or ""
-        if not (title and link and pub and link.startswith("https://")):
+        if not pub:
             continue
-        if not keep_source(src_name):
+        ev = make_event(it.findtext("title") or "", (it.findtext("link") or "").strip(),
+                        iso_day(parsedate_to_datetime(pub)), src_name)
+        if ev:
+            events.append(ev)
+    return events
+
+
+# Feeds RSS diretos dos jornais aceites (só o recente; todos os temas, filtrados aqui).
+# Testados em 23 dez 2026. Fora por recusarem/não terem feed: Expresso, SIC Notícias,
+# DN, JN, Público, Renascença, Visão, TugaTech.
+FEEDS = [
+    ("Observador", "https://observador.pt/feed/"),
+    ("ECO", "https://eco.sapo.pt/feed/"),
+    ("CNN Portugal", "https://cnnportugal.iol.pt/rss"),
+    ("RTP", "https://www.rtp.pt/noticias/rss"),
+    ("Jornal de Negócios", "https://www.jornaldenegocios.pt/rss"),
+    ("SÁBADO", "https://www.sabado.pt/rss"),
+    ("Tek Notícias", "https://tek.sapo.pt/rss"),
+    ("Pplware", "https://pplware.sapo.pt/feed/"),
+]
+
+
+def feed_events(name, url, raw=None):
+    try:
+        root = _parse_xml(raw if raw is not None else get(url))
+    except Exception as e:
+        print(f"aviso: feed {name} falhou: {e}", file=sys.stderr)
+        return None
+    out = []
+    for it in root.iter("item"):
+        pub = it.findtext("pubDate")
+        try:
+            day = iso_day(parsedate_to_datetime(pub))
+        except Exception:
             continue
-        title = clean_title(title, src_name)
-        if not KW.search(title) or not keep_title(title, src_name):
-            continue
-        if excluded(iso_day(parsedate_to_datetime(pub)), title, src_name):
-            continue
-        if not (src_url.rstrip("/").endswith(".pt") or ".pt/" in src_url
-                or PT_STRONG.search(title)):
-            continue
-        events.append({
-            "date": iso_day(parsedate_to_datetime(pub)),
-            "kind": "noticia",
-            "title": title,
-            "source": src_name,
-            "url": link,
-        })
+        ev = make_event(it.findtext("title") or "", (it.findtext("link") or "").strip(), day, name)
+        if ev:
+            out.append(ev)
+    return out
+
+
+def from_feeds():
+    events = []
+    for name, url in FEEDS:
+        events += feed_events(name, url) or []
+        time.sleep(1)
     return events
 
 
@@ -220,6 +290,92 @@ def from_ransomware():
     return events
 
 
+import hashlib, unicodedata
+
+_STOP = set("""a o as os um uma uns umas de do da dos das em no na nos nas por para com sem sob
+sobre entre apos ate que se ao aos como mais menos muito ja nao sim foi ser sao esta estao ha
+tem teve vai vao pode podem diz dizem segundo apos ainda novo nova mesmo mesma outro outra""".split())
+_GENERIC = set("""ciberataque ciberataques ataque ataques informatico informaticos informatica alvo vitima
+vitimas hackers hacker dados fuga roubo roubados expostos expoe expor clientes cliente sistemas
+sistema servicos servico site sites portal plataforma empresa empresas grupo banco bancos
+portugal portugues portuguesa portugueses governo estado ministerio entidade entidades confirma
+confirmou afeta afetou sofre sofreu detalhes saber sabe ponto situacao fica ficam apos contra
+hospital universidade camara municipal junta instituto autoridade centro nacional ransomware
+phishing malware cibersegurança ciberseguranca incidente incidentes seguranca digital digitais
+acesso acedido acederam acedeu nome pessoais pessoal utilizadores utentes cidadaos pagamentos
+contas conta ligacao suspende suspensos suspenso restabelecido retoma disponivel indisponivel
+alerta alertas esquema campanha burla burlas golpe golpes mensagens falsas falso falsa""".split())
+_ALIAS = {"caixa": "cgd", "millennium": "bcp", "protecção": "protecao", "proteccao": "protecao"}
+
+
+def _strip(s):
+    return "".join(c for c in unicodedata.normalize("NFD", s) if unicodedata.category(c) != "Mn")
+
+
+def _words(title):
+    return re.findall(r"[A-Za-zÀ-ÿ]{3,}", title)
+
+
+def _sig(title):
+    """(tokens distintivos, entidades) de um título, para agrupar o mesmo incidente.
+    A 1.ª palavra só conta como entidade se for sigla ou vier seguida de outra maiúscula
+    ('Caixa Geral...'), porque todas as frases começam por maiúscula."""
+    dist, ents = set(), set()
+    ws = re.findall(r"[A-Za-zÀ-ÿ]+", title)
+    for i, w in enumerate(ws):
+        if len(w) < 3:
+            continue
+        t = _ALIAS.get(_strip(w).lower(), _strip(w).lower())
+        if t in _STOP or t in _GENERIC or (len(t) < 4 and t not in ("cgd", "bcp", "sns", "ama", "imt")):
+            continue
+        dist.add(t)
+        is_ent = w.isupper() and len(w) >= 3
+        if not is_ent and w[0].isupper():
+            is_ent = i > 0 or (len(ws) > 1 and ws[1][:1].isupper())
+        if is_ent:
+            ents.add(t)
+    return dist, ents
+
+
+def assign_groups(events, window_days=3):
+    """Agrupa notícias do mesmo incidente (±window_days e entidade em comum).
+    Acrescenta g (id do grupo) e gd (data do primeiro artigo). Ransomware: um grupo por registo."""
+    news = [e for e in events if e["kind"] == "noticia"]
+    news.sort(key=lambda e: (e["date"], e["title"]))
+    sigs = [_sig(e["title"]) for e in news]
+    day = lambda s: datetime.strptime(s, "%Y-%m-%d").toordinal()
+    ords = [day(e["date"]) for e in news]
+    parent = list(range(len(news)))
+
+    def find(i):
+        while parent[i] != i:
+            parent[i] = parent[parent[i]]
+            i = parent[i]
+        return i
+
+    for i in range(len(news)):
+        for j in range(i + 1, len(news)):
+            if ords[j] - ords[i] > window_days:
+                break
+            sd = sigs[i][0] & sigs[j][0]
+            se = sigs[i][1] & sigs[j][1]
+            if se or len(sd) >= 2:
+                parent[find(j)] = find(i)
+    members = {}
+    for i, e in enumerate(news):
+        members.setdefault(find(i), []).append(e)
+    for ms in members.values():
+        first = min(ms, key=lambda e: (e["date"], e["title"]))
+        gid = hashlib.md5((first["date"] + first["title"]).encode()).hexdigest()[:8]
+        for e in ms:
+            e["g"], e["gd"] = gid, first["date"]
+    for e in events:
+        if e["kind"] != "noticia":
+            e["g"] = hashlib.md5((e["date"] + e["title"] + e["kind"]).encode()).hexdigest()[:8]
+            e["gd"] = e["date"]
+    return events
+
+
 def merge_save(new):
     old = []
     if OUT.exists():
@@ -231,26 +387,60 @@ def merge_save(new):
     # normaliza e reavalia notícias já guardadas com o filtro atual
     old = [dict(e, title=clean_title(e["title"], e.get("source")))
            if e.get("kind") == "noticia" else e for e in old]
-    old = [e for e in old if e.get("kind") != "noticia"
-           or (keep_title(e["title"], e.get("source")) and keep_source(e.get("source"))
-               and not excluded(e["date"], e["title"], e.get("source")))]
-    for e in old + new:
-        key = (e["date"], e["kind"], e["title"])
+    kept_old = []
+    for e in old:
+        if e.get("kind") != "noticia":
+            kept_old.append(e)
+            continue
+        if not (keep_title(e["title"], e.get("source")) and keep_source(e.get("source"))
+                and not excluded(e["date"], e["title"], e.get("source"))):
+            continue
+        if not (PT_STRONG.search(e["title"]) or approved(e["date"], e["title"], e.get("source"))):
+            _quar_new.append({k: e[k] for k in ("date", "title", "source", "url")})
+            continue
+        kept_old.append(e)
+    for e in kept_old + new:
+        key = (e["date"], e["kind"], _norm(e["title"]) if e["kind"] == "noticia" else e["title"])
         if key in seen:
             continue
         seen.add(key)
-        merged.append(e)
+        merged.append({k: v for k, v in e.items() if k not in ("g", "gd")})
+    assign_groups(merged)
     merged.sort(key=lambda e: (e["date"], e["kind"], e["title"]), reverse=True)
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(json.dumps({
         "generated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
         "events": merged,
     }, ensure_ascii=False, indent=1))
-    print(f"{len(new)} recolhidos agora, {len(merged)} no total -> {OUT}")
+    save_quarantine()
+    n_groups = len({e["g"] for e in merged})
+    print(f"{len(new)} recolhidos agora, {len(merged)} registos em {n_groups} ocorrências "
+          f"-> {OUT} | quarentena: {len(_quar_new)} novos")
+
+
+def save_quarantine():
+    cur = []
+    if QUARENTENA.exists():
+        try:
+            cur = json.loads(QUARENTENA.read_text()).get("itens", [])
+        except Exception:
+            pass
+    seen, out = set(), []
+    for it in cur + _quar_new:
+        it = dict(it, title=clean_title(it["title"], it.get("source")).strip())
+        k = (it["date"], _norm(it["title"]))
+        if k in seen or k in EXCL or k in APROV:   # já decidido
+            continue
+        seen.add(k)
+        out.append(it)
+    out.sort(key=lambda i: i["date"], reverse=True)
+    QUARENTENA.write_text(json.dumps(
+        {"_nota": "Títulos sem sinal português explícito, à espera de revisão manual. "
+                  "Aprovar/excluir em curadoria.json.", "itens": out}, ensure_ascii=False, indent=1))
 
 
 def main():
-    merge_save(from_news() + from_ransomware())
+    merge_save(from_news() + from_feeds() + from_ransomware())
     try:  # verificação leve (1x/dia) do site oficial do CNCS; nunca parte a recolha
         import cncs
         cncs.run()

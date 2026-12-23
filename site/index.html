@@ -68,6 +68,9 @@ button{font:inherit;color:inherit}
 #det ul{list-style:none;margin:0;padding:0}
 #det li{padding:.45rem 0;border-top:1px solid var(--line);font-size:.88rem}
 #det li:first-child{border-top:0}
+#det details.more{margin:.3rem 0 0 .2rem;font-size:.8rem;color:var(--mut)}
+#det details.more summary{cursor:pointer}
+#det ul.sub li{border-top:0;padding:.15rem 0;font-size:.82rem}
 #det a{color:var(--fg)}
 .tag{display:inline-block;font-size:.68rem;font-weight:700;color:#fff;background:var(--tc);border-radius:4px;padding:0 .4rem;margin-right:.4rem}
 .src{color:var(--mut);font-size:.78rem}
@@ -92,10 +95,10 @@ button{font:inherit;color:inherit}
 <div class="src-leg">
   <span style="--lc:var(--c-burla)">Incidentes: relatório oficial do CNCS (Riscos &amp; Conflitos 2025)</span>
   <span style="--lc:var(--line)">Sem dado de incidentes</span>
-  <span style="--lc:var(--acc)">Registos: notícias e alegações de ransomware (recolha automática: Google Notícias e ransomware.live)</span>
+  <span style="--lc:var(--acc)">Ocorrências: incidentes noticiados (artigos do mesmo incidente agrupados) e alegações de ransomware</span>
 </div>
 <div class="years" id="years"></div>
-<p class="yrnote"><b class="k1">Incidentes</b>: tratados pelo CERT.PT, série do relatório Riscos &amp; Conflitos 2025 do CNCS (2016–2024), sem fontes automáticas. Em 2024, contando-as, foram 11.163, mas o CNCS atribui esse salto a melhor deteção e não a mais ataques. Sem dado para 2025–2026. <b>Quebra de série em 2020:</b> desde então as vulnerabilidades contam como incidentes, por isso 2016–2019 não comparam diretamente com os anos seguintes. <b class="k2">Registos</b>: notícias e alegações de ransomware (estas sem nome da vítima), recolhidas automaticamente. * Ano incompleto: os registos antigos <b>não</b> comparam com o ano atual. Incidentes e registos são medidas diferentes, não se somam.</p>
+<p class="yrnote"><b class="k1">Incidentes</b>: tratados pelo CERT.PT, série do relatório Riscos &amp; Conflitos 2025 do CNCS (2016–2024), sem fontes automáticas. Em 2024, contando-as, foram 11.163, mas o CNCS atribui esse salto a melhor deteção e não a mais ataques. Sem dado para 2025–2026. <b>Quebra de série em 2020:</b> desde então as vulnerabilidades contam como incidentes, por isso 2016–2019 não comparam diretamente com os anos seguintes. <b class="k2">Ocorrências</b>: incidentes noticiados (vários artigos sobre o mesmo incidente contam como um, na data do primeiro; o agrupamento é automático e pode errar) e alegações de ransomware (sem nome da vítima). Recolha automática: Google Notícias, feeds diretos dos jornais e ransomware.live; o histórico até 2025 foi completado com o Arquivo.pt (só Público, Observador, ECO e Expresso, os que trazem a data no endereço), por isso os anos antigos estão sub-representados. * Ano incompleto: os valores antigos <b>não</b> comparam com o ano atual. Incidentes (CERT.PT) e ocorrências são medidas diferentes, não se somam.</p>
 
 <p class="yrnote" id="cncsnote" hidden></p>
 
@@ -104,7 +107,7 @@ button{font:inherit;color:inherit}
 
 <h2>Calendário</h2>
 <div class="grid" id="g"></div>
-<div class="legend"><span>menos</span><span class="sc" id="sc"></span><span>mais registos</span><span>· <b>círculo = nº de registos</b> · contorno verde = hoje</span></div>
+<div class="legend"><span>menos</span><span class="sc" id="sc"></span><span>mais ocorrências</span><span>· <b>círculo = nº de ocorrências</b> · contorno verde = hoje</span></div>
 
 <div id="det" hidden></div>
 
@@ -135,7 +138,7 @@ function renderMonths(){
     const d=new Date(cur.getFullYear(),cur.getMonth()+o,1);
     const b=el('button','mo'+(o===0?' cur':''));
     b.append(el('b',null,MES[d.getMonth()]));
-    b.append(el('small',null,(o===0?d.getFullYear()+' · ':'')+monthCount(arr,d.getFullYear(),d.getMonth())+' reg.'));
+    b.append(el('small',null,(o===0?d.getFullYear()+' · ':'')+monthCount(arr,d.getFullYear(),d.getMonth())+' oc.'));
     b.addEventListener('click',()=>{cur=d;render()});
     box.append(b);
   }
@@ -165,7 +168,7 @@ function renderYears(){
     const b=el('button','yr'+(y===cur.getFullYear()?' cur':'')+(part?' part':'')+(c!=null&&origem[y]?' o-'+origem[y]:''));
     b.append(el('b',null,y),
       el('span','ci'+(c==null?' none':''),c==null?'— incidentes':c.toLocaleString('pt-PT')+' incidentes'),
-      el('span','nt',n+' registos'+(part?'*':'')));
+      el('span','nt',n+' ocorrências'+(part?'*':'')));
     b.addEventListener('click',()=>{
       const ds=arr.filter(e=>+e.date.slice(0,4)===y).map(e=>e.date).sort();
       const m=ds.length?+ds[ds.length-1].slice(5,7)-1:0;
@@ -183,7 +186,7 @@ function renderGrid(){
   for(let d=1;d<=n;d++){
     const k=y+'-'+pad(m+1)+'-'+pad(d),ev=by[k]||[];
     const b=el('button','day'+(ev.length?' has l'+level(ev.length):'')+(k===tk?' today-c':'')+(k>tk?' fut':'')+(k===sel?' sel':''));
-    b.setAttribute('aria-label','dia '+d+(ev.length?', '+ev.length+(ev.length>1?' registos':' registo'):', sem registos'));
+    b.setAttribute('aria-label','dia '+d+(ev.length?', '+ev.length+(ev.length>1?' ocorrências':' ocorrência'):', sem ocorrências'));
     b.append(el('span','n',d));
     if(ev.length){
       b.append(el('span','cnt',ev.length));
@@ -200,14 +203,22 @@ function renderGrid(){
   }
 }
 function detail(k,ev){
-  const box=$('det');box.hidden=false;box.replaceChildren(el('h3',null,k+' · '+ev.length+(ev.length>1?' registos':' registo')));
+  const box=$('det');box.hidden=false;box.replaceChildren(el('h3',null,k+' · '+ev.length+(ev.length>1?' ocorrências':' ocorrência')));
   const ul=el('ul');
-  ev.forEach(e=>{
-    const li=el('li');li.style.setProperty('--tc',TEMAS[e.t][1]);
-    li.append(el('span','tag',TEMAS[e.t][0]));
-    if(/^https:\/\//.test(e.url)){const a=el('a',null,e.title);a.href=e.url;a.target='_blank';a.rel='noopener noreferrer nofollow';li.append(a)}
-    else li.append(document.createTextNode(e.title));
-    li.append(document.createTextNode(' '),el('span','src','— '+(e.source||'')));
+  const link=(e,txt)=>{
+    if(/^https:\/\//.test(e.url)){const a=el('a',null,txt||e.title);a.href=e.url;a.target='_blank';a.rel='noopener noreferrer nofollow';return a}
+    return document.createTextNode(txt||e.title);
+  };
+  ev.forEach(g=>{
+    const li=el('li');li.style.setProperty('--tc',TEMAS[g.t][1]);
+    li.append(el('span','tag',TEMAS[g.t][0]),link(g),document.createTextNode(' '),el('span','src','— '+(g.source||'')));
+    if(g.items.length>1){
+      const dt=el('details','more');
+      dt.append(el('summary',null,g.items.length+' artigos sobre esta ocorrência'));
+      const u2=el('ul','sub');
+      g.items.forEach(e=>{const l2=el('li');l2.append(link(e),document.createTextNode(' '),el('span','src','— '+(e.source||'')+' · '+e.date));u2.append(l2)});
+      dt.append(u2);li.append(dt);
+    }
     ul.append(li);
   });
   box.append(ul);
@@ -230,9 +241,17 @@ fetch('cncs-status.json',{cache:'no-store'}).then(r=>r.json()).then(s=>{
 }).catch(()=>{});
 fetch('cert-pt.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{cert=j.serie||{};origem=j.origem||{};renderYears()}).catch(()=>{});
 fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{
-  all=(j.events||[]).filter(e=>/^\d{4}-\d{2}-\d{2}$/.test(e.date)).map(e=>Object.assign({},e,{t:topic(e)}));
+  const events=(j.events||[]).filter(e=>/^\d{4}-\d{2}-\d{2}$/.test(e.date));
+  // uma ocorrência = grupo de artigos do mesmo incidente (g); data = a do primeiro artigo (gd)
+  const G={};
+  events.forEach(e=>{const k=e.g||(e.date+e.title);(G[k]=G[k]||[]).push(Object.assign({},e,{t:topic(e)}))});
+  all=Object.values(G).map(items=>{
+    items.sort((a,b)=>a.date<b.date?-1:a.date>b.date?1:0);
+    const r=items[0];
+    return {date:r.gd||r.date,t:r.t,title:r.title,url:r.url,source:r.source,kind:r.kind,items};
+  });
   all.sort((a,b)=>a.date<b.date?1:a.date>b.date?-1:0);
-  $('gen').textContent='Atualizado '+j.generated+' · '+all.length+' registos';
+  $('gen').textContent='Atualizado '+j.generated+' · '+all.length+' ocorrências ('+events.length+' artigos e alegações)';
   render();
 }).catch(()=>{$('gen').textContent='Sem dados.';render()});
 })();
