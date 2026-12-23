@@ -25,17 +25,22 @@ SITES = {
     "observador.pt": "Observador",
     "expresso.pt": "Expresso",
     "eco.sapo.pt": "ECO",
+    "rr.sapo.pt": "Renascença",
+    "sicnoticias.pt": "SIC Notícias",
+    "visao.sapo.pt": "Visão",
 }
-TERMS = ["ciberataque", "ataque informático", "ransomware", "fuga de dados"]
+TERMS = ["ciberataque", "ataque informático", "ransomware", "fuga de dados", "phishing",
+         "hackers", "violação de dados", "pirata informático", "dados roubados", "malware"]
+PAGES = 4   # até 4 páginas de 50 resultados por pesquisa
 DATE_URL = re.compile(r"/(20[012]\d)[/-](0[1-9]|1[0-2])[/-](0[1-9]|[12]\d|3[01])(?:[/-]|\b)")
 BAD_TITLE = re.compile(r"[\x00-\x08\x0e-\x1f]|[ÃÂ][\x80-\xbf]|‹|ì½")
 
 
-def query(site, term, year, max_items=50):
+def query(site, term, year, max_items=50, offset=0):
     q = urllib.parse.urlencode({
         "q": term, "from": f"{year}0101000000", "to": f"{year}1231235959",
-        "maxItems": max_items, "siteSearch": site, "type": "html",
-        "fields": "title,tstamp,originalURL,linkToArchive", "dedupValue": 1,
+        "maxItems": max_items, "offset": offset, "siteSearch": site, "type": "html",
+        "fields": "title,tstamp,originalURL,linkToArchive,linkToNoFrame", "dedupValue": 1,
         "dedupField": "url"})
     req = urllib.request.Request("https://arquivo.pt/textsearch?" + q, headers={"User-Agent": UA})
     with urllib.request.urlopen(req, timeout=60) as r:
@@ -61,28 +66,42 @@ def to_event(it, source):
 
 def main(years, dry=False):
     st = json.loads(STATE.read_text()) if STATE.exists() else {}
-    events, raw_n = [], 0
+    events, raw_n, total_ok = [], 0, 0
     for y in years:
         for site, src in SITES.items():
             for term in TERMS:
                 key = f"{y}|{site}|{term}"
                 if key in st:
                     continue
-                try:
-                    items = query(site, term, y)
-                except Exception as e:
-                    print("falhou", key, e, file=sys.stderr)
-                    time.sleep(5)
+                n_items = n_ok = 0
+                failed = False
+                for pg in range(PAGES):
+                    try:
+                        items = query(site, term, y, offset=pg * 50)
+                    except Exception as e:
+                        print("falhou", key, pg, e, file=sys.stderr)
+                        time.sleep(5)
+                        failed = True
+                        break
+                    n_items += len(items)
+                    got = [e for e in (to_event(i, src) for i in items) if e]
+                    n_ok += len(got)
+                    events += got
+                    time.sleep(1)
+                    if len(items) < 50:
+                        break
+                raw_n += n_items
+                if failed:
                     continue
-                raw_n += len(items)
-                got = [e for e in (to_event(i, src) for i in items) if e]
-                events += got
-                st[key] = [len(items), len(got)]
+                st[key] = [n_items, n_ok]
                 STATE.write_text(json.dumps(st))
-                print(f"{key}: {len(items)} resultados, {len(got)} aceites", flush=True)
-                time.sleep(1)
-    print(f"total bruto {raw_n} | aceites {len(events)} | quarentena {len(collect._quar_new)}")
-    if not dry:
+                print(f"{key}: {n_items} resultados, {n_ok} aceites", flush=True)
+            if not dry and events:   # grava já: o estado só conta o que está guardado
+                collect.merge_save(events)
+                total_ok += len(events)
+                events = []
+    print(f"total bruto {raw_n} | aceites {total_ok + len(events)} | quarentena {len(collect._quar_new)}")
+    if not dry and events:
         collect.merge_save(events)
     return events
 

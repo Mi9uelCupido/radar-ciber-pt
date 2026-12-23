@@ -33,8 +33,8 @@ button{font:inherit;color:inherit}
 .chip i{width:.55rem;height:.55rem;border-radius:50%;display:inline-block}
 .chip em{font-style:normal;color:var(--mut);font-size:.75rem}
 .chip[aria-pressed=true]{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 18%,var(--panel))}
-.years{display:flex;flex-wrap:wrap;gap:.3rem}
-.yr{position:relative;display:flex;align-items:baseline;gap:.5rem;background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--line);border-radius:6px;padding:.22rem .55rem;cursor:pointer;text-align:left;font-size:.74rem;white-space:nowrap}
+.years{display:grid;grid-template-columns:repeat(auto-fit,minmax(112px,1fr));gap:.35rem}
+.yr{position:relative;display:grid;grid-template-rows:auto auto auto;row-gap:.1rem;align-content:start;min-height:4.1rem;background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--line);border-radius:6px;padding:.3rem .55rem;cursor:pointer;text-align:left;font-size:.72rem;white-space:nowrap;font-variant-numeric:tabular-nums}
 .yr.o-painel{border-left-color:var(--c-dados)}.yr.o-painel .ci{color:var(--c-dados)}
 .yr.o-relatorio{border-left-color:var(--c-burla)}.yr.o-relatorio .ci{color:var(--c-burla)}
 .src-leg{display:flex;flex-wrap:wrap;gap:.9rem;font-size:.74rem;color:var(--mut);margin:.2rem 0 .5rem}
@@ -78,7 +78,7 @@ button{font:inherit;color:inherit}
 .tag{display:inline-block;font-size:.68rem;font-weight:700;color:#fff;background:var(--tc);border-radius:4px;padding:0 .4rem;margin-right:.4rem}
 .src{color:var(--mut);font-size:.78rem}
 .note{color:var(--mut);font-size:.78rem;margin-top:1.6rem;max-width:80ch}
-@media (max-width:640px){.years{flex-wrap:nowrap;overflow-x:auto;padding-bottom:.3rem}.yr{flex:0 0 auto}.day{min-height:54px}.day .n{font-size:.9rem}.day .cnt{min-width:1.3rem;height:1.3rem;font-size:.68rem;right:.25rem;bottom:.25rem}.day .dots{display:none}.mo:not(.cur) small{display:none}}
+@media (max-width:640px){.years{grid-auto-flow:column;grid-auto-columns:116px;grid-template-columns:none;overflow-x:auto;padding-bottom:.3rem}.day{min-height:54px}.day .n{font-size:.9rem}.day .cnt{min-width:1.3rem;height:1.3rem;font-size:.68rem;right:.25rem;bottom:.25rem}.day .dots{display:none}.mo:not(.cur) small{display:none}}
 </style>
 </head>
 <body><main>
@@ -174,7 +174,7 @@ function renderYears(){
   const last=now.getFullYear();
   const ys=all.map(e=>+e.date.slice(0,4)).concat(Object.keys(cert).map(Number));
   if(!ys.length)return;
-  const first=Math.min(...ys);
+  const first=Math.max(2016,Math.min(...ys));
   for(let y=first;y<=last;y++){
     const n=cnt[y]||0,part=y<last,c=cert[y];
     const b=el('button','yr'+(y===cur.getFullYear()?' cur':'')+(part?' part':'')+(c!=null&&origem[y]?' o-'+origem[y]:''));

@@ -406,6 +406,7 @@ def merge_save(new):
             continue
         seen.add(key)
         merged.append({k: v for k, v in e.items() if k not in ("g", "gd")})
+    merged = [e for e in merged if e["date"] >= "2016-01-01"]  # fora do intervalo do projeto
     assign_groups(merged)
     merged.sort(key=lambda e: (e["date"], e["kind"], e["title"]), reverse=True)
     OUT.parent.mkdir(exist_ok=True)
