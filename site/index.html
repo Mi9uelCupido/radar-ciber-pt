@@ -276,7 +276,7 @@ fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{
     return {date:r.gd||r.date,t:r.t,title:r.title,url:r.url,source:r.source,kind:r.kind,items};
   });
   all.sort((a,b)=>a.date<b.date?1:a.date>b.date?-1:0);
-  const mal=Object.entries(j.fontes||{}).filter(([k,v])=>!v.ok);
+  const mal=Object.entries(j.fontes||{}).filter(([k,v])=>!v.ok&&v.ultimo_ok);   // só as que já funcionaram e pararam
   const fn=$('fontenote');
   if(mal.length){fn.textContent='Fontes sem resposta na última recolha: '+mal.map(([k,v])=>k+(v.ultimo_ok?' (último sucesso '+v.ultimo_ok.replace('T',' ').replace('Z',' UTC')+')':'')).join('; ')+'.';fn.hidden=false}
   else fn.hidden=true;
