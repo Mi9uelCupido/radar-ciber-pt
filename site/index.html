@@ -33,11 +33,12 @@ button{font:inherit;color:inherit}
 .chip i{width:.55rem;height:.55rem;border-radius:50%;display:inline-block}
 .chip em{font-style:normal;color:var(--mut);font-size:.75rem}
 .chip[aria-pressed=true]{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 18%,var(--panel))}
-.recent{display:flex;gap:.6rem;overflow-x:auto;padding-bottom:.4rem;scrollbar-width:thin}
-.card{flex:0 0 250px;background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--tc,var(--acc));border-radius:8px;padding:.6rem .7rem;font-size:.82rem}
-.card time{color:var(--mut);font-size:.72rem}.card .t{color:var(--tc);font-size:.7rem;font-weight:600;margin-left:.4rem}
-.card a,.card p{color:var(--fg);text-decoration:none;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;margin:.25rem 0 0}
-.card a:hover{text-decoration:underline}
+.years{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:.4rem}
+.yr{position:relative;overflow:hidden;display:flex;align-items:baseline;gap:.5rem;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:.45rem .7rem .55rem;cursor:pointer;text-align:left}
+.yr b{font-size:.95rem}.yr span{margin-left:auto;font-weight:700;color:var(--acc)}
+.yr i{position:absolute;left:0;bottom:0;height:3px;background:var(--acc);opacity:.75}
+.yr.cur{border-color:var(--acc)}.yr.part span{color:var(--mut)}.yr.part i{opacity:.35}.yr.zero{opacity:.45}
+.yrnote{color:var(--mut);font-size:.72rem;margin:.4rem 0 0}
 .grid{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}
 .dow{color:var(--mut);font-size:.72rem;text-align:center;padding-bottom:.2rem;text-transform:uppercase}
 .day{position:relative;min-height:78px;border-radius:8px;border:1px solid var(--line);background:var(--panel);padding:.35rem .45rem;text-align:left;overflow:hidden;cursor:default}
@@ -66,7 +67,7 @@ button{font:inherit;color:inherit}
 .tag{display:inline-block;font-size:.68rem;font-weight:700;color:#fff;background:var(--tc);border-radius:4px;padding:0 .4rem;margin-right:.4rem}
 .src{color:var(--mut);font-size:.78rem}
 .note{color:var(--mut);font-size:.78rem;margin-top:1.6rem;max-width:80ch}
-@media (max-width:640px){.day{min-height:54px}.day .cnt{font-size:.65rem}.mo:not(.cur) small{display:none}.card{flex-basis:210px}}
+@media (max-width:640px){.day{min-height:54px}.day .cnt{font-size:.65rem}.mo:not(.cur) small{display:none}}
 </style>
 </head>
 <body><main>
@@ -82,11 +83,12 @@ button{font:inherit;color:inherit}
   <button class="today" id="todayb">Hoje</button>
 </div>
 
+<h2>Registos por ano</h2>
+<div class="years" id="years"></div>
+<p class="yrnote">* Ano com dados incompletos: as notícias só cobrem o passado recente, por isso os totais antigos <b>não</b> comparam com o ano atual.</p>
+
 <h2>Filtrar por tema</h2>
 <div class="chips" id="chips"></div>
-
-<h2>Últimos registos</h2>
-<div class="recent" id="recent"></div>
 
 <h2>Calendário</h2>
 <div class="grid" id="g"></div>
@@ -139,17 +141,23 @@ function renderChips(){
   mk('todos','Todos',null,all.length);
   Object.keys(TEMAS).forEach(k=>mk(k,TEMAS[k][0],TEMAS[k][1],all.filter(e=>e.t===k).length));
 }
-function renderRecent(){
-  const box=$('recent');box.replaceChildren();
-  list().slice(0,10).forEach(e=>{
-    const c=el('div','card');c.style.setProperty('--tc',TEMAS[e.t][1]);
-    const h=el('div');h.append(el('time',null,e.date),el('span','t',TEMAS[e.t][0]));
-    c.append(h);
-    if(/^https:\/\//.test(e.url)){const a=el('a',null,e.title);a.href=e.url;a.target='_blank';a.rel='noopener noreferrer nofollow';c.append(a)}
-    else c.append(el('p',null,e.title));
-    box.append(c);
-  });
-  if(!box.children.length)box.append(el('span','src','Sem registos para este filtro.'));
+function renderYears(){
+  const box=$('years');box.replaceChildren();const arr=list();
+  const cnt={};arr.forEach(e=>{const y=+e.date.slice(0,4);cnt[y]=(cnt[y]||0)+1});
+  const last=now.getFullYear(),first=all.length?Math.min(...all.map(e=>+e.date.slice(0,4))):last;
+  const max=Math.max(1,...Object.values(cnt));
+  for(let y=first;y<=last;y++){
+    const n=cnt[y]||0,part=y<last;
+    const b=el('button','yr'+(y===cur.getFullYear()?' cur':'')+(part?' part':'')+(n?'':' zero'));
+    b.append(el('b',null,y),el('span',null,n+(part?'*':'')));
+    const bar=el('i');bar.style.width=Math.round(n/max*100)+'%';b.append(bar);
+    b.addEventListener('click',()=>{
+      const ds=arr.filter(e=>+e.date.slice(0,4)===y).map(e=>e.date).sort();
+      const m=ds.length?+ds[ds.length-1].slice(5,7)-1:0;
+      cur=new Date(y,m,1);sel=null;$('det').hidden=true;render();
+    });
+    box.append(b);
+  }
 }
 function level(n){return n>=6?4:n>=3?3:n>=2?2:n>=1?1:0}
 function renderGrid(){
@@ -184,7 +192,7 @@ function detail(k,ev){
   });
   box.append(ul);
 }
-function render(){renderMonths();renderChips();renderRecent();renderGrid()}
+function render(){renderMonths();renderYears();renderChips();renderGrid()}
 
 $('prev').onclick=()=>{cur=new Date(cur.getFullYear(),cur.getMonth()-1,1);render()};
 $('next').onclick=()=>{cur=new Date(cur.getFullYear(),cur.getMonth()+1,1);render()};
