@@ -10,7 +10,8 @@ fica de fora (preferimos perder a ter uma data errada).
 - Só executado à mão; a Action não o corre. Não correr em paralelo com arquivo.py
   (ambos escrevem em data.json).
 """
-import json, re, sys, time, urllib.request
+import json, re, sys, time, urllib.error, urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
 from pathlib import Path
 
@@ -45,12 +46,22 @@ DATE_PATTERNS = [
     re.compile(r'<time[^>]+datetime="(\d{4}-\d{2}-\d{2})'),
 ]
 TODAY = time.strftime("%Y-%m-%d")
+WORKERS = 3     # pedidos de página em paralelo (cada um espera 1 s: ~3 pedidos/s no máximo)
+PAGE, PAGES = 200, 2   # pesquisa: até 2 páginas de 200 resultados
 
 
 def page_date(nf_url, tstamp):
     req = urllib.request.Request(nf_url, headers={"User-Agent": arquivo.UA})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        html = r.read(400_000).decode("utf-8", "replace")
+    for attempt in (1, 2, 3):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                html = r.read(400_000).decode("utf-8", "replace")
+            break
+        except urllib.error.HTTPError as e:
+            if e.code in (429, 503) and attempt < 3:   # serviço público: recuar, não insistir
+                time.sleep(30 * attempt)
+                continue
+            raise
     cap = f"{tstamp[:4]}-{tstamp[4:6]}-{tstamp[6:8]}"
     for pat in DATE_PATTERNS:
         for m in pat.finditer(html):
@@ -85,9 +96,9 @@ def process(item, source, cache):
     if key not in cache:
         try:
             cache[key] = page_date(item.get("linkToNoFrame") or item["linkToArchive"], item["tstamp"])
-        except Exception as e:
+        except Exception as e:   # falha de rede: não guardar, para tentar de novo noutra execução
             print("   página falhou:", url[:70], str(e)[:40], file=sys.stderr)
-            cache[key] = ""
+            return None
         time.sleep(1)
     day = cache[key]
     link = item.get("linkToArchive") or ""
@@ -108,26 +119,29 @@ def main(years, dry=False):
                     continue
                 n_items = n_ok = 0
                 failed = False
-                for pg in range(arquivo.PAGES):
+                for pg in range(PAGES):
                     try:
-                        items = arquivo.query(site, term, y, offset=pg * 50)
+                        items = arquivo.query(site, term, y, max_items=PAGE, offset=pg * PAGE)
                     except Exception as e:
                         print("falhou", key, pg, str(e)[:50], file=sys.stderr)
                         time.sleep(5)
                         failed = True
                         break
                     n_items += len(items)
+                    todo = []
                     for it in items:
                         tk = collect._norm(it.get("title") or "")
                         if tk in seen_titles:
                             continue
                         seen_titles.add(tk)
-                        ev = process(it, src, cache)
-                        if ev:
-                            events.append(ev)
-                            n_ok += 1
+                        todo.append(it)
+                    with ThreadPoolExecutor(WORKERS) as ex:
+                        for ev in ex.map(lambda it: process(it, src, cache), todo):
+                            if ev:
+                                events.append(ev)
+                                n_ok += 1
                     time.sleep(1)
-                    if len(items) < 50:
+                    if len(items) < PAGE:
                         break
                 if failed:
                     continue
