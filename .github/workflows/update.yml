@@ -1,0 +1,48 @@
+name: Atualizar e publicar
+
+on:
+  schedule:
+    - cron: "17 * * * *"   # de hora a hora, ao minuto 17
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ["site/**", "collect.py", ".github/workflows/**"]
+
+permissions:
+  contents: write     # commit do data.json
+  pages: write        # publicar
+  id-token: write     # exigido pelo deploy-pages
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Recolher
+        run: python3 collect.py
+      - name: Gravar dados (só se mudaram)
+        run: |
+          git config user.name "cyberradar-bot"
+          git config user.email "cyberradar-bot@users.noreply.github.com"
+          git add site/data.json
+          git diff --cached --quiet || git commit -m "dados: atualização automática"
+          git push || true
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

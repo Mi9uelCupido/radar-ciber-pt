@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>CyberRadar PT — Incidentes de cibersegurança em Portugal</title>
+<style>
+:root{--bg:#0e1116;--panel:#161b22;--line:#262d36;--fg:#e8ebef;--mut:#8b95a1;--acc:#3fb6a8;
+--c-ataque:#ef6a5b;--c-dados:#f0b64a;--c-ransomware:#a678e8;--c-burla:#4aa3f0}
+@media (prefers-color-scheme:light){:root{--bg:#f4f6f8;--panel:#fff;--line:#d9dee4;--fg:#1a1f25;--mut:#5d6873;--acc:#12877a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:1080px;margin:0 auto;padding:1.2rem 1rem 3rem}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:.6rem;margin-bottom:1.2rem}
+h1{font-size:1.45rem;margin:0;letter-spacing:-.01em}
+h1 span{color:var(--acc)}
+.meta{color:var(--mut);font-size:.8rem;text-align:right}
+h2{font-size:.72rem;text-transform:uppercase;letter-spacing:.1em;color:var(--mut);margin:1.4rem 0 .5rem;font-weight:600}
+button{font:inherit;color:inherit}
+.ribbon{display:flex;align-items:center;gap:.4rem}
+.ribbon .arrow{background:var(--panel);border:1px solid var(--line);border-radius:8px;width:36px;height:36px;cursor:pointer}
+.months{display:flex;flex:1;justify-content:space-between;align-items:flex-end;gap:.3rem;overflow:hidden}
+.mo{background:none;border:0;cursor:pointer;color:var(--mut);padding:.2rem .5rem;text-align:center;flex:1;min-width:0}
+.mo b{display:block;font-size:.95rem;text-transform:capitalize;font-weight:500}
+.mo small{font-size:.7rem}
+.mo.cur{color:var(--fg);flex:2}.mo.cur b{font-size:1.7rem;font-weight:700;letter-spacing:-.02em}
+.mo.cur small{color:var(--acc)}
+.today{background:none;border:1px solid var(--line);border-radius:8px;padding:.35rem .7rem;cursor:pointer;font-size:.8rem}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem}
+.chip{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:.3rem .8rem;cursor:pointer;font-size:.82rem;display:inline-flex;gap:.4rem;align-items:center}
+.chip i{width:.55rem;height:.55rem;border-radius:50%;display:inline-block}
+.chip em{font-style:normal;color:var(--mut);font-size:.75rem}
+.chip[aria-pressed=true]{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 18%,var(--panel))}
+.recent{display:flex;gap:.6rem;overflow-x:auto;padding-bottom:.4rem;scrollbar-width:thin}
+.card{flex:0 0 250px;background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--tc,var(--acc));border-radius:8px;padding:.6rem .7rem;font-size:.82rem}
+.card time{color:var(--mut);font-size:.72rem}.card .t{color:var(--tc);font-size:.7rem;font-weight:600;margin-left:.4rem}
+.card a,.card p{color:var(--fg);text-decoration:none;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;margin:.25rem 0 0}
+.card a:hover{text-decoration:underline}
+.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}
+.dow{color:var(--mut);font-size:.72rem;text-align:center;padding-bottom:.2rem;text-transform:uppercase}
+.day{position:relative;min-height:78px;border-radius:8px;border:1px solid var(--line);background:var(--panel);padding:.35rem .45rem;text-align:left;overflow:hidden;cursor:default}
+.day .n{font-size:.78rem;color:var(--mut)}
+.day.blank{visibility:hidden}
+.day.has{cursor:pointer}
+.day.l1{background:color-mix(in srgb,var(--c-ataque) 14%,var(--panel))}
+.day.l2{background:color-mix(in srgb,var(--c-ataque) 30%,var(--panel))}
+.day.l3{background:color-mix(in srgb,var(--c-ataque) 50%,var(--panel))}
+.day.l4{background:color-mix(in srgb,var(--c-ataque) 72%,var(--panel))}
+.day.has .n{color:var(--fg);font-weight:600}
+.day .cnt{position:absolute;right:.45rem;top:.3rem;font-size:.72rem;font-weight:700}
+.day .dots{position:absolute;left:.45rem;bottom:.4rem;display:flex;gap:3px}
+.dots i{width:.5rem;height:.5rem;border-radius:50%}
+.day.today-c{outline:2px solid var(--acc);outline-offset:-2px}
+.day.sel{outline:2px solid var(--fg);outline-offset:-2px}
+.day.fut{opacity:.4}
+.legend{display:flex;gap:.8rem;flex-wrap:wrap;color:var(--mut);font-size:.72rem;margin-top:.5rem;align-items:center}
+.legend .sc{display:inline-flex;gap:2px}.legend .sc i{width:1rem;height:.6rem;border-radius:2px}
+#det{margin-top:1rem;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:.9rem 1.1rem}
+#det h3{margin:0 0 .5rem;font-size:1rem}
+#det ul{list-style:none;margin:0;padding:0}
+#det li{padding:.45rem 0;border-top:1px solid var(--line);font-size:.88rem}
+#det li:first-child{border-top:0}
+#det a{color:var(--fg)}
+.tag{display:inline-block;font-size:.68rem;font-weight:700;color:#fff;background:var(--tc);border-radius:4px;padding:0 .4rem;margin-right:.4rem}
+.src{color:var(--mut);font-size:.78rem}
+.note{color:var(--mut);font-size:.78rem;margin-top:1.6rem;max-width:80ch}
+@media (max-width:640px){.day{min-height:54px}.day .cnt{font-size:.65rem}.mo:not(.cur) small{display:none}.card{flex-basis:210px}}
+</style>
+</head>
+<body><main>
+<header>
+  <h1>CyberRadar <span>PT</span></h1>
+  <div class="meta" id="gen">A carregar…</div>
+</header>
+
+<div class="ribbon">
+  <button class="arrow" id="prev" aria-label="Mês anterior">‹</button>
+  <div class="months" id="months"></div>
+  <button class="arrow" id="next" aria-label="Mês seguinte">›</button>
+  <button class="today" id="todayb">Hoje</button>
+</div>
+
+<h2>Filtrar por tema</h2>
+<div class="chips" id="chips"></div>
+
+<h2>Últimos registos</h2>
+<div class="recent" id="recent"></div>
+
+<h2>Calendário</h2>
+<div class="grid" id="g"></div>
+<div class="legend"><span>menos</span><span class="sc" id="sc"></span><span>mais registos</span><span>· contorno verde = hoje</span></div>
+
+<div id="det" hidden></div>
+
+<p class="note"><b>Como ler:</b> um dia marcado tem pelo menos uma notícia ou alegação pública de incidente em Portugal. Um dia sem marca quer dizer <b>sem registo público encontrado</b>, não que não tenha havido incidentes: muitos nunca são divulgados. As datas das notícias são as de publicação; as de ransomware são as da publicação pelo grupo criminoso, não as do ataque. Os casos de ransomware são alegações de criminosos, por verificar, e não identificam a vítima. A recolha é automática e sem revisão humana: pode conter falsos positivos. Fontes: Google Notícias (títulos e ligações) e ransomware.live.</p>
+</main>
+<script>
+(function(){
+const MES=["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"];
+const TEMAS={ataque:["Ciberataque","var(--c-ataque)"],dados:["Fuga de dados","var(--c-dados)"],ransomware:["Ransomware","var(--c-ransomware)"],burla:["Phishing e burlas","var(--c-burla)"]};
+const pad=n=>String(n).padStart(2,'0');
+const $=id=>document.getElementById(id);
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+let all=[],tema='todos',cur=new Date(),sel=null;cur.setDate(1);
+const now=new Date(),tk=now.getFullYear()+'-'+pad(now.getMonth()+1)+'-'+pad(now.getDate());
+
+function topic(e){
+  if(e.kind==='ransomware'||/ransomware/i.test(e.title))return 'ransomware';
+  if(/phishing|burla/i.test(e.title))return 'burla';
+  if(/fuga|dados|vazament|expost|viola[cç][aã]o/i.test(e.title))return 'dados';
+  return 'ataque';
+}
+const list=()=>tema==='todos'?all:all.filter(e=>e.t===tema);
+function byDay(arr){const m={};arr.forEach(e=>(m[e.date]=m[e.date]||[]).push(e));return m}
+function monthCount(arr,y,m){const p=y+'-'+pad(m+1);return arr.filter(e=>e.date.startsWith(p)).length}
+
+function renderMonths(){
+  const box=$('months');box.replaceChildren();const arr=list();
+  for(let o=-2;o<=2;o++){
+    const d=new Date(cur.getFullYear(),cur.getMonth()+o,1);
+    const b=el('button','mo'+(o===0?' cur':''));
+    b.append(el('b',null,MES[d.getMonth()]));
+    b.append(el('small',null,(o===0?d.getFullYear()+' · ':'')+monthCount(arr,d.getFullYear(),d.getMonth())+' reg.'));
+    b.addEventListener('click',()=>{cur=d;render()});
+    box.append(b);
+  }
+}
+function renderChips(){
+  const box=$('chips');box.replaceChildren();
+  const mk=(k,label,color,n)=>{
+    const b=el('button','chip');b.setAttribute('aria-pressed',String(tema===k));
+    if(color){const i=el('i');i.style.background=color;b.append(i)}
+    b.append(document.createTextNode(label+' '),el('em',null,n));
+    b.addEventListener('click',()=>{tema=k;sel=null;$('det').hidden=true;render()});
+    box.append(b);
+  };
+  mk('todos','Todos',null,all.length);
+  Object.keys(TEMAS).forEach(k=>mk(k,TEMAS[k][0],TEMAS[k][1],all.filter(e=>e.t===k).length));
+}
+function renderRecent(){
+  const box=$('recent');box.replaceChildren();
+  list().slice(0,10).forEach(e=>{
+    const c=el('div','card');c.style.setProperty('--tc',TEMAS[e.t][1]);
+    const h=el('div');h.append(el('time',null,e.date),el('span','t',TEMAS[e.t][0]));
+    c.append(h);
+    if(/^https:\/\//.test(e.url)){const a=el('a',null,e.title);a.href=e.url;a.target='_blank';a.rel='noopener noreferrer nofollow';c.append(a)}
+    else c.append(el('p',null,e.title));
+    box.append(c);
+  });
+  if(!box.children.length)box.append(el('span','src','Sem registos para este filtro.'));
+}
+function level(n){return n>=6?4:n>=3?3:n>=2?2:n>=1?1:0}
+function renderGrid(){
+  const g=$('g');g.replaceChildren();
+  ['seg','ter','qua','qui','sex','sáb','dom'].forEach(d=>g.append(el('div','dow',d)));
+  const y=cur.getFullYear(),m=cur.getMonth(),lead=(new Date(y,m,1).getDay()+6)%7,n=new Date(y,m+1,0).getDate(),by=byDay(list());
+  for(let i=0;i<lead;i++)g.append(el('div','day blank'));
+  for(let d=1;d<=n;d++){
+    const k=y+'-'+pad(m+1)+'-'+pad(d),ev=by[k]||[];
+    const b=el('button','day'+(ev.length?' has l'+level(ev.length):'')+(k===tk?' today-c':'')+(k>tk?' fut':'')+(k===sel?' sel':''));
+    b.append(el('span','n',d));
+    if(ev.length){
+      b.append(el('span','cnt',ev.length));
+      const dots=el('span','dots');
+      [...new Set(ev.map(e=>e.t))].forEach(t=>{const i=el('i');i.style.background=TEMAS[t][1];dots.append(i)});
+      b.append(dots);
+      b.addEventListener('click',()=>{sel=k;detail(k,ev);renderGrid()});
+    }
+    g.append(b);
+  }
+}
+function detail(k,ev){
+  const box=$('det');box.hidden=false;box.replaceChildren(el('h3',null,k+' · '+ev.length+(ev.length>1?' registos':' registo')));
+  const ul=el('ul');
+  ev.forEach(e=>{
+    const li=el('li');li.style.setProperty('--tc',TEMAS[e.t][1]);
+    li.append(el('span','tag',TEMAS[e.t][0]));
+    if(/^https:\/\//.test(e.url)){const a=el('a',null,e.title);a.href=e.url;a.target='_blank';a.rel='noopener noreferrer nofollow';li.append(a)}
+    else li.append(document.createTextNode(e.title));
+    li.append(document.createTextNode(' '),el('span','src','— '+(e.source||'')));
+    ul.append(li);
+  });
+  box.append(ul);
+}
+function render(){renderMonths();renderChips();renderRecent();renderGrid()}
+
+$('prev').onclick=()=>{cur=new Date(cur.getFullYear(),cur.getMonth()-1,1);render()};
+$('next').onclick=()=>{cur=new Date(cur.getFullYear(),cur.getMonth()+1,1);render()};
+$('todayb').onclick=()=>{cur=new Date(now.getFullYear(),now.getMonth(),1);render()};
+const sc=$('sc');[14,30,50,72].forEach(p=>{const i=el('i');i.style.background='color-mix(in srgb,var(--c-ataque) '+p+'%,var(--panel))';sc.append(i)});
+
+fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{
+  all=(j.events||[]).filter(e=>/^\d{4}-\d{2}-\d{2}$/.test(e.date)).map(e=>Object.assign({},e,{t:topic(e)}));
+  all.sort((a,b)=>a.date<b.date?1:a.date>b.date?-1:0);
+  $('gen').textContent='Atualizado '+j.generated+' · '+all.length+' registos';
+  render();
+}).catch(()=>{$('gen').textContent='Sem dados.';render()});
+})();
+</script>
+</body></html>
