@@ -174,7 +174,11 @@ function renderGrid(){
       const dots=el('span','dots');
       [...new Set(ev.map(e=>e.t))].forEach(t=>{const i=el('i');i.style.background=TEMAS[t][1];dots.append(i)});
       b.append(dots);
-      b.addEventListener('click',()=>{sel=k;detail(k,ev);renderGrid()});
+      b.addEventListener('click',()=>{
+        if(sel===k){sel=null;$('det').hidden=true}   // segundo clique fecha
+        else{sel=k;detail(k,ev)}
+        renderGrid();
+      });
     }
     g.append(b);
   }
