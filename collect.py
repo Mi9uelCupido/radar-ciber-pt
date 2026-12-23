@@ -488,7 +488,7 @@ def merge_save(new):
         old = [e for e in old if e.get("kind") != "ransomware"]
     seen, merged = set(), []
     # normaliza e reavalia notícias já guardadas com o filtro atual
-    old = [dict(e, title=clean_title(e["title"], e.get("source")))
+    old = [dict(e, title=clean_title(re.sub(r"<!\[CDATA\[|\]\]>", "", e["title"]).strip(), e.get("source")))
            if e.get("kind") == "noticia" else e for e in old]
     kept_old = []
     for e in old:
