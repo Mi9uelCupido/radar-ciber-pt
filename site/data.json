@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T14:45Z",
+ "generated": "2026-12-23T14:49Z",
  "events": [
   {
    "date": "2026-12-23",
@@ -1269,6 +1269,13 @@
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY1hOb3VnMGkxSVI4MHBiTjBIclRkZXJCNGR6MW5QX0xvZ09kZjJMS3FnYTB5eXktSjRHV18tajhsVFFOS0JBdmZESmZZdHBHcW5fSldmckFlQ2t0QW1sT0NvYWNfWGFMblZ4VURpYkNBQzJsSUNWNVRJTXZnc1NQWHdmTmp0alZSVXRZVFh0OFNFemNxWEgzcDA1bjBPSUlyRlhVVTNRc0dfMUlO0gGnAUFVX3lxTE9ReU5HRWpJN3MtWXdhN05KTUIzY1B2WVFWNllzZGRZaWZ4dlo2M1JUZXc1R1M4ZTdPVFctVUtoQk9ER2t5WWxrQzl1cDE3akVISk1zdzE4OVhDcXFyU2tPMFVvbEZtM2VSQlIwWGR3eDRDY2pFQVNvQWtSeFZmS0xRemR6TmRnS3h5TmZfWWJidDUxTGVvSlJTSFdsaEM1Tlo5a01UTkJN?oc=5"
   },
   {
+   "date": "2026-12-10",
+   "kind": "noticia",
+   "title": "Alegada fuga de dados de 11 milhões de registos portugueses está a ser anunciada na internet - SAPO",
+   "source": "SAPO",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPc3FaRVpCYjBVNzd1dTVDY0QtQ2ozZkZ5Nm41UWtja0NCd2haWTNSYXV3T2w5YmNnOWZwOXRxVjZFY1o2b3RFY0NsUndrVUtyZjVGOGFnREFpVTkzT24zQmpwRXExSjFfeHNib2laOEVCS0YxRmwtQ3hxRnZybjI2cVVmSFMyeU5UTmxSQkVGWG9zTkNGSnpzUmtBUlZzekxkcUhkTDdPcUJDOThoWXZ2dEFETFlCQ0pkMkJqRlZ4SE1FWnlqNWxrbDBKLW5EOVZCVUlOM2JESQ?oc=5"
+  },
+  {
    "date": "2026-12-09",
    "kind": "noticia",
    "title": "Portugal enfrenta 2.691 ciberataques por semana - MaisTecnologia",
@@ -2403,6 +2410,13 @@
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQOC1DRnZTaml1RGZQZnFYVnF6Z0VQb2F5NHpFSXN4YkxlbkYtSjJmYV82N2xZY285ZklQeE91T252ckpjZkhTX19rejFqeVFlWDdXcW1GYnFjWUVDQy1sNUVkVGg4QWNpNU8xSjZYQ0xxZ1VQWGZwdGE3YVo4UTVKdWpQMHVfeVhIa1VlSHBNdVIzamU4cEpwRDdDLVhvalNkWi0wZjgzalB0Q3Bnc3NMYWVoLUZMbjkzUDFDSEpBenBfV1VXVnVNc0ZDejk5TXBDX0pLeg?oc=5"
   },
   {
+   "date": "2025-10-03",
+   "kind": "noticia",
+   "title": "Fuga de dados no Discord expõe informações pessoais e documentos de utilizadores - 4gnews",
+   "source": "4gnews",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdlZjaE05c3BZMEdxN3ZaV0pRZ0lIUS0zdGFMRm1USkJsS2t6T0trUkFBRnhIMkhKNzNjMk42Uy1MSFgyNWNyeE0zYl9PbkNCSWNOSWpUaFQ5R1ZXczRWMmp3OFdhOHZ0RlNva1dXNkc4cllOYjFpbzNEams5dWlxQkpjWFRmM2JTTDd2V0ZIalFiUjBkeW4yTDIycUFQVk1Q?oc=5"
+  },
+  {
    "date": "2025-10-01",
    "kind": "ransomware",
    "title": "Alegada vítima de ransomware (setor: Ransom: 50000 USD) reivindicada por devman",
@@ -2919,6 +2933,13 @@
    "title": "Ciberataque ao WhatsApp afetou mais de 2,2 milhões de portugueses - Expresso",
    "source": "Expresso",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRGQ5T0Z1d2EtbnFtMkRKN2EtV3YwT28xM1ZkR0dwbHBRSWtmY0puU1h3UEVxTlluT1NwMVdzZGpzbDNlVEFDaVhac2o0OFJRYnBUaW93Nk5DN2duZzVlRUJHaDZyRHptZ0VwVDJVTEYtd3c0MVVpMzBBS3ZsUFVlMkJQRHZOSEZQOE5aYWZRWmN4QkRRbl9LTlM1SlNlUDVvYXVsMkp0cnBhMmlFMHdHOENiRjE?oc=5"
+  },
+  {
+   "date": "2022-10-21",
+   "kind": "noticia",
+   "title": "Ministérios, polícias e bancos portugueses apanhados por fuga de dados internacional - Expresso",
+   "source": "Expresso",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTFM4R0o0ZzVGWFVjbG9JSkY5YzVvSnE4N3pGMC1WNkY3QXVXLXBxYVNGZEt6YVplblpqM0VTNHRMeUR3Wmk3Y2xIaDRaSFMzMmNGbGtJUzVKN3JVS1JuTTFnaGZXLTBqTWVQUnlGMDhfTl9HQm15cFdVbTduN2JhYWhIQUVuM21QQmVXS2Z0cFRqbDkwSmFvWC1BV0M5N0xMSlhMc3lLbVdyLTZPdkdSQ1dvek1TdGFSYU9OdjZLcGFCTXJIVWhQU1dTRGRGZFFyZjN0cU5KcXk?oc=5"
   },
   {
    "date": "2022-09-05",
