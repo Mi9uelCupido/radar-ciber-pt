@@ -1,6 +1,17 @@
 {
- "generated": "2026-12-24T17:01Z",
+ "generated": "2026-12-24T17:32Z",
  "events": [
+  {
+   "date": "2026-12-24",
+   "kind": "noticia",
+   "title": "“A lei não é um antivírus”: o que o ataque à CGD revela sobre a nova vaga de ciberataques",
+   "source": "Dinheiro Vivo",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaVhDZ244a0lCSFBXZHBrTkd5NzRaY1VVelJ5ZkRONHBPd3hmWXdjT2ZaNFBQdndFYUEyWVE3V2pMc3NmWlFxMTJuQXNzdlVVTlpxXzBMV1dTRVlucXFvalpEa0Rxd3BBZ2pGTzg1WUdHVDN4a3pialBUTDlySEl2RGpLQXJhbjBGUi0zUmpiTGQwV3UzOWkzdzBEbi1oY19rai1pZHl5bXN2NzBtcUNzcmtiWk9UUQ?oc=5",
+   "tp": "contexto",
+   "ent": "",
+   "g": "b5a27593",
+   "gd": "2026-12-24"
+  },
   {
    "date": "2026-12-24",
    "kind": "noticia",
@@ -77,6 +88,17 @@
    "ent": "CGD",
    "g": "dbcce2fc",
    "gd": "2026-12-20"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "noticia",
+   "title": "Ciberataques mais do que quadruplicam em Portugal e especialistas alertam para agravamento em 2027",
+   "source": "SIC Notícias",
+   "url": "https://sicnoticias.pt/tecnologia/2026-12-24-ciberataques-mais-do-que-quadruplicam-em-portugal-e-especialistas-alertam-para-agravamento-em-2027-aef6a95d",
+   "tp": "contexto",
+   "ent": "",
+   "g": "2aaf4cf9",
+   "gd": "2026-12-24"
   },
   {
    "date": "2026-12-24",
@@ -21798,82 +21820,82 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-24T17:01Z"
+   "ultimo_ok": "2026-12-24T17:32Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-24T17:01Z"
+   "ultimo_ok": "2026-12-24T17:32Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-24T17:01Z"
+   "ultimo_ok": "2026-12-24T17:32Z"
   },
   "CNN Portugal": {
-   "ok": true,
-   "n": 50,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2026-12-24T17:01Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-24T17:01Z"
+   "ultimo_ok": "2026-12-24T17:32Z"
   },
   "Jornal de Negócios": {
-   "ok": true,
-   "n": 20,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2026-12-24T17:01Z"
   },
   "SÁBADO": {
-   "ok": true,
-   "n": 20,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2026-12-24T17:01Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-24T17:01Z"
+   "ultimo_ok": "2026-12-24T17:32Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-24T17:01Z"
+   "ultimo_ok": "2026-12-24T17:32Z"
   },
   "Diário de Notícias": {
    "ok": true,
-   "n": 171,
-   "ultimo_ok": "2026-12-24T17:01Z"
+   "n": 169,
+   "ultimo_ok": "2026-12-24T17:32Z"
   },
   "Jornal de Notícias": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": "2026-12-24T16:32Z"
+   "ok": true,
+   "n": 258,
+   "ultimo_ok": "2026-12-24T17:32Z"
   },
   "TSF": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": "2026-12-24T16:32Z"
+   "ok": true,
+   "n": 94,
+   "ultimo_ok": "2026-12-24T17:32Z"
   },
   "Expresso": {
    "ok": true,
    "n": 199,
-   "ultimo_ok": "2026-12-24T17:01Z"
+   "ultimo_ok": "2026-12-24T17:32Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-24T17:01Z"
+   "ultimo_ok": "2026-12-24T17:32Z"
   },
   "Público": {
    "ok": true,
-   "n": 186,
-   "ultimo_ok": "2026-12-24T17:01Z"
+   "n": 185,
+   "ultimo_ok": "2026-12-24T17:32Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 102,
-   "ultimo_ok": "2026-12-24T17:01Z"
+   "ultimo_ok": "2026-12-24T17:32Z"
   }
  }
 }
