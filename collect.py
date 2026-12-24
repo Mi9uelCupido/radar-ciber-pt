@@ -182,6 +182,7 @@ def make_event(title, link, day, src_name):
         return None
     title = re.sub(r"<!\[CDATA\[|\]\]>", "", title).strip()   # alguns feeds trazem o CDATA em duplicado
     title = clean_title(title, src_name)
+    oficial.ver(title, link, day, src_name)   # números oficiais do CERT.PT, fora dos filtros de incidentes
     if not KW.search(title) or not keep_title(title, src_name):
         return None
     if excluded(day, title, src_name):
@@ -409,6 +410,7 @@ def from_ransomware():
 import hashlib, unicodedata
 
 import classificar
+import oficial
 
 _STOP = set("""a o as os um uma uns umas de do da dos das em no na nos nas por para com sem sob
 sobre entre apos ate que se ao aos como mais menos muito ja nao sim foi ser sao esta estao ha
@@ -593,6 +595,10 @@ def save_quarantine(prev=()):
 
 def main():
     merge_save(from_news() + from_feeds() + from_sitemaps() + from_ransomware())
+    try:
+        oficial.correr(get)
+    except Exception as e:
+        print("aviso: números oficiais falharam:", e, file=sys.stderr)
     try:  # verificação leve (1x/dia) do site oficial do CNCS; nunca parte a recolha
         import cncs
         cncs.run()

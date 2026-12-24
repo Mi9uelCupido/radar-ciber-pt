@@ -9,7 +9,7 @@ on:
   workflow_dispatch: {}
   push:
     branches: [main]
-    paths: ["site/**", "collect.py", "classificar.py", "cncs.py", "curadoria.json", ".github/workflows/**"]
+    paths: ["site/**", "collect.py", "classificar.py", "oficial.py", "cncs.py", "curadoria.json", ".github/workflows/**"]
 
 permissions:
   contents: write     # commit do data.json
@@ -62,7 +62,7 @@ jobs:
         run: |
           git config user.name "cyberradar-bot"
           git config user.email "cyberradar-bot@users.noreply.github.com"
-          git add site/data.json site/cncs-status.json
+          git add site/data.json site/cncs-status.json site/cert-pt.json
           git diff --cached --quiet || git commit -m "dados: atualização automática"
           git checkout -- .    # quarentena.json local já segue em data.json; sem isto o rebase recusa
           git pull --rebase -X theirs -q origin main   # o ramo pode ter avançado durante a recolha
