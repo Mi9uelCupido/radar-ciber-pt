@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T14:01Z",
+ "generated": "2026-12-24T14:32Z",
  "events": [
   {
    "date": "2026-12-24",
@@ -84,6 +84,17 @@
    "title": "CGD repõe acesso à aplicação e ao homebanking após ciberataque",
    "source": "Jornal de Negócios",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObWFlbjRZbkpXdE80bW84TXlXUFBzNE93ZEJUYWpaWnJYN0NCeHR4MjZHdVFzQ0FoTlVTTEVLejhETlpUbW9CMnVGc25sVURZMTRwb0sybzZ6LWJYYjFBRTNTTDFpRXdRMjUzMkNCNWZIS0Rzd0wtOGlBbXNFQ2s4OTJzNEI0QUcyclJHT2tobmxlM01KMm5VanhNZFpLandIREtXTVNBX2c2Q282T1A5MFU4ZGs0VE5BVFhWaXU5LUpLbHRkQURR0gHCAUFVX3lxTE9UUzZYZ2tSeGdLMERaMlNsWjJLUHQwUnRzc0hSa05ldG1RTmN2cGZyWTBpaWliY0ctclFFVXRsMk5RY3A3SElCNkV0MlFPaU9DSzRZMnZlRC1mZ3puLWRfYnAyQzVteTRwazVhYmM2Qi1LcUdBR1luOGJ5ZjNHelJWb3ZPaUlUTkY0c3hxcVRsSWk1WGJEendVWmZUODBadW5XcTRaalFFNnBTTEZ1TzVvZzlOdHZqLUgyclhYU1ZGVmZ3?oc=5",
+   "tp": "incidente",
+   "ent": "CGD",
+   "g": "dbcce2fc",
+   "gd": "2026-12-20"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "noticia",
+   "title": "CGD garante que ciberataque não comprometeu dinheiro nem dados dos clientes",
+   "source": "SIC Notícias",
+   "url": "https://sicnoticias.pt/economia/2026-12-24-cgd-garante-que-ciberataque-nao-comprometeu-dinheiro-nem-dados-dos-clientes-cd5f48d1",
    "tp": "incidente",
    "ent": "CGD",
    "g": "dbcce2fc",
@@ -20937,6 +20948,18 @@
    "url": "https://expresso.pt/ciberseguranca/2026-12-24-credibom-sofreu-ciberataque-e-dados-de-clientes-foram-expostos-7fe15c56"
   },
   {
+   "date": "2026-12-24",
+   "title": "Credibom confirma que ciberataque a prestador externo expôs informação de clientes",
+   "source": "RTP",
+   "url": "https://www.rtp.pt/noticias/economia/credibom-confirma-que-ciberataque-a-prestador-externo-expos-informacao-de-clientes_n1787631"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "\"Poderá ser utilizada indevidamente.\" Ciberataque expõe informação de clientes do Credibom",
+   "source": "TSF",
+   "url": "https://www.tsf.pt/sociedade/artigo/podera-ser-utilizada-indevidamente-ciberataque-expoe-informacao-de-clientes-do-credibom/18162467"
+  },
+  {
    "date": "2026-12-23",
    "title": "Governo prevê fim de ano “difícil” com ciber-ataques",
    "source": "Expresso",
@@ -21690,83 +21713,83 @@
  "fontes": {
   "Google Notícias": {
    "ok": true,
-   "n": 6,
-   "ultimo_ok": "2026-12-24T14:01Z"
+   "n": 4,
+   "ultimo_ok": "2026-12-24T14:32Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-24T14:01Z"
+   "ultimo_ok": "2026-12-24T14:32Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-24T14:01Z"
+   "ultimo_ok": "2026-12-24T14:32Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-24T14:01Z"
+   "ultimo_ok": "2026-12-24T14:32Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-24T14:01Z"
+   "ultimo_ok": "2026-12-24T14:32Z"
   },
   "Jornal de Negócios": {
-   "ok": true,
-   "n": 20,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2026-12-24T14:01Z"
   },
   "SÁBADO": {
-   "ok": true,
-   "n": 20,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2026-12-24T14:01Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-24T14:01Z"
+   "ultimo_ok": "2026-12-24T14:32Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-24T14:01Z"
+   "ultimo_ok": "2026-12-24T14:32Z"
   },
   "Diário de Notícias": {
    "ok": true,
    "n": 176,
-   "ultimo_ok": "2026-12-24T14:01Z"
+   "ultimo_ok": "2026-12-24T14:32Z"
   },
   "Jornal de Notícias": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": "2026-12-24T13:32Z"
+   "ok": true,
+   "n": 272,
+   "ultimo_ok": "2026-12-24T14:32Z"
   },
   "TSF": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": "2026-12-24T13:32Z"
+   "ok": true,
+   "n": 92,
+   "ultimo_ok": "2026-12-24T14:32Z"
   },
   "Expresso": {
    "ok": true,
    "n": 199,
-   "ultimo_ok": "2026-12-24T14:01Z"
+   "ultimo_ok": "2026-12-24T14:32Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-24T14:01Z"
+   "ultimo_ok": "2026-12-24T14:32Z"
   },
   "Público": {
    "ok": true,
-   "n": 191,
-   "ultimo_ok": "2026-12-24T14:01Z"
+   "n": 192,
+   "ultimo_ok": "2026-12-24T14:32Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 102,
-   "ultimo_ok": "2026-12-24T14:01Z"
+   "ultimo_ok": "2026-12-24T14:32Z"
   }
  }
 }
