@@ -128,6 +128,7 @@ def clean_title(title, source):
     qualquer título parecer português. Retira o sufixo antes de filtrar.
     Títulos do Arquivo.pt trazem '<fonte> | ' à frente ou ' | <secção>' atrás:
     fica o segmento mais longo (o título real)."""
+    title = re.sub(r"</?(em|strong|b|i|span)\b[^>]*>", "", title or "")   # marcação que alguns jornais põem no título
     suf = " - " + (source or "").strip()
     if len(suf) > 3 and title.endswith(suf):
         title = title[: -len(suf)].rstrip()

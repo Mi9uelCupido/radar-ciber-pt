@@ -19,6 +19,7 @@ class TipoTests(unittest.TestCase):
             ("Houve um ciberataque por dia a bancos em Portugal em Dezembro", "contexto"),
             ("SIS alerta contra ciberataque das secretas russas", "contexto"),
             ("Phishing: PJ detém quatro mulheres", "contexto"),
+            ("BCP afasta possibilidade de ciberataque após restrições de serviços", "contexto"),
             ("Ministério da Educação desmente ataque informático", "contexto"),
         ]:
             with self.subTest(titulo):
