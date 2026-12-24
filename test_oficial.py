@@ -20,6 +20,13 @@ class OficialTests(unittest.TestCase):
         self.assertFalse(oficial.aceitar(j, 2025, 3900, "", None, "u", "Lusa", "d"))
         self.assertTrue(oficial.aceitar(j, 2027, 7000, "", None, "u", "Lusa", "d"))   # mesmo que 2026 tenha falhado
 
+    def test_relatorio_substitui_declaracao(self):
+        j = {"serie": {"2024": 2758, "2025": 3864, "2026": 5797}, "parcial": {"2026": "14/12"},
+             "origem": {"2024": "relatorio", "2025": "declaracao", "2026": "declaracao"}}
+        self.assertTrue(oficial.aceitar(j, 2025, 3870, "", None, "u", "x", "d"))
+        self.assertTrue(oficial.aceitar(j, 2026, 6100, "", None, "u", "x", "d"))
+        self.assertEqual((j["origem"]["2026"], j["parcial"]), ("relatorio", {}))
+
     def test_recusa_valores_suspeitos(self):
         j = copy.deepcopy(BASE)
         self.assertFalse(oficial.aceitar(j, 2025, 11163, "", None, "u", "x", "d"))
