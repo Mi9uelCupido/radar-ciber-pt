@@ -45,7 +45,7 @@ _ENT = [(n, re.compile(p)) for n, p in [
     ("Parlamento", r"\bparlamento\b|assembleia da republica"),
     ("SEF", r"\bsef\b"),
     ("AMA", r"\bama\b|\bgov\.pt|(servicos|plataformas|entidades) (e servicos )?(do estado|publicas)|ciberataque ao estado portugues|agencia para a modernizacao|autenticacao\.gov|chave movel"),
-    ("EMGFA/Defesa", r"\bemgfa\b|estado-maior|forcas armadas|minist(erio|ra) da defesa|n?a defesa\b|\bcemgfa\b|(documentos?|dados) .{0,20}\bnato\b"),
+    ("EMGFA/Defesa", r"\bemgfa\b|estado-maior|forcas armadas|minist(erio|ra) da defesa|n?a defesa\b|\bcemgfa\b|ministro da defesa|nuno melo|(documentos?|dados) .{0,20}\bnato\b"),
     ("Ministério da Justiça", r"ministerio da justica|a justica\b|\bcitius\b"),
     ("Ministério da Economia", r"ministerio da economia"),
     ("Ministério da Educação", r"ministerio da educacao"),
@@ -64,6 +64,9 @@ _ENT = [(n, re.compile(p)) for n, p in [
     ("Benfica", r"\bbenfica\b"),
     ("Chega", r"\bchega (diz|alvo|foi|queixa|denuncia)|(site|portal) do chega"),
     ("GNR", r"dados da gnr"),
+    ("Câmara da Feira", r"camara (municipal )?(da|de santa maria da) feira"),
+    ("Câmara do Porto", r"camara (municipal )?do porto"),
+    ("PSP", r"seguranca privada da psp"),
     ('Endesa', r"\bendesa\b"),
     ('GoFit', r"\bgofit\b"),
     ('Dominios.pt', r"dominios\.pt"),
@@ -72,7 +75,7 @@ _ENT = [(n, re.compile(p)) for n, p in [
     ('Fuga de 11 milhões de registos', r"11 milhoes de (portugueses|registos)"),
     ('Proteção Civil dos Açores', r"protec?cao civil dos acores"),
     ('Base de dados dos bombeiros', r"dos bombeiros|bombeiros (portugueses|de todo)|aos bombeiros"),
-    ('Santa Casa (Jogos)', r"jogos santa casa"),
+    ('Santa Casa (Jogos)', r"jogos (da )?santa casa|santa casa.{0,40}(portal|jogos)"),
     ('BAI Europa', r"bai europa"),
     ('Libax', r"\blibax\b"),
     ('EPAL', r"\bepal\b"),
@@ -221,7 +224,7 @@ _ESTAT = re.compile(
 _CONTEXTO = re.compile(
     r"reportagem|opiniao|entrevista|podcast|debate|semanario|preparad[oa]s?\b.{0,30}ataque|como (evitar|saber|proteger)|"
     r"o que fazer|testes? de (stress|resistencia)|submete .{0,30}banco|seguros? (contra|de) ciber|investimento|"
-    r"especialista|lei d|legislacao|estrategia|vaga de|onda de|paises\b|em todo o mundo|por todo o mundo|desment|nega (ter|ataque|que)|(em|estado de|modo de) alerta|modo alerta|gabinete de crise|\bsis (alerta|diz)|avisa sis|alerta o sis|"
+    r"especialista|lei d|legislacao|estrategia|vaga de|onda de|paises\b|em todo o mundo|por todo o mundo|desment|nega (ter|ataque|que)|(descarta|afasta)\w* (possibilidade de )?(um )?ciber|(em|estado de|modo de) alerta|modo alerta|gabinete de crise|\bsis (alerta|diz)|avisa sis|alerta o sis|"
     r"risco|vulneraveis|preocupacao|receiam|prova de|prevencao|preventiv|maior ameaca|capacidade de resposta|preparacao|reforca|evitar (novos )?ciber|"
     r"condena|a questao nao e|para cada|ciber-?ataques em portugal\?|agencia da ue|ue acompanha|bruxelas|pro-russos|soberania|presidencia portuguesa|todos os dias|"
     r"exercicio|ensino a distancia|nao faz chamadas|passwords|criou condicoes|sob ataque de hackers estrangeiros|lesados|mapa de alvos|esconder ataques|exercito")

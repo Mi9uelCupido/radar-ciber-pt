@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T13:32Z",
+ "generated": "2026-12-24T13:36Z",
  "events": [
   {
    "date": "2026-12-24",
@@ -26,6 +26,28 @@
   {
    "date": "2026-12-24",
    "kind": "noticia",
+   "title": "Fidelidade sem evidências de acesso a dados após alegado ataque informático",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/nacional/artigo/fidelidade-sem-evidencias-de-acesso-a-dados-apos-alegado-ataque-informatico/18162413",
+   "tp": "incidente",
+   "ent": "Fidelidade",
+   "g": "b44ad733",
+   "gd": "2026-12-24"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "noticia",
+   "title": "Fidelidade confirma ameaça de ciberataque, mas garante não haver evidências de acesso a dados dos clientes",
+   "source": "Diário de Notícias",
+   "url": "https://www.dn.pt/economia/fidelidade-confirma-ameaa-de-ciberataque-mas-garante-no-haver-evidncias-de-acesso-a-dados-dos-clientes",
+   "tp": "incidente",
+   "ent": "Fidelidade",
+   "g": "b44ad733",
+   "gd": "2026-12-24"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "noticia",
    "title": "Cinco dias após ciberataque, aplicação e site da Caixa Geral de Depósitos estão disponíveis",
    "source": "TSF",
    "url": "https://www.tsf.pt/economia/artigo/cinco-dias-apos-ciberataque-aplicacao-e-site-da-caixa-geral-de-depositos-estao-disponiveis/18162431",
@@ -37,9 +59,42 @@
   {
    "date": "2026-12-24",
    "kind": "noticia",
+   "title": "Ciberataque aos ginásios GoFit em Portugal expõe cartões de cidadão e moradas",
+   "source": "TugaTech",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWmthUjBKS0VrRjgwTk04cGlvQnhDRjlWbjVOZ2NWU0ptcFhuY1AtcksxYzZnMEt4eEFhMlk1b3EzS24wel9CajdRQ0tBazdCNFlrYURSVWIxSFZUaDV0QWEzbTJ3Y0YxWl9paFR2dmhTa28yMlpzcWk1RjE1NU9COG8xX3Rsa3Y0ZENZS0ZWbGg2NzBZcG1TcFhaMlRJdExOYktwOGRrZF9LcHlD?oc=5",
+   "tp": "incidente",
+   "ent": "GoFit",
+   "g": "6f7e75dd",
+   "gd": "2026-12-23"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "noticia",
    "title": "CGD repõe acesso à aplicação e ao homebanking após ciberataque",
    "source": "Jornal de Negócios",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObWFlbjRZbkpXdE80bW84TXlXUFBzNE93ZEJUYWpaWnJYN0NCeHR4MjZHdVFzQ0FoTlVTTEVLejhETlpUbW9CMnVGc25sVURZMTRwb0sybzZ6LWJYYjFBRTNTTDFpRXdRMjUzMkNCNWZIS0Rzd0wtOGlBbXNFQ2s4OTJzNEI0QUcyclJHT2tobmxlM01KMm5VanhNZFpLandIREtXTVNBX2c2Q282T1A5MFU4ZGs0VE5BVFhWaXU5LUpLbHRkQURR0gHCAUFVX3lxTE9UUzZYZ2tSeGdLMERaMlNsWjJLUHQwUnRzc0hSa05ldG1RTmN2cGZyWTBpaWliY0ctclFFVXRsMk5RY3A3SElCNkV0MlFPaU9DSzRZMnZlRC1mZ3puLWRfYnAyQzVteTRwazVhYmM2Qi1LcUdBR1luOGJ5ZjNHelJWb3ZPaUlUTkY0c3hxcVRsSWk1WGJEendVWmZUODBadW5XcTRaalFFNnBTTEZ1TzVvZzlOdHZqLUgyclhYU1ZGVmZ3?oc=5",
+   "tp": "incidente",
+   "ent": "CGD",
+   "g": "dbcce2fc",
+   "gd": "2026-12-20"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "noticia",
+   "title": "CEO da Caixa admite “situação exigente” após ciberataque, mas diz que o banco não parou",
+   "source": "ECO",
+   "url": "https://eco.sapo.pt/2026/12/24/ceo-da-caixa-admite-situacao-exigente-apos-ciberataque-mas-diz-que-o-banco-nao-parou/",
+   "tp": "incidente",
+   "ent": "CGD",
+   "g": "dbcce2fc",
+   "gd": "2026-12-20"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "noticia",
+   "title": "App e homebanking da Caixa já estão disponíveis após ciberataque",
+   "source": "ECO",
+   "url": "https://eco.sapo.pt/2026/12/24/app-e-homebanking-da-caixa-ja-estao-disponiveis-apos-ciberataque/",
    "tp": "incidente",
    "ent": "CGD",
    "g": "dbcce2fc",
@@ -103,6 +158,17 @@
   {
    "date": "2026-12-23",
    "kind": "noticia",
+   "title": "Ginásio GoFit sofre ciberataque que permitiu acesso a dados pessoais",
+   "source": "ECO",
+   "url": "https://eco.sapo.pt/2026/12/23/ginasio-gofit-sofre-ciberataque-que-permitiu-acesso-a-dados-pessoais/",
+   "tp": "incidente",
+   "ent": "GoFit",
+   "g": "6f7e75dd",
+   "gd": "2026-12-23"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "noticia",
    "title": "Ginásio GoFit sofre ciberataque que permitiu acesso a dados",
    "source": "ECO",
    "url": "https://eco.sapo.pt/2026/12/23/ginasio-gofit-sofre-ciberataque-que-permitiu-acesso-a-dados-pessoais/",
@@ -147,6 +213,17 @@
   {
    "date": "2026-12-23",
    "kind": "noticia",
+   "title": "Ciberataque à seguradora Heymondo expõe dados pessoais e documentos em Portugal",
+   "source": "TugaTech",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSGZWaFhXZE5KRkM4WlFJSklFZ2Z5TGYyaVc0MklfSEFMNXBIZ0J1MVJ0N3djQl9DMnd4MXVpVjVoRWhHbG1sbDNQTjQ1NHJncDlIeGdRRVlyLU1SaDZtT0paaUhjcFl5MldzVlhCSjluVDFVMi0xMG9jaHpTX3VKTm04U1pHNU16QkZXWjktWEpxcE5xenpXXzJ3YkJLQnBtWmp6NGkyWVhFc2d1QXBr?oc=5",
+   "tp": "incidente",
+   "ent": "",
+   "g": "e83c0030",
+   "gd": "2026-12-23"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "noticia",
    "title": "Ciberataque à Dominios.pt expõe dados pessoais de clientes",
    "source": "SAPO",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcWx3REtlenBGUURFcUtqTVdBZXFOM0FhNEphZHRXWmJGdjVjcm13Nnc1ZGQ5RmVQaENQaGszNGo5c1l3OVBEalBrT0ZMY1I3LU55Si1HUHEzWGVXNklhNFlJQzZGS1pUalZwUFI4ZVlyVkVKaTZZelNXS3NyWC1QNkM2b3VHb1RjNXVYdVZLSWlGeDBFeU93enRMbjJKYWZMQTNIMnkzZmwxZw?oc=5",
@@ -172,6 +249,28 @@
    "title": "Ciberataque à CGD: serviços ao balcão normalizados, operações digitais ainda não foram retomadas",
    "source": "SIC Notícias",
    "url": "https://sicnoticias.pt/economia/2026-12-23-video-ciberataque-a-cgd-servicos-ao-balcao-normalizados-operacoes-digitais-ainda-nao-foram-retomadas-749a1f79",
+   "tp": "incidente",
+   "ent": "CGD",
+   "g": "dbcce2fc",
+   "gd": "2026-12-20"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "noticia",
+   "title": "Ciberataque à CGD: especialistas aconselham clientes a reforçar cuidados e vigiar movimentos bancários",
+   "source": "SAPO",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNDVzV3JxMnFvbWFCNmlmUnZsT2tmbU94b3lqN1FoWDBfZl9pUF9GWjRPVDk2RThTckp1VmlTMmxUT0tNOHA5SFRidUVCTFJpdUp1WVZnX3prZGNGRFp0d3ZzSjJyV2h0cHZETTBnVy1oUTJzRGh5REp4emNvQmh6YlU2NUxvSkplWmp0YzdsNi0wcFBQLWN1YzQwWHl4d2JfN0gzY1pDTkl5Rk94dWFRU3lPY2Q0cHJOTUlhX0c2NHhkNUZHN1lHLVRRcTRxTTFSd2FVQThjTXBsclliZWpUSUpOVQ?oc=5",
+   "tp": "contexto",
+   "ent": "",
+   "g": "77313e05",
+   "gd": "2026-12-23"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "noticia",
+   "title": "Ciberataque à CGD: clientes podem exigir indemnizações? 12 perguntas e respostas",
+   "source": "ECO",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWjdXbnBtbFJMMWdrT1RrRnRSN0JYVmM1bmlUUy1CUmlBUmZIMFBMTVd4ZkxzajQ3NGdEbFFPbXVBdUZBNFlLYjIwbDZuS1VBQ2htdnlGZXFjQk1BVDJFSG12ZkFpanFlRkd3Njg5WjliNzhLbXBXbjhBWHdxREg2QmVkTWJFUDg1Z3Zmb3QxZVFTUVYzZWdOVzR4RGwtOE9mQUpOemlidGRFVzAyMXBJbmZNUTg?oc=5",
    "tp": "incidente",
    "ent": "CGD",
    "g": "dbcce2fc",
@@ -697,6 +796,28 @@
   {
    "date": "2026-12-21",
    "kind": "noticia",
+   "title": "Notas do dia: entre ciberataques, condenações e uma homenagem ao Porto",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/nacional/artigo/notas-do-dia-entre-ciberataques-condenacoes-e-uma-homenagem-ao-porto/18161469",
+   "tp": "contexto",
+   "ent": "",
+   "g": "1f641c5d",
+   "gd": "2026-12-21"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "noticia",
+   "title": "Movimento de cidadãos exige “mais do que um comunicado” sobre ciberataque à Caixa",
+   "source": "ECO",
+   "url": "https://eco.sapo.pt/2026/12/21/movimento-de-cidadaos-exige-mais-do-que-um-comunicado-sobre-ciberataque-a-caixa/",
+   "tp": "incidente",
+   "ent": "CGD",
+   "g": "dbcce2fc",
+   "gd": "2026-12-20"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "noticia",
    "title": "Ciberataque: Caixa Geral de Depósitos \"tem todas as responsabilidades\" e pode ser \"responsabilizada com processos indemnizatórios\"",
    "source": "CNN Portugal",
    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQWnVZV0piRWFvRjgyWmc1SGY0NlRlaHpZalA2elNFbVIzUzRsSVh5YkpCdWw2MUtQakNITWh5NGFmUDF5RWlrTnNsTHlQUGVxcWt3QzVjMWdIQWtETjRxM25WUnFmSTNQeHpzbWJZdmxpdzVSZDllSk5tTDlOaHgzWnVLa2ZnamRZZWhVU1VRdWs5SHZ1YzI5eWdUaGRxcGdYWndNdDBjdlc4Zk55VEJkRHh5NkF4ajlaUGp5RlBwa1dYS0wzUjlvV3Y1VkhZMThmeThDMUV6RzlkcFk5aHVRNWNJVFlzWHFTY1hVVzFINHVMUnd4anlJZlhFcDg2c29CTzlNN0lxRUNaLUVKeVBoMUxB?oc=5",
@@ -711,6 +832,17 @@
    "title": "Ciberataque à Caixa Geral de Depósitos. Serviços digitais deverão ser restabelecidos até quarta-feira",
    "source": "RTP",
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObFIyZHduVmUxN1IxbzlNX082YWVCel9NeHlpa2pPeHNEeEdNdGFpNTRfZ2pXcmFFOTI3emVRemJzQWdSdDc0aU5jbzczaklhSS1CYWtjQlpqVlJQM2NLTDllMTN5amlpWVUtUDFVWXVpVzVWS1cwaVpQRWFIbHRhSTlnM1p5bkNEeGdtV1lfc04tZENwX1ZCQ1Q3LVRiZ05Na1duVDVheFNITmtoUUY5T2piMGlVS2otSG1GUXNvY2lwT29NMWFqQzVxV0VJT2Z1ZVByVU1NRGVRUQ?oc=5",
+   "tp": "incidente",
+   "ent": "CGD",
+   "g": "dbcce2fc",
+   "gd": "2026-12-20"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "noticia",
+   "title": "Ciberataque à Caixa Geral de Depósitos é “seguramente grave”, alerta especialista",
+   "source": "Renascença",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUmVmcFBJU2JRUmw5T0ZpbU1td0ZVT2h5aXdncDVpd0d0dXUyX1pLU1dOM3FQbnNoYkh5ZnRIWjF6Szhrc1R4MV9DZjFydjM2dnk4T1kxcldHcWk3M1JIaWlnYnlzZE1pOVNPY2M4end1cklPeDdDZUZFWm1BV3ZkWFdGcU1KN1FvaHdEamVLMFA3cEVYU0YtSllPSGlsdjBBUHJ4cTFLN1BRNk4wdjJfRkhreGs1OU1Ub3piNEtBY3ZSQdIBxwFBVV95cUxOVTEyZWNGa2UtOGx0M3N5SC1qT3QxMWl3ZUs5bVZCcXpTTjNyWGpNZmlWM0ZQVVVjM0tldEw4cXA3ZTctVUd4R0xhd252Rm1ERHR5dm9fWmNSMUFxMVBYN0h5Z3JSVnBjbzZIa0tGOUtqUDNVTHh4aEZhcUxTVmtJOExybDZBM3F5MmNveFUtS2wtUkY4U29kRUVrck9xM0Q5RU5oTDVlTW1uRm1CTjQ5MjlnMXQ0NmdCbWE3anVfUU52Snd0M0V3?oc=5",
    "tp": "incidente",
    "ent": "CGD",
    "g": "dbcce2fc",
@@ -752,6 +884,17 @@
   {
    "date": "2026-12-21",
    "kind": "noticia",
+   "title": "Chega requer audição urgente do presidente da Caixa e líder do SIRP sobre ciberataque",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/nacional/artigo/chega-requer-audicao-urgente-do-presidente-da-caixa-e-lider-do-sirp-sobre-ciberataque/18161461",
+   "tp": "incidente",
+   "ent": "CGD",
+   "g": "dbcce2fc",
+   "gd": "2026-12-20"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "noticia",
    "title": "Caixa foi alvo de ciberataque",
    "source": "Jornal Económico",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5aR2xUS29FQXFfQ2pEN2U4TTUzVUhpTjQ0UWRxdUpXbDhEYWJhX09lVjh3WWNaSTVwQlhaZFB4NW1hU09YYmd2STlhZUtmUDZ5OHVwTmUxRXFxVUhmQkkzN2lpRS0ycEJzb25fZ0NBWkptTFdqZER6YUo1UQ?oc=5",
@@ -766,6 +909,17 @@
    "title": "Caixa alvo de ciberataque. Serviços devem regressar em dois dias",
    "source": "Jornal Económico",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUVV1ZDhmaUhSbXFzQ3BfN3VrNzh2clg5eVVnMnF3WTF2SXlKOVV0UTFPd2hQOGRDS0gwQ05ORF84VnBFZXBJNDhjYlUweWNEaTZ5b1dkN01DWFlnTWtpTmtjQXhIcDVXZk10QjFET093SjV1a0xsMnlCb2pFLVg3RmhialE1NFJjLW5wWGVIRExNWDZKRFVOb3Zmd3hYNnM3eWdLc0dfeWdoZWtFQ2hMRkZn?oc=5",
+   "tp": "incidente",
+   "ent": "CGD",
+   "g": "dbcce2fc",
+   "gd": "2026-12-20"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "noticia",
+   "title": "Caixa Geral de Depósitos: o que se sabe do ataque informático que provocou a suspensão temporária do site e da App",
+   "source": "TVI",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNaEt4UGpXbEppNlk2V3RLbG41OXRRbVB0QllpYWpUbWpFZE5vemRoX1QxLUJPYjFEeFhlZVk0WWJHUmxCZGhOdEF3YUlkUGNkOU0wSlRlcEt6TmdpdTJuZmlDTkgyaDZ1dzY5RGM0Q1pYaFZScTdqeS03UUltMi1xWjFycU8zRGttb3ZHV0N5c2h4bTBycHBBeml1VmkyS1A4d21oOUdySmhwRlFFOGtITDZtb2MzWEJ4THRoWTZJWE5WNHY3YzJ0WjZMN3l1Y21lTlBNaFdHSWRSeWJaVGIyYndldFdMTW5qemE0M01FSTFuaTJQMTNnMXVkcjdqVkRWTEE?oc=5",
    "tp": "incidente",
    "ent": "CGD",
    "g": "dbcce2fc",
@@ -939,6 +1093,17 @@
   {
    "date": "2026-12-21",
    "kind": "noticia",
+   "title": "CGD alvo de ciberataque: site e aplicação suspensos",
+   "source": "TSF",
+   "url": "https://www.tsf.pt/economia/artigo/cgd-alvo-de-ciberataque-suspenso-acesso-ao-site-e-aplicacao/18161256",
+   "tp": "incidente",
+   "ent": "CGD",
+   "g": "dbcce2fc",
+   "gd": "2026-12-20"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "noticia",
    "title": "CGD alvo de ciberataque: instituições bancárias “estão devidamente protegidas” e preparadas",
    "source": "SIC Notícias",
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTEVaaF8talhrSXlnUy02amVxQlo5M1BlWXRNSnZ2Wld6VDBncWcxWF9MZEFHQzlpbmI1blk4TEZGYThWS1ZOM29rVU1PQURTeWpheDZqMDQ5cmhaWlpQeG9aSzktMW9HMnBOX09tTE1udmtVVGdVT2RRZHVxWUM3M0FOOFJiZ1Q1NzVoSWFpWU9uSmEwa2V0Z3prdEE2dFdEMXJ6R0NZbnJKdmp1LWdITnB4Y295Ynh5ekM0dWpWeTItczN1ZHFTVnNOVjRYRXd4RFBJT0pMa1Z6Zw?oc=5",
@@ -979,6 +1144,28 @@
    "ent": "CGD",
    "g": "dbcce2fc",
    "gd": "2026-12-20"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "noticia",
+   "title": "BCP descarta ciberataque após restrições de serviços esta manhã",
+   "source": "Jornal de Negócios",
+   "url": "https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/bcp-descarta-ciberataque-apos-restricoes-de-servicos-esta-manha",
+   "tp": "contexto",
+   "ent": "",
+   "g": "f3f2592e",
+   "gd": "2026-12-21"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "noticia",
+   "title": "BCP afasta possibilidade de ciberataque após restrições de serviços",
+   "source": "ECO",
+   "url": "https://eco.sapo.pt/2026/12/21/bcp-descarta-possibilidade-de-ciberataque-apos-restricoes-de-servicos-esta-manha/",
+   "tp": "contexto",
+   "ent": "",
+   "g": "f3f2592e",
+   "gd": "2026-12-21"
   },
   {
    "date": "2026-12-21",
@@ -1082,6 +1269,17 @@
   {
    "date": "2026-12-20",
    "kind": "noticia",
+   "title": "Site do Serviço de Proteção Civil dos Açores alvo de ciberataque",
+   "source": "TSF",
+   "url": "https://www.tsf.pt/sociedade/artigo/site-do-servico-de-protecao-civil-dos-acores-alvo-de-ciberataque/18160935",
+   "tp": "incidente",
+   "ent": "Proteção Civil dos Açores",
+   "g": "a4ba1764",
+   "gd": "2026-12-20"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "noticia",
    "title": "Site do Serviço de Proteção Civil dos Açores alvo de ataque informático",
    "source": "Expresso",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNnk1em1vYUdoX1VwR3Z5aXIzWFI2Ri03YnBBejV1eEpQNmxNQ0pWUVE0YlRMaDlBaG1vQ2lpYkVKTHlHaDVUTkcySFppTmZVRGVGWExucVdCblBoUFBOZ29pU04wQ2dPWUREd2JyUThjUnZMRkRuU2V3TDRjTDh4ZnlZUTRkak1zVkxnT3hRUjIwU0pNSEdiZmVlYVkzVTFoTFQ2RUFZcDdmVEtyX201ekNsamRhTE4xRGtzWWNR?oc=5",
@@ -1096,6 +1294,17 @@
    "title": "Site do Serviço de Protecção Civil dos Açores alvo de ataque informático",
    "source": "Público",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdXpFVVFvV3liYU02WHNMdXJ3WWVnVkVxV29aYTFjRjNzZWtXUV8xUk9PVkVVXzc2ZGpNTEFodERiX0hBM0lmUjlPQ2RhZHdDcHBQblQyWXJyVlJxR1VHdTZLajQ5c2VpYmt1dHdZOUo2MHVkTW9jRktnaExrdk9NWWNIUzRzSjViRzBVUDNYdW9NQmhUMnVaclpEMXpNNWV6bXVvanZRWmJyMnlnd203dVhvWnFfUQ?oc=5",
+   "tp": "incidente",
+   "ent": "Proteção Civil dos Açores",
+   "g": "a4ba1764",
+   "gd": "2026-12-20"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "noticia",
+   "title": "Proteção Civil dos Açores diz que não há evidência de dados pessoais comprometidos em ciberataque",
+   "source": "TSF",
+   "url": "https://www.tsf.pt/sociedade/artigo/protecao-civil-dos-acores-diz-que-nao-ha-evidencia-de-dados-pessoais-comprometidos-em-ciberataque/18160974",
    "tp": "incidente",
    "ent": "Proteção Civil dos Açores",
    "g": "a4ba1764",
@@ -1214,6 +1423,17 @@
   {
    "date": "2026-12-17",
    "kind": "noticia",
+   "title": "Doze detidos em operação contra phishing bancário com prejuízo superior a dois milhões de euros",
+   "source": "TSF",
+   "url": "https://www.tsf.pt/sociedade/artigo/doze-detidos-em-operacao-contra-phishing-bancario-com-prejuizo-superior-a-dois-milhoes-de-euros/18159972",
+   "tp": "contexto",
+   "ent": "",
+   "g": "16fc2a41",
+   "gd": "2026-12-17"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "noticia",
    "title": "Doze detidos em operação contra phishing bancário com prejuízo superior a 2 milhões de euros",
    "source": "Observador",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbzVhTUxVUC1ON3Q5dHl0UVhiUGNtTTA5a0hoa25MVHNUYUMzT2dtUnFSQTlvRVhQRWwxRW9xT19yWjdvcjhXQmNScEFEeXYwbVBaalBqb3Vxc1RVWlloWWZra0xjWDdSM2lkWnd0VnQ5aWw2WDJGeUJkdDJPMFIyeGFyUnNyUHc1RTlOejM5YThLU3JyNkZkY3U3M2N0QU5ReVBka1BPb3ZJclh6MkYxc0NRYXZPWTlERjB2MXU4M0NHdTZm?oc=5",
@@ -1236,6 +1456,17 @@
   {
    "date": "2026-12-17",
    "kind": "noticia",
+   "title": "Doze detidos em operação contra \"phishing\" que terá lesado clientes do Eurobic",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/justica/artigo/doze-detidos-em-operacao-contra-phishing-que-tera-lesado-clientes-do-eurobic/18159980",
+   "tp": "contexto",
+   "ent": "",
+   "g": "16fc2a41",
+   "gd": "2026-12-17"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "noticia",
    "title": "Doze detidos depois de 40 buscas devido a esquemas de phishing bancário",
    "source": "Renascença",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORHRFdS1VcHRnd0hmeDBfUEJzdlNSbG1qejVRb1d0NWstc3BpX210bUVrUWtCNzhnZkRuQy1lNW8waVRuWnVfd0oweTc0NmsyTTRHMDU4ZGVPcWFoakNBRFdQQVEwS1hBM1hhQ1ducEgzSG9SZDl5Zkx6dTFrdFhVSndUeGFJVlB2bzRaOFprLUtaaFluc01IaF9uNWc1YnlSNkZPM01fajBZZ0hIakxmM29mOExlWElG0gG-AUFVX3lxTFBXRzNCQXUxTFRzMzdZaF9QWVY5TTJjOWlMMjJhRER4MV9MdmZQb3ZINmk4SXpaVVUwNWZpcFBIVkQwQXphWlpNRXJwbFRYZVJqQ3RkdS0tUk1uZzFSbjdLa0ZrWEMxbHVXNWRwc2xZMmtyWDcweTZ3VXZ0aU9rNUFmaXRqZDlxUmM2UjR1OGRZZW1IcFdMYW9iZzg2TnBIZ1g2NVpVbnFRTFl2MVpvT2l0QlZmcHNJMXlYMVdtWmc?oc=5",
@@ -1243,6 +1474,28 @@
    "ent": "",
    "g": "16fc2a41",
    "gd": "2026-12-17"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "noticia",
+   "title": "Ciberataques: Deco em contacto com Banco de Portugal para criar \"medidas para consumidores\"",
+   "source": "TSF",
+   "url": "https://www.tsf.pt/sociedade/artigo/ciberataques-deco-em-contacto-com-banco-de-portugal-para-criar-medidas-para-consumidores/18159886",
+   "tp": "incidente",
+   "ent": "Banco de Portugal",
+   "g": "e69751b3",
+   "gd": "2026-12-17"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "noticia",
+   "title": "Banca. BAI Europa alvo de ciberataque, mas sem prejuízos para clientes",
+   "source": "Expresso",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcnJrdnZtVXRwUF95ZXljSmVsb0U4LWNTMnp2REl1RmgtQVQ4MzkzbmVtSjk4V19IN1BzZU9XT0U3OEtxOGE0d2E0Z01BVHBzbUZRSnpLckFrZW5IcUI0ZndJb2xqcFlOMjlfWnZrLWpqYnExY2xMR2p2NnQySlcwRmtKbDBRQTRaMTFoZTFselF6Y25mTW44blRtcGFoN0dzemtYZkYtcjBQNTc1NnR2Mk4yNGtWWFpUdm8tSktpazZIZi1PVUgyNUM3ZlUxNkZRVFJIMkNvSQ?oc=5",
+   "tp": "incidente",
+   "ent": "BAI Europa",
+   "g": "8ddec91d",
+   "gd": "2026-12-16"
   },
   {
    "date": "2026-12-17",
@@ -1263,6 +1516,17 @@
    "url": "https://www.ransomware.live/",
    "rid": "RmlkZWxpZGFkZUBOMG4",
    "g": "ca5fb983",
+   "gd": "2026-12-16"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "noticia",
+   "title": "Universidade da Madeira alvo de ataque informático",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/pais/artigo/universidade-da-madeira-alvo-de-ataque-informatico/18159442",
+   "tp": "incidente",
+   "ent": "Universidade Madeira",
+   "g": "70ec2a75",
    "gd": "2026-12-16"
   },
   {
@@ -1343,6 +1607,17 @@
    "gd": "2026-12-15"
   },
   {
+   "date": "2026-12-15",
+   "kind": "noticia",
+   "title": "Ataque informático terá desviado mais de 20 mil euros da Junta de Freguesia de Aljustrel",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/justica/artigo/ataque-informatico-tera-desviado-mais-de-20-mil-euros-da-junta-de-freguesia-de-aljustrel/18159037",
+   "tp": "contexto",
+   "ent": "",
+   "g": "51bd7fdb",
+   "gd": "2026-12-15"
+  },
+  {
    "date": "2026-12-14",
    "kind": "ransomware",
    "title": "Alegada vítima de ransomware (setor: N/A) reivindicada por qilin",
@@ -1366,12 +1641,34 @@
   {
    "date": "2026-12-12",
    "kind": "noticia",
+   "title": "Santa Casa faz recomendações de segurança aos apostadores após ciberataque",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/nacional/artigo/santa-casa-faz-recomendacoes-de-seguranca-aos-apostadores-apos-ciberataque/18158086",
+   "tp": "incidente",
+   "ent": "",
+   "g": "c98ada0a",
+   "gd": "2026-12-12"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "noticia",
    "title": "Dados de \"pequena fração\" de apostadores foram expostos no ciberataque aos Jogos Santa Casa",
    "source": "RTP",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcjEzVVNNcE1wYkVqNlV0YTlVVlBFbGlvQmFHTlJ0cm1nZUxzRVFwTGl3czduSDZRRVA3VE5fRVVNem1jTWh5djlMTVJkN044YjZibmVWUlFFR2lyYWZ1WXB2LVV1UjlkUnVOb3BEWG9BTmlHQjhuR19VU0luLXR0Nkh1WmFlVE5fOW1CWTJJM0Q3aFE2c2tjRFNMaHR4RmR5MFVBV0pqLUV3aTFxd2VnWnJnODNndVB2U0JzdkNkVXh3YThUSE5lelNqMA?oc=5",
    "tp": "incidente",
    "ent": "Santa Casa (Jogos)",
-   "g": "e049565a",
+   "g": "2fd5714a",
+   "gd": "2026-12-11"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "noticia",
+   "title": "Ciberataque aos Jogos Santa Casa expôs dados de “pequena fração” de apostadores",
+   "source": "Diário de Notícias",
+   "url": "https://www.dn.pt/sociedade/ciberataque-aos-jogos-santa-casa-exps-dados-de-pequena-frao-de-apostadores",
+   "tp": "incidente",
+   "ent": "Santa Casa (Jogos)",
+   "g": "2fd5714a",
    "gd": "2026-12-11"
   },
   {
@@ -1382,7 +1679,40 @@
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTkdwTmtYWmF4SV8xNzlyRnBUYmlsZ0RRazFja2ZQQXVqbFFmX1JmQkZJWGNiNnBBNEZHNzVIMFRwN1FvT0JuNl9ORUlsdl8xd1d0ck9sV1ZXbFJYd2xCd3JLcFA0VU9CUjd1eDRwT1pxalJYT3AtUEtQUlhCOTBIVjBEVFYxSk5TRnFkWkV2bHdBaEx0UVZiU2ZRdjVTdlkyMWNWNnIwVHFMLXBfUDdQQUlwVXk1dw?oc=5",
    "tp": "incidente",
    "ent": "Santa Casa (Jogos)",
-   "g": "e049565a",
+   "g": "2fd5714a",
+   "gd": "2026-12-11"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "noticia",
+   "title": "Santa Casa confirma ciberataque a portal dos jogos. Espera repor serviço esta sexta-feira",
+   "source": "Jornal de Negócios",
+   "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/santa-casa-confirma-ciberataque-a-portal-dos-jogos-espera-repor-servico-esta-sexta-feira",
+   "tp": "incidente",
+   "ent": "Santa Casa (Jogos)",
+   "g": "2fd5714a",
+   "gd": "2026-12-11"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "noticia",
+   "title": "Portal dos jogos da Santa Casa alvo de ciberataque",
+   "source": "Diário de Notícias",
+   "url": "https://www.dn.pt/sociedade/portal-dos-jogos-da-santa-casa-alvo-de-ciberataque",
+   "tp": "incidente",
+   "ent": "Santa Casa (Jogos)",
+   "g": "2fd5714a",
+   "gd": "2026-12-11"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "noticia",
+   "title": "Portal dos Jogos Santa Casa alvo de ciberataque",
+   "source": "TSF",
+   "url": "https://www.tsf.pt/sociedade/artigo/portal-dos-jogos-santa-casa-alvo-de-ciberataque/18157852",
+   "tp": "incidente",
+   "ent": "Santa Casa (Jogos)",
+   "g": "2fd5714a",
    "gd": "2026-12-11"
   },
   {
@@ -1410,6 +1740,17 @@
   {
    "date": "2026-12-10",
    "kind": "noticia",
+   "title": "Sistemas antigos e falta de técnicos expõem Portugal aos ciberataques",
+   "source": "Público",
+   "url": "https://www.publico.pt/2026/12/10/enter/noticia/sistemas-antigos-falta-tecnicos-expoem-portugal-ciberataques-2197695",
+   "tp": "contexto",
+   "ent": "",
+   "g": "0df66c2f",
+   "gd": "2026-12-10"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "noticia",
    "title": "Dados de 11 milhões de portugueses estarão à venda? O que se sabe sobre o alegado ataque informático",
    "source": "SIC",
    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQzF3UXdGVVRadEMxRDh6U2lBQ3J4UzduX1NMaF9wd2NWNVZ1T2FDTGRWS3dSYWM2QmcyY29PQzNpRXdtaFhtWkd6RHBMMFJseEdsXy1vVHY3Qk10a0QzLTktc3Fya0tMMkw1alNYaEFYUVE1RHZfWXlDcEpmaUs0amxnLTVRSUpnRldlNUpMZDdnVkd0YU5EU2tVR3RidVZYOHFJZ29UU0NxWWxCaENya09ZWENnc05nM3pEYlVRNEpsZ0VvUTcteVNKUl9FcFBrT1JKNnRWdWdUbVhma3c5YTJjdTF0VmFJaGUtag?oc=5",
@@ -1421,12 +1762,34 @@
   {
    "date": "2026-12-10",
    "kind": "noticia",
+   "title": "Biblioteca Nacional também foi alvo de ataque informático",
+   "source": "Público",
+   "url": "https://www.publico.pt/2026/12/10/enter/noticia/biblioteca-nacional-tambem-alvo-ataque-informatico-2197882",
+   "tp": "incidente",
+   "ent": "",
+   "g": "3ef4791f",
+   "gd": "2026-12-10"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "noticia",
+   "title": "Ataque informático à EPAL: empresa confirma acesso indevido a dados pessoais de clientes",
+   "source": "Pplware",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVFlCaWNFRGF6ZG5PRnpRWktGOXpLeUlmSG5fdGdidFBCQWJPclE1cXpEOTFobmlTd2lZSkQzSzQwU3NPTGJxQTZ1NjdsLW5lNU9XVndpMVpyMlRYNWZfY0pfUU9sTlBxSThBaGpRU3RZWDJGS0prbmQxelBUNno4UmUtLVJ1MDB6WWtibm5rNGtzdmUweW9hLXVXQmdKU0owZTZSeDduaWhxa0FEajZFSXZrSWNOdUprVzdtRWZPZFVBVkFXd0RKTjV5c9IB0AFBVV95cUxNMHNTb1FSWmhmb2R1RU1yS1ZnTHJZb1NidEV6c0dadUJXTkEyWG9CYlhTTW5XN2ZKa3VPUUhNdWFsYTVLM2xvRjhSc3NYRF80WDJaaTBkTHRfbmdmQ1gzVDhMOG1KanZiNnZJTGpzamwzaVJEaVBFRUsyNGZlaldnVkVCWW5ZckFSYjMyUkhLVHdvTXNhU2RSYzdZVVRlWVNST2RKYWo2dV94TmZMWkFQN29rYTdJOG5QbW9WOU9yOElSbTNsTkVSUWQtZkhyeVQ0?oc=5",
+   "tp": "incidente",
+   "ent": "EPAL",
+   "g": "c8b94fdf",
+   "gd": "2026-12-08"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "noticia",
    "title": "Ataque informático à EPAL acede a dados de trabalhadores e clientes",
    "source": "RTP",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUzM1SXBKQmN0MXRlZ1lJc1IyTHY1U3A0TE1NRlhHTzNzVWlUbExDSkQ2RW5DREozZTlQU3FjcnowZjhXcDE2MVJsaGxGdEdCR3k5WjRuUnlldkpZeWU2MVNQQ2lmNjhwenljR1hmRFZrQnFpVWFCdkFIc0lEVlBva1ZWUW00bFFNSEhSZDZJanVENjVHbWV1WS1CZi11M2J2X3N6N21qRk5lOEVzS1E?oc=5",
    "tp": "incidente",
    "ent": "EPAL",
-   "g": "bfd43f26",
+   "g": "c8b94fdf",
    "gd": "2026-12-08"
   },
   {
@@ -1443,12 +1806,56 @@
   {
    "date": "2026-12-09",
    "kind": "noticia",
+   "title": "Plataforma Digital da Justiça já está acessível após ciberataque",
+   "source": "TSF",
+   "url": "https://www.tsf.pt/sociedade/artigo/plataforma-digital-da-justica-ja-esta-acessivel-apos-ciberataque/18156928",
+   "tp": "incidente",
+   "ent": "Ministério da Justiça",
+   "g": "75744b69",
+   "gd": "2026-12-07"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "noticia",
+   "title": "Piratas dão uma semana à EPAL para divulgar dados roubados em ciberataque",
+   "source": "TVI",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeXBFczhBMzFPb2dFNFllT0ljeWM4UEJta2Q3MHIyNHRYVFF1WWdUUWVHTnZEVllaSkZMQV80NE9oOVlxOTBBNDJKOC1fcE5EQXdCc1N6bERxVXNuVTNKek9kOF84WnBHc0JlUWJOb09aQ0J1WVV0dHFYTGZXUGxNV2xEYlQ3ZkZVM0Q5aEluZ0NINDl6d25heDJaUXhrVFY5alEtNEJEcEU1Y0E0c2t1MmdhSF8wRFlMbzBkR1Uyci1fZVJXQUxSWnp6aUc?oc=5",
+   "tp": "incidente",
+   "ent": "EPAL",
+   "g": "c8b94fdf",
+   "gd": "2026-12-08"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "noticia",
    "title": "PJ sem indícios de que ataque informático à Justiça tenha comprometimento de informação relevante",
    "source": "SIC Notícias",
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdVo4cXVDN1YtUHVSeHN1a0NIV0dZVXl6Y2F3cDFhcVZsQkFHbDhhaVBQNEdkclhCZ3ZmbTRCbzh2X05yZ2s0Z3RHZXFmd3N5UnM4VWZsMjFRVXdzMGlhcVZ5NTZRUWFIcXNBMF8yRmJMM2J2bWU2TWROUmJlUHNLT1k2dEVOeVZpdlNvZ3hlWGgxdVVFU1pDMjBVb1FxNTF0elhncGcwZEx0Z2xBQ2pOTGVzaFkweEkyVkRmdlpJYmEtNEY5SFZIdHZyN0ZFTUYzTUo5UEJyYzA1Q1VZNmc?oc=5",
    "tp": "incidente",
    "ent": "Ministério da Justiça",
-   "g": "97e2762f",
+   "g": "75744b69",
+   "gd": "2026-12-07"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "noticia",
+   "title": "Ministério da Justiça, EPAL e outra mão cheia. Os sites do Estado que foram alvo de ciberataques",
+   "source": "Jornal de Negócios",
+   "url": "https://www.jornaldenegocios.pt/economia/justica/detalhe/ministerio-da-justica-epal-e-outra-mao-cheia-os-sites-do-estado-que-foram-alvo-de-ciberataques",
+   "tp": "incidente",
+   "ent": "Ministério da Justiça",
+   "g": "75744b69",
+   "gd": "2026-12-07"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "noticia",
+   "title": "Ministra da Justiça garante que ciberataque “não é nenhum episódio com impacto nos tribunais” e que “já está tudo reposto”",
+   "source": "Diário de Notícias",
+   "url": "https://www.dn.pt/política/ministra-da-justia-garante-que-ciberataque-no-nenhum-episdio-com-impacto-nos-tribunais-e-que-j-est-tudo-reposto",
+   "tp": "incidente",
+   "ent": "Ministério da Justiça",
+   "g": "75744b69",
    "gd": "2026-12-07"
   },
   {
@@ -1481,7 +1888,7 @@
    "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxONkNvU1p0U1VxN1VDUWd6SVFmaEt6TFk4RlZfZElWUjctSERLTDJqbjBEQW50YVVWNXJab1BIdmhLX2FHMzRUX21iLTdZTEU3dXZhMGhPcVJKaXFuUldvb3EySzVKczRrMGphcndyM2ZhNTFyWkt1SHVqS19Nb2U5c2RYNUVRMVR6OWtJdXdGV3E3cmtWdTJxb05LRll1cC1BVUhQX1FhaF9wQjNIdU1nMmZSdUJVX3p6TnhEM0VhNHBnNFhhRGcyaVhvZldpSm1uTHltUkpTUnR3enhBX0JYQ0JWWnNjbzhNNnBSUWFjUlpCT1JORnF4UTZwOFFmaXF4bnhNQW84MVRPRW9MNzJRQVlTQzE?oc=5",
    "tp": "incidente",
    "ent": "EPAL",
-   "g": "bfd43f26",
+   "g": "c8b94fdf",
    "gd": "2026-12-08"
   },
   {
@@ -1503,8 +1910,19 @@
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZVJRUVo1YjYwd1JVSW1YVjNZWWNMcFY5VjdXSGJzOGZpb3pGaS0yV29YUjdfeGNGbkhDV0VRMTh6REJNemJlLXRJT0Z3enRoOHRpeTdrMkNDNzBrdnFMVk5IZ29PSmY4anVSUE5FcTA4OUlnSF9PeWJaSlhYVnkzQ3NQWXl2YWNtRHBuT2tyLWVudnN1aGlpOEdjdjFmamxieU5YMm5ibTNldkJsM1FWeg?oc=5",
    "tp": "incidente",
    "ent": "Ministério da Justiça",
-   "g": "97e2762f",
+   "g": "75744b69",
    "gd": "2026-12-07"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "noticia",
+   "title": "Ciberataque à Águas de Portugal não afetou abastecimento",
+   "source": "SAPO",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQWFDUVc5RWJ1WEdMaHZ4LVMwU1JsQk9yd2JvdVVfNVV3dlM1a2haLVgxRlNzWWxEb194ZUREOWwtNjBaX1pMeVJ2RXVlT2lzY1ZnNE1sWloxQnZxLXdaOWlfNWIzX1BLVF83NGl2UHBIQmR2SThFYl9jNzRCZUlpSU1UeEIyQW5YY1p2YjIxcm51aVhJaUNDNF9vVkNLeHlVWUNIYWZaUQ?oc=5",
+   "tp": "incidente",
+   "ent": "Águas de Portugal",
+   "g": "6ad60d75",
+   "gd": "2026-12-09"
   },
   {
    "date": "2026-12-09",
@@ -1514,8 +1932,41 @@
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeHMwZ0VDZ2NWY2lKeEpRWDJ2TTh5LW1QZnB3bWtWQWJRR25DaXhnWHhfSUM2NFRrZ3NBamRabDF2X0x0MFo5cGdiT3h6OE9PYnlDU0YtakVIMTFVRjdkUW1wcmszcTQ2VU5UQUZid0dqQ2Vua25seWFLaHFGb1VlckVTa05BSm1BSVFfWklnYjlqZlpjaTdGNnVwQ1NqMmI5?oc=5",
    "tp": "incidente",
    "ent": "EPAL",
-   "g": "bfd43f26",
+   "g": "c8b94fdf",
    "gd": "2026-12-08"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "noticia",
+   "title": "Ciberataque ao site do Ministério da Justiça: \"Está tudo reposto\", garante ministra",
+   "source": "CNN Portugal",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPM1FERUpOaXVoZlh2aGtTOWVVaXNwQmZMT0EyVzIzTDlXc2xkLWFuUHg4MTZVazJZazhFa1lvemljc1FUYlNkdVVHOVdOZkdMdnpxTm8xZVlWY3h6WnpDZ3BLV1Q3ZS12clp6aVZMUE04c3JzNVhXckpoNVZpdDF0NWgzamY5NDgwZjNXM1dJTHp3TndOTTlKblNCcnBlUUY5Z0R3VXBGbUxiR0dVOGFBME9neWs0SkFjLUtjN0NTUl9RSnZjOHRCeGJVRTlLTVI2M2tERg?oc=5",
+   "tp": "incidente",
+   "ent": "Ministério da Justiça",
+   "g": "75744b69",
+   "gd": "2026-12-07"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "noticia",
+   "title": "Centro de Cibersegurança e PJ estão a acompanhar ciberataque junto do Ministério da Justiça",
+   "source": "TSF",
+   "url": "https://www.tsf.pt/sociedade/artigo/centro-de-ciberseguranca-e-pj-estao-a-acompanhar-ciberataque-junto-do-ministerio-da-justica/18156981",
+   "tp": "incidente",
+   "ent": "Ministério da Justiça",
+   "g": "75744b69",
+   "gd": "2026-12-07"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "noticia",
+   "title": "Cartoonista vê ilustração usada por piratas no ciberataque ao Ministério da Justiça",
+   "source": "SIC Notícias",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOW5ZR2VieGk3cnNqX2pJOHZIdHNoTENCQlZoNVJIX21XbndLUElHX0ZUaDdmejJPYjRxYS16aDhMZHpaQzdtNGZXaTB1NDNXMUZTYlg5TVZJVHc0Znc1Tm1jV0xaRUZFdUhhRzUtbWltdVQ1bS0yb0pWTzBuYkNqZ0pqWUNKeHRuY2FRbUtJZ0hodVNvejlMWldGeHhtc1VHakQxU3BaQXN6enRMMU9CS1d5eVIxWDhwQTlOeEg1a1hiT0c3OGY4a3RONA?oc=5",
+   "tp": "incidente",
+   "ent": "Ministério da Justiça",
+   "g": "75744b69",
+   "gd": "2026-12-07"
   },
   {
    "date": "2026-12-09",
@@ -1525,7 +1976,7 @@
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcXRmTTcxRnhXWUpzLTJaaGdRQU55NHdOLWNpczBlYmVOTlVkUGNJRmRQYnk4WWxVQmpBb2lxbHB1U08zbnVpbzY0MDdZdVFhekN1WkFGUW01VkNmdzhWZGlIR2xkUTBoRFQzWjB1UVREODZGS2F2Z2Y5S1ZxWHhxbnFMeEEzSEFTcWExU283eTVmaFMwLVE?oc=5",
    "tp": "incidente",
    "ent": "Ministério da Justiça",
-   "g": "97e2762f",
+   "g": "75744b69",
    "gd": "2026-12-07"
   },
   {
@@ -1536,7 +1987,18 @@
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa2twODdaMjlTejROZGx6dVpQdy10RmF5eGVMRFQxYkJmMlhYWkVHMTFvNHN6U0NUYll0Q0JnWnpPV2czOFI1dGUzX1NvMlRqQ0RrRjJyMjRhbkdYaHBST1lhUk5oTnZyZ05SbnBDeXFCMEpyU3lKNmZnZXRGaGRseEROZm1QSWxzeVl0OHVOZU5tNkNNODdsQ1BTWGRvRWpVc2hUMWtIcmp5N0g2eWp1YTdlWlVJZGptZ2RQYm5mMDlIdw?oc=5",
    "tp": "incidente",
    "ent": "Ministério da Justiça",
-   "g": "97e2762f",
+   "g": "75744b69",
+   "gd": "2026-12-07"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "noticia",
+   "title": "Ataque informático à Justiça sem indícios de comprometimento de informação relevante",
+   "source": "ECO",
+   "url": "https://eco.sapo.pt/2026/12/09/ataque-informatico-a-justica-sem-indicios-de-comprometimento-de-informacao-relevante-pj/",
+   "tp": "incidente",
+   "ent": "Ministério da Justiça",
+   "g": "75744b69",
    "gd": "2026-12-07"
   },
   {
@@ -1562,6 +2024,28 @@
    "gd": "2026-12-09"
   },
   {
+   "date": "2026-12-09",
+   "kind": "noticia",
+   "title": "6h EPAL garante que ataque informático não afetou abastecimento de água",
+   "source": "RTP",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOejhEdm1EWE1aMDFMdjgwb0RReGx4eHlHZUczUi10eXRoa3haM0hHZkFkX1VuSUVPcXNab1dXRFJCd3dHZzcxVFlnZjNUUHJqZERLZzAxZGJzaVBOS2JuZWtEV1Q1S1d2a3BlVE03TnkydjN1bEtuYmZyOHU5VzVSM2llSDFpT3JUcDN4QzEtUDJuTUhBclJyTkRxXzRVNFdaOHQ5bTNMc09MSVNPc2JGRlNMMXJ6UnlTVTltaG1CMDczOWJhQUdOcA?oc=5",
+   "tp": "incidente",
+   "ent": "EPAL",
+   "g": "c8b94fdf",
+   "gd": "2026-12-08"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "noticia",
+   "title": "Site do Ministério da Justiça indisponível após ser alvo de ataque informático",
+   "source": "Público",
+   "url": "https://www.publico.pt/2026/12/08/enter/noticia/portal-ministerio-justica-indisponivel-apos-alvo-ataque-informatico-2197561",
+   "tp": "incidente",
+   "ent": "Ministério da Justiça",
+   "g": "75744b69",
+   "gd": "2026-12-07"
+  },
+  {
    "date": "2026-12-08",
    "kind": "noticia",
    "title": "Site do Ministério da Justiça alvo de ataque informático",
@@ -1569,7 +2053,7 @@
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa1VYSkVndjFMQTdmRWdfX084bFRacXJUazUxNnZLN2NZRm4tQ2c1VHhWWjJqRTNyd2t0eEotLXJMUmhpbEFyQkJJTGFOOUx6cG10akZEVE5Tb1JjYm1Zb1ppeVhIZHVnRTlsNFh5Vlg2UEVjUWpWZ0NYWTNOWGdMb2t6TU1JTkF2Wks0TklZcmNIWHo3VFV0bU1vZUUxWEnSAZABQVVfeXFMUE1DQjFESmxOZEZsVGNaSnFGQzlCWEwweWlOYkRobjdoc1E1dE1aWnVpSHYzTS1USzdyTU1jU2hLVWc2X245XzR2cXJWM3otVGVuTVNxV2lVSGY5aHFnamdzZG5aWEN0cThVSmVBVkQtbGhBMldZN3pPS2F6WFBfOEYyeFNMMGRlSTFIbUVlaUx0?oc=5",
    "tp": "incidente",
    "ent": "Ministério da Justiça",
-   "g": "97e2762f",
+   "g": "75744b69",
    "gd": "2026-12-07"
   },
   {
@@ -1580,7 +2064,7 @@
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYklPc2FvQmhieV9xQlJ1MU1UNHRvWl90U3UxclAycVpVaFlpTXlIQVlfQ1RucG1WNWt4ZlFQQjFHTzh6RlFSNFFDRUFtckRkeUdGYXVmU0wxNnJ6VU52SmE3THVaU0ZpbmtuOVdVVFh3ekpQYm5ENWlPV2w1MEIxNG5WZVRhVEtXS1R3akszWkJVNWt3VkdSU21FNmgxUEN0Q0phS1k2N09PZjhHTDFxUWZEdkFrcDQ?oc=5",
    "tp": "incidente",
    "ent": "Ministério da Justiça",
-   "g": "97e2762f",
+   "g": "75744b69",
    "gd": "2026-12-07"
   },
   {
@@ -1591,7 +2075,7 @@
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQR0swRXJrNHg1TzdHTXBYUHlab3lJa3pSaEF6YnRjYUstMDNsMGdnMmNGaVBRR09LMFNic0UxSVduWlVzTTJPUnFYMzBiblROa1A0cm10cVE5Q3pYaDV1YllJXzB4VjZQZ2N0S0RmVDl0Rm4wcTdpVmZqbk5xZ0xSYnk3T1NPaEhPRXVN?oc=5",
    "tp": "incidente",
    "ent": "Ministério da Justiça",
-   "g": "97e2762f",
+   "g": "75744b69",
    "gd": "2026-12-07"
   },
   {
@@ -1602,7 +2086,29 @@
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVHNONUt6bTgzOS0tc1NXRGsyTGl0LWJ4akdrcEFEcDUzamNyek56MGZ6UERub2d1NHhvRUF3TlVGaURWYzZlS0twNlNrd0NXYzdKd0ZZSm5CVmlITlMwdVloRllxNVpXUmlxOGZIM25MelJ5RFZ3c2JkUElrN1lnRkZIYXNQaDhRX05TbW9uWWFIYkRtZE56OXVfWVNqRFpjYzlheVJJd3c?oc=5",
    "tp": "incidente",
    "ent": "Ministério da Justiça",
-   "g": "97e2762f",
+   "g": "75744b69",
+   "gd": "2026-12-07"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "noticia",
+   "title": "Ministério da Justiça garante que ciberataque não comprometeu os serviços digitais dos tribunais",
+   "source": "SIC Notícias",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYlYwS0lGN0FJU0FvZDJhdVRhblU2TmJ1SnVoR1pUX3lmZFlYZE1nVFJBM0lFMVhTR3dpSWlHcXJRMG9IelpidThWQUd1Nl85dHF3ZTRSUUNuVFY2Z3JScHRmMUExU0lvN2NqSDgySHdSTzRkeG5yVVhmZEtsd2MxMTVBMUtPQ0hZVWhLS2FyaGQwSEpCb0JqOW5qY1dBZzY3aGpZZ0tFVGtUWmpsMkhKQUhTek1tN2pIMk9wR01DOUpuWGpEVUlCODItbjBCV2U2OTE3NUQ3N1hvN25DNG1MOGxoQmM?oc=5",
+   "tp": "incidente",
+   "ent": "Ministério da Justiça",
+   "g": "75744b69",
+   "gd": "2026-12-07"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "noticia",
+   "title": "Ministério da Justiça diz que ciberataque não afetou Citius nem portal dos registos",
+   "source": "TSF",
+   "url": "https://www.tsf.pt/sociedade/artigo/ministerio-da-justica-diz-que-ciberataque-nao-afetou-citius-nem-portal-dos-registos/18156722",
+   "tp": "incidente",
+   "ent": "Ministério da Justiça",
+   "g": "75744b69",
    "gd": "2026-12-07"
   },
   {
@@ -1613,7 +2119,7 @@
    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQS1lmUkdXczVWYW03THJpay1RZjJnWmtmMHUwd1dPdmQxM3dvYWFxYnV1bGgwQlJENVpqRlFLVjRkQ1UwcUgzSnJvYWZHVEludUp5dnpEUFJIZDNSVHZ1d2cwYmtSS2hYWFQwNGEtUVE5RHZBOUZyLUdjQkFBTzRPNjlwUEZtMkZTNUs5dy1vTUNXeDJOa2lUdV9kWGczUDhCVkczYUtROU5kYU5saFhtN1VuZWdlTDQxVUVHVUZqVTJCZzlrOTV3ZVM4bG9xRFZaS052S1JrNXFUZXQ3OWdaa3Jfb2N5VWtqdElj?oc=5",
    "tp": "incidente",
    "ent": "Ministério da Justiça",
-   "g": "97e2762f",
+   "g": "75744b69",
    "gd": "2026-12-07"
   },
   {
@@ -1635,7 +2141,18 @@
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTTFlMWNvM25rM3FZUUpNaTF5VnJOOXFES0xXVXlNTENuRmpIUU9aa3A0MWNpaGxGUTMwdFA5SVBjcFlVS2gyaGRwaFFhRUVwMDFHb1lyRTZuZ0FBVDJyV29yaXNfUXRBU1FyMm41VmljLUdjRzhyYUpHM1Z5THgwc0t6YjRtNEdxblhhOElBcG0tY2xnS0pMYXg2dDZzal9YMlNuUmNaMFlvTzZF0gGnAUFVX3lxTE1ZV3NmaWZ3Ukd3QzJOWUhOcFNYcUlNMF9jUzdYMzhnQlZxbVVxYWFjUzcwaFBfU0hYdW9kYVpIOEpwXy0tLVk4RTlQTXV4emJGY3NnenMwMU5iZ0tSV3pScl8ybXU4UjB5VEpJV3ZlRktKNExOZVI2cnZLX2o2dnFwMUhDd2JCclBxcXczQlFQR3BlWXNCRTZta08zTVNyakR5ZkhkTVVN?oc=5",
    "tp": "incidente",
    "ent": "Ministério da Justiça",
-   "g": "97e2762f",
+   "g": "75744b69",
+   "gd": "2026-12-07"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "noticia",
+   "title": "Governo diz que ciberataque não afectou Citius nem portal dos registos",
+   "source": "Público",
+   "url": "https://www.publico.pt/2026/12/08/sociedade/noticia/governo-ciberataque-nao-afectou-citius-portal-registos-2197586",
+   "tp": "incidente",
+   "ent": "Ministério da Justiça",
+   "g": "75744b69",
    "gd": "2026-12-07"
   },
   {
@@ -1646,7 +2163,7 @@
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTjBLZWhUYzU2X2VGeV9HaXZ2cl96all2SUp4ZWpidkdHbDdsOXRjaHBXMENwOWlBeGZaaG9rdlhlNVB1NjMtMFg1OENFcXVtYWZSc2dnRUg2SzdERnZyNl95bnZIdXlZaDBZeDBMTzJLcFJrTHNqNXMwRnExWHhuS0E5TWRlcmV1VVRuVmdMWTNhd3J2aUw4c1hBVlBmSmp4QUtOVGJHX1FUbnRxbGs2X0QwR0TSAboBQVVfeXFMT2tXeWFiLUdwZGRFXzhPa0R3OExLQUdVMFJPTl83cWtlckFqSWtaVnBWaDJDZmQ2aDRNYkZoaDdmanBDNEd1V3NTVDNKTnAwVDV0Sm1zM3lzU0RVdjhZMnNkT3Vha2FBcWcwcTg5QVdhendFUm5kWTFDbEZzSElHNW9tYnJ0WVVQY2ZPa2VSdDZ0R3VNVDg4UXhEVnFQMWFFamZQTGhGRGRUaUFpT2R0QldwWDhTWDBZUHln?oc=5",
    "tp": "incidente",
    "ent": "EPAL",
-   "g": "bfd43f26",
+   "g": "c8b94fdf",
    "gd": "2026-12-08"
   },
   {
@@ -1657,7 +2174,29 @@
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYjJUZ1BaaTd4R0R2dnBBTS1nUTBSaWJXYk9sVU83bUVqVGt5Z19xbzFoUXJ5b09mR2Z0YS1UUV9XYXVXcHprTWhTaGpjbTJOOVNxdU41S3BwMTlGenZrV0dBVk1PQ3BCSklNTnN4WUhhcFVTaXVhb0t4clFSRXhIdXFXYTBUMndLVzd6SkF0b2l5UVBXM0NFWWRIeTcwSjZmNk90cDNoNWs0V0pfQ0lqeVpFajF3bVlERmotODNUTzh5YlNZc0FkYktJOVZ4czVZXzVWdjZ5NA?oc=5",
    "tp": "incidente",
    "ent": "EPAL",
-   "g": "bfd43f26",
+   "g": "c8b94fdf",
+   "gd": "2026-12-08"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "noticia",
+   "title": "EPAL alvo de ciberataque, mas sem impacto no abastecimento",
+   "source": "Observador",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYWZkcDVBRzlxNlYxcHdXcUtSUWhVY3lMajg3U2MxZzF5MTZ1ckh2Rk1nN1NwQ01zWlZBY2gwajZHaVY2cjdCSkd0SGJjbk5qUG9vaE5ValpTb19sMzFfTGVDanVCZEp1Z1BPdElvWkVEVHBteFlmREpmTEtnSndQd3F1RVZfSHBIM05TaUhjYzlZN05HbE5ZcWFsNA?oc=5",
+   "tp": "incidente",
+   "ent": "EPAL",
+   "g": "c8b94fdf",
+   "gd": "2026-12-08"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "noticia",
+   "title": "EPAL alvo de ciberataque sem pôr em causa \"abastecimento e qualidade da água\"",
+   "source": "TSF",
+   "url": "https://www.tsf.pt/sociedade/artigo/epal-alvo-de-ciberataque-sem-por-em-causa-abastecimento-e-qualidade-da-agua/18156872",
+   "tp": "incidente",
+   "ent": "EPAL",
+   "g": "c8b94fdf",
    "gd": "2026-12-08"
   },
   {
@@ -1668,8 +2207,19 @@
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeTdkQzZaWDRvWGpiT1oxWjFndDVzVXdMSXR1V25WSC13M3BQMlNCamZRcENOYjJ6SHlXSEJZWEpQdEFWSFZPMU8tU0M2dW1QOTRfX1hQdnVPV2pSSU9GbmJfbG5WQWU2dW55V1ZHNlpRbjFLVmZjWV9ja2wtOTRmVUJYQVhXUkV3R3FNUE01empWX3F2Qk8zNlVIUzRHNzY1cVZ1Ymc0d2QybVQy?oc=5",
    "tp": "incidente",
    "ent": "EPAL",
-   "g": "bfd43f26",
+   "g": "c8b94fdf",
    "gd": "2026-12-08"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "noticia",
+   "title": "Ciberataque: Guardas prisionais temem fuga de dados, mas Ministério da Justiça descarta danos nos sistemas",
+   "source": "Diário de Notícias",
+   "url": "https://www.dn.pt/sociedade/ciberataque-ao-ministrio-da-justia-deixa-guardas-prisionais-em-alerta-por-eventual-fuga-de-dados",
+   "tp": "incidente",
+   "ent": "Ministério da Justiça",
+   "g": "75744b69",
+   "gd": "2026-12-07"
   },
   {
    "date": "2026-12-08",
@@ -1679,7 +2229,18 @@
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaEhwNVByRHh0M1JzTGJFMVdtUWtVS01JSVpDczFuSDdFMTZYRzZ5MU02LTlqTk1ORzRsUGtPQkZoQ0ZRTkVEZ2ZHZndBaFU5MG5WaVlnT3d0UWcza01ybDBKVGxNdVZZUTg4NXdhREtFclZvQWs1VE1tLUtwRXdya3QwYkN5SWRGaGZYZU1wU2VUQ1lZUm1PTmdheUUtQk5IY2JWc0lzd0xIMEp0RVppa2hNWXQtNEpxbWtobnFZb2EyMEhRN3Zjd05KYThJS3M?oc=5",
    "tp": "incidente",
    "ent": "Ministério da Justiça",
-   "g": "97e2762f",
+   "g": "75744b69",
+   "gd": "2026-12-07"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "noticia",
+   "title": "Ciberataque ao Ministério da Justiça. Portais estão \"muito desatualizados\"",
+   "source": "RTP",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYUFDZ2VSa2xseHBEaXVmWlVpYmw0OFpUOTFVVjg0MHN2SkNkaC1uZm1mbGhHeWRJbl9YQVZCeUZNckNsN3hndkRsWnFWSjRXZWw3enVpQmxCUldvZ3YyY0pHSkpra1VkNkpmUDdIY0VzcjF2dkhydzFIUjR4V1dsNHQzT1dCZUlHYlUyQ2NWYjBUcGZySHpiNksxUWVSblpDNTdKcG1rZjRvMnZWVElnVVp4cw?oc=5",
+   "tp": "incidente",
+   "ent": "Ministério da Justiça",
+   "g": "75744b69",
    "gd": "2026-12-07"
   },
   {
@@ -1690,7 +2251,18 @@
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQNU0wZmlCdmV2cFA1c3hZYl9GbkJRVl8zLVBYbWNnT0puM3ROaElUcWVFUV9YeXNHSEhFRlk5cTBaNU02U2NJdjBfUHRLcE1LLWlaU25EZVA3QkpvZ3FxbklsWERMMW5DMllYUDFGbm5hQ3BKSFVFN1FtV0pHc3N3NFhmRXFUbHJ2V0NaampQeV9QcDRkSTBWRUtyLUdKdWNqaXlKOHQ2SlFZX1NMTlFGVEdaZlF0REFDWXlHQzJ1TUZOZTZud3dtcjNTa25DamNGZE9IMTcxQTEydHgxTXpv?oc=5",
    "tp": "incidente",
    "ent": "Ministério da Justiça",
-   "g": "97e2762f",
+   "g": "75744b69",
+   "gd": "2026-12-07"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "noticia",
+   "title": "Ataque informático: análises técnicas com “resultados coincidentes”, portal do Ministério da Justiça ainda em manutenção",
+   "source": "Expresso",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOUk1XYVVuSi00ZllSNTVPaFlMS3UtV2FSUi1xSU00aEVwWXU3TjNya010MVljUk1aazZlOGE0NDhxckpENF85bGN5SXVhUkZ1Y2FlTDJRUngyMHFYMzRkT2dJNW8wRF9WTlVuUzdMOUZTY3BKWDVBWFBZdGxmOHE1eWZQdWE1UmJ0SDRfZXZmUG5NbHVPYVYxeW5QVFg5djJzdURad1hMdlVWUThLQmdCWjUxM2REeGNnZVRHWkZKMXBGYlBwaGc5NXZaNjJHV0FLMHBzZlhPWFlqWERKN0ZnWkhqSHU3eU9rYkxXWVlhNHBoT0V4c2d3?oc=5",
+   "tp": "incidente",
+   "ent": "Ministério da Justiça",
+   "g": "75744b69",
    "gd": "2026-12-07"
   },
   {
@@ -1701,7 +2273,7 @@
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUVd6Z2NtNVFuTXl1ZW8xdFA4bWRTUVJfUUYyemYyODZNVTMwdTVYVmUyT1I2RVNlVVdMRDJCS3JfZ3ZvclYzQVRaTTJwaFBGOU52ekQ1bDNlWEpiM1FsQThTcVVTUFNjYTFpV1BHSm8tcWI1elBueEx0QndWVXhpWjd5QUY2bWdkOHBzbVlON0VCckhIcS1faUVHcTExSk44clY5LXlRNFVLbEs5Q3E0?oc=5",
    "tp": "incidente",
    "ent": "EPAL",
-   "g": "bfd43f26",
+   "g": "c8b94fdf",
    "gd": "2026-12-08"
   },
   {
@@ -1712,7 +2284,40 @@
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdk5oMlJOWUI1dWh1RFd0OWNhR3BjMGhLWEFsN2MtNmZPZ3BJMHFzeElseDgyLS1scmhJbmpnVWJOX1JpTEhiOWlaNm1ZaVlxMk1yM2JfalZvWjlrREJ0MFpMNlV0R01Wa0E3S0hEaG1OTnh0TTNQOWUxNnUxODJfZWRKelZFMTM0bjh1LTNsTjNLUTloMm5nZ2l4SHpoQnc5QWFOOVFxcmJoc1paSzd1a2ZrLW1zZ1daa3NhZklXSU1FSzlwaXc?oc=5",
    "tp": "incidente",
    "ent": "Ministério da Justiça",
-   "g": "97e2762f",
+   "g": "75744b69",
+   "gd": "2026-12-07"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "noticia",
+   "title": "23h A EPAL foi alvo de um ataque informático",
+   "source": "RTP",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYTJ3TXBGdWpqVUlZV004bkpTWjF6YWF0azNtVkVqdmpLdWV6c2t3SkJxbkp5NG90YUQ5QmcyV2ZkRTdMUHVlMzZxLVBfLWFZMUpHdHRmNjg3a0tyQ3RqY3ppVTlHS0F4UlU5d0dybzRrT05NS3B3eGh6bWNkUHdQYmszQW5wMmJrX1RPYjBMcHFfdDgwNFFuSFh1aVl6c3pQcHlWSg?oc=5",
+   "tp": "incidente",
+   "ent": "EPAL",
+   "g": "c8b94fdf",
+   "gd": "2026-12-08"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "noticia",
+   "title": "1h O site do ministério foi alvo de um ciberataque, confirma o Ministério da Justiça",
+   "source": "RTP",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZHdxSzhwYUJLYkZCZ0xvRzJ5a1JTM0k0RUpja3NhRHBJUzBLbFBhdTJzVlpEMXpWN25LUVF1TGtxcDAtWWtEV1ZyUHc5dUV5V3ZnbGZBYWhiQ3FZU3VmaF8zQ1ZSNW9WLUszOTlVS0lqQ3dfNEg2YmhwS18yVkdrRF9xWEM5alljbF9iUXBZUlJfdHh6R1FJWDRQdWxta2FlQjB4XzlJdUZxeHhpM2kxdXJrQ2lRaVA2Z09jZFhaXzljYVBGNnVaQk16aW10VTZuT3NaRE03dWk?oc=5",
+   "tp": "incidente",
+   "ent": "Ministério da Justiça",
+   "g": "75744b69",
+   "gd": "2026-12-07"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "noticia",
+   "title": "08h Ministério da Justiça alvo de ciberataque",
+   "source": "RTP",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUWZkTk1kSVRJSDRLUm9mUjlFRHdnNkdWeno1cm13cmFhUkFaT2pTRlViTVFVRHlVbUkxVktyWU9GUFNOMDlTaWU0M2Q2VVFCOGdsQ2NTZlJYRFRKSEdrXzJYUDJqY0VTOWd0WFhqQUhSaThLS2p0Nnp4N1JRQjhjRVlOeXgyZ2tRcjgzQVlfSHZtVkhFRHhHRGozdW84UU1vQ3ZtbW1n?oc=5",
+   "tp": "incidente",
+   "ent": "Ministério da Justiça",
+   "g": "75744b69",
    "gd": "2026-12-07"
   },
   {
@@ -1723,7 +2328,7 @@
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOHVFWEUxWS1NMkVndElNSEduMWduOGVkQkNNdmpkM0ozX1ZNc2lLTW1YMURxUGhYVjVTNlo0bjBRWkJEYUV0VnFPakM5SXpBbGtlbzVJT0RfQ19sZnZmV2c4SG80N1NqbW1vRDlRTGppLW1lM0R4cnpCNENac04yeERjSFdwVVM5Q3ZOYjN2TExFTGhQR0hRTzRfY0xQWUJST2RzTm04RHJhZFhjMkxQRWdtellTbXVyY2VZR1FKTHJiS09HdkZ3VQ?oc=5",
    "tp": "incidente",
    "ent": "Ministério da Justiça",
-   "g": "97e2762f",
+   "g": "75744b69",
    "gd": "2026-12-07"
   },
   {
@@ -1734,7 +2339,18 @@
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNXZwMG12ZkZVUzd2ZHRqcDZVdnRvMTVSTFB1LUNmcTJGMkN6cHRkbmlTQmF3X1lEYy12LVJ1aTJlbmlZM3NXM1J4ZGN0RE5qOFZVa3hwNGYtbDQ1b3YyWHlTYU9CTWplTkF3aVdPU25nX1Q1S0hHQ2ZveUVyUjdYSjVSbmJ2T0dQMzM3S0JQQUZZUHBLUEJOS1kxbHhMUVNRZDVROGtRSEVISjUxLWVvUEhMdXN4M0Y0NkR4QkdLSjg?oc=5",
    "tp": "incidente",
    "ent": "Ministério da Justiça",
-   "g": "97e2762f",
+   "g": "75744b69",
+   "gd": "2026-12-07"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "noticia",
+   "title": "Site do Ministério da Justiça alvo de ataque informático",
+   "source": "SAPO",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS2Q2VzNuXy1PeDd5ZFNlbHhMU09ENG9GRDk5cWQwZFo0enA3bzlRZEx5QjVrLWp4N0FIbFpRMk90Ykcza19fMjNBMjYtdkxrdDZwUzlJcGYyZVhkTC1rUXA3emVJX1Vmd1hoTW1JYXFhSENMT2F2VFdnd19DRDg3VDExeGFORWJNU0g0NlA0QXRNRThiRzY3cmVvRTVwMXRKcmJfZ0ZPSQ?oc=5",
+   "tp": "incidente",
+   "ent": "Ministério da Justiça",
+   "g": "75744b69",
    "gd": "2026-12-07"
   },
   {
@@ -1750,12 +2366,34 @@
   {
    "date": "2026-11-30",
    "kind": "noticia",
+   "title": "Serviços de informações alertam para ciberataques automatizados por IA já detetados em Portugal",
+   "source": "Diário de Notícias",
+   "url": "https://www.dn.pt/sociedade/servios-de-informaes-alertam-para-ciberataques-automatizados-por-ia-j-detetados-em-portugal",
+   "tp": "contexto",
+   "ent": "",
+   "g": "276f3a52",
+   "gd": "2026-11-30"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "noticia",
    "title": "Secretas alertam para vaga de ciberataques em Portugal com recurso a IA",
    "source": "SIC Notícias",
    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQdFNBNjU0eWRSSDMtN2NkdUdRRDQ5eEFqLUJDdTlBNkM0dUl0ZF8wTEU4SzJSZW1wa0xnWDV3UzdnM1UycFg0RkZJcV9rM2cwRllyZWtCdEV6WGljcHVfd01pdlBkUzNSY3RGbDBzUXhxT3pkQ0hwZjVZYThWbXJPLXVrSm9wbng4eklmTUJoM2lfNUNWbHVEMDJFVlNfc3JPLTZDQlBHb3pmbDJpVHFmVlpGMXU5MTJSV0VZeFdUYkFOR044VEFIY1BMYkJfMjVRTU9rX3NObklsSGt5Tk9sZWdsZ3FVUjE1VGZMMWFJakpPb0l5R2Y4RHF5Z3JzQQ?oc=5",
    "tp": "contexto",
    "ent": "",
-   "g": "7f8fca36",
+   "g": "36bbcf6b",
+   "gd": "2026-11-30"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "noticia",
+   "title": "SIS alerta para ciberataques automatizados por IA em Portugal",
+   "source": "Público",
+   "url": "https://www.publico.pt/2026/11/30/enter/noticia/sis-alerta-ciberataques-automatizados-ia-portugal-2196819",
+   "tp": "contexto",
+   "ent": "",
+   "g": "1b7845e3",
    "gd": "2026-11-30"
   },
   {
@@ -1768,6 +2406,28 @@
    "ent": "",
    "g": "15800cfb",
    "gd": "2026-11-30"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "noticia",
+   "title": "'Secretas' alertam: ciberataques com IA são \"muito prováveis\" em Portugal nos próximos seis meses",
+   "source": "Expresso",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxON0p6VnFQY1JoMXNnNzBHWWFxT1MtYzZPQ2RFdUlrU3ZvQWtTYnZ1WFJZSE9PWjR1SWZEV0tjZ0syTlV5cnN5M0FCei0tbXVtcVdCVmNEZ2o4MmVkTURkZmx6WTNWUmhkYVJ4VVp4a2xWRXpXUkFJczM5ZzFVdjFZY2xaTm1ObEpWZEZWVmdKRmhHLUJYMFlLbmJCSUwxLVlpZzFYSVVWVGw1UnlPZnY4d1hScXYtRTlMa3hrZHJFV2VRQzBiMTFrOUVueHBueVZWeEFIdjJJaW5Idw?oc=5",
+   "tp": "contexto",
+   "ent": "",
+   "g": "36bbcf6b",
+   "gd": "2026-11-30"
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "noticia",
+   "title": "Quem protege os nossos dados? O impacto dos ciberataques no dia a dia dos portugueses",
+   "source": "SIC Notícias",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUlhrRUp1UzJ4MXdYQ1NTZmN5cjhOMTU1cGh3LVZuREgySWNhM281WlB1RXVvcTZaam14Ml9XdkV4NXViVXVhNFdZMlJhYnV3Uy1DNFRmQ1RMTm1PVkJZUE1uQlpUcGdvS2Y3Z1MxbDFlT1RFSEhpdi1HQklXY0pqSkZnb1NlMlN4dHYzWXFKMC1ucmFhTU9XSWtNMHFFRnBTOUZWUnNkUkVvdl83ZjBETmpNRDRjRExwa0VlSDZoeF9rQXN1Mmk2MzdNdzM3dw?oc=5",
+   "tp": "contexto",
+   "ent": "",
+   "g": "49f3b830",
+   "gd": "2026-11-29"
   },
   {
    "date": "2026-11-27",
@@ -1788,7 +2448,7 @@
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeWxUM0RMTWFOR3U5ZHAwTGxMczR2YlNoN0ZpTDVfMnlhN011aHdld1hCdVNDdzJkR0hFandmZHBvTHY5a09PV2I1ZVdtTktzRXdzSG5uZlliY2lJNXhMTHo0RlBmb2JRQ2MzQnpOUHJmbktRU044WXd6dEtIOEZiUW5LZGRKcEd5emEzSGJFV2JLLWVBOUF3UXFNRGlCb3Z4c0NJTGlkTjNLTjZ3dHI5c3REdzVrYktFTmtsTVd0ZEhiOVZZeVBBRNIBzgFBVV95cUxOb1pDLXdaR25RSWZRZWJLTjRqZWZ4UTFvTWVlNDMwSDN3b3hxc09aeUkxN2M5QzhEMEl2djRUZm1FYm0xdGxKZ1Y1MXNwZW9uU2xMczBqQmVPVXJ5TmtyQWNQZEtlZEVGVVU4ODR4djZIbjZwazlaWmhPS1Q5b1lKWU82eFk1WWFLdTIzd0h3T1VHNERzU01wd1dYbnh0M2FqRW5reW9fS1JNNGhSVFp0OW5FSzFIdjhiQnFQdERScnBsYWdxZG1BSE1DMTBZdw?oc=5",
    "tp": "incidente",
    "ent": "ADENE",
-   "g": "0d46e3a4",
+   "g": "7023a0af",
    "gd": "2026-11-23"
   },
   {
@@ -1799,7 +2459,18 @@
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQelR0bGttZDlNdEtqTThXV3BIWEJ3Sm1oQ0J1MEFSZWt1d1BESGVsWHNuN1pWSWJrcm1nc3djVEROeERrN29GdlAzUmxzM3hMSFo1YkQ4NnRfeEpIZ3hlNVh1QTVVZkJEMlpPRW05UzluMkRaNl9sdDJBbGgzYUpqZzlIZFdtSUQtdk45Zzh3ZHR6Zjh6WUlNVUtqUHViN24zMldBaE4teE1GdXFLX0FmMzZOR29BaXdvNWU0QmVZemdlZUJrdTFKOXBIa1VkNDlYaUE?oc=5",
    "tp": "incidente",
    "ent": "ADENE",
-   "g": "0d46e3a4",
+   "g": "7023a0af",
+   "gd": "2026-11-23"
+  },
+  {
+   "date": "2026-11-23",
+   "kind": "noticia",
+   "title": "ADENE suspende acesso ao Sistema de Certificação Energética dos Edifícios após ciberataque",
+   "source": "TSF",
+   "url": "https://www.tsf.pt/sociedade/artigo/adene-suspende-acesso-ao-sistema-de-certificacao-energetica-dos-edificios-apos-ciberataque/18151562",
+   "tp": "incidente",
+   "ent": "ADENE",
+   "g": "7023a0af",
    "gd": "2026-11-23"
   },
   {
@@ -1810,7 +2481,18 @@
    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOampqQkxVTXVDbldtN2dFOVBTVXlESmZEbVBZOHE3a2UzZjFiOWpjOXZoa1ZEbUdRbzIzUzc4LXpvNmE1akFvUW5zZVdOdTZsTWtHWHlvRDNLdnpfQ0tCY05XVE1WQWw1bjdMd2Fqc1lncWJEUTlRbi12dTltb2R1bzlxTDhJb0R0Z3hvcExCc1BEaE1QVjVkWkRGa0tCbnBnemRUNVZxSXdHRXZtTDRxSWhzdklvbXo1ZVZ1bFlLS1NlUFdiTXVaRHNoeVp4NElsVFp3clVXZFc4MDBzc0VIbEtpcE81R1BH?oc=5",
    "tp": "incidente",
    "ent": "ADENE",
-   "g": "0d46e3a4",
+   "g": "7023a0af",
+   "gd": "2026-11-23"
+  },
+  {
+   "date": "2026-11-23",
+   "kind": "noticia",
+   "title": "ADENE alvo de ataque informático. Certificação energética suspensa",
+   "source": "Jornal de Negócios",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/adene-alvo-de-ataque-informatico-certificacao-energetica-suspensa",
+   "tp": "incidente",
+   "ent": "ADENE",
+   "g": "7023a0af",
    "gd": "2026-11-23"
   },
   {
@@ -1820,9 +2502,31 @@
    "source": "Jornal de Notícias",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWVA2cVJVT09kUG5VQldZakJ5OXBpRUlBRUd3LVJaVkNlSDVDTmEtY3BMZmNlNDhhNXA0NFVsTnhPLURXSEtXN0RhQlRlZE00d3ViZHVFRDJNRUhWaEhheVRfTG8zazRCNloteExTdlpnT1J2SVpqNzVQQUdGVWRJSnU3X2xQUjJtVzBWWWhKWUpmeEhNV2RSRk15d09hbHZ60gGWAUFVX3lxTE5HZ0tJUmRYLTh3MVZGVnExMlg3WWlXVEFWUHVkTXdWRkpIbGZ0dURBY1NrMzl0dGFSNXFOU2V1a09fbFoyZWxOSGQ1ZENtODBqdW5OekQxM19KTjd2dG1HYzd2UFFfbWtvVHJfblllWjBNc09Wd3h1clFPajlPdUJFWHhNOWdWTE9vUzlhdmdXTzNMRU9OQQ?oc=5",
    "tp": "incidente",
-   "ent": "Câmara de Porto",
-   "g": "0244f175",
+   "ent": "Câmara do Porto",
+   "g": "1acb2df0",
    "gd": "2026-11-21"
+  },
+  {
+   "date": "2026-11-21",
+   "kind": "noticia",
+   "title": "Site da Câmara Municipal do Porto sofre ataque informático com alteração de conteúdos",
+   "source": "TugaTech",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUGp3clZSa3dGVmVMd0UtRlRUOUw4aWZ3V3VOdGNuOTlWWXEzNWdTTXlsOVQ5ZF9vUFk3bEhtZnBxd1BCMlZ1NmlnLTNIM2NjRXdyX2VKZkFjcWZIOUc0ZU81RXRkeVo4c3QtUFJHaEpUQWpTMHdQcGRUSGdmZGt3NzY4dmpUY3pVZE92OGVSR3BjRllwaXA2aDhfZU1Pbzh0d0ozVjFoSDduZVh5Q2NUMzREZ2ZmZGM?oc=5",
+   "tp": "incidente",
+   "ent": "Câmara do Porto",
+   "g": "1acb2df0",
+   "gd": "2026-11-21"
+  },
+  {
+   "date": "2026-11-19",
+   "kind": "noticia",
+   "title": "IMT é alvo de ciberataques e suspende o serviço",
+   "source": "Público",
+   "url": "https://www.publico.pt/2026/11/19/enter/noticia/imt-alvo-ciberataques-suspende-servico-2195628",
+   "tp": "incidente",
+   "ent": "IMT",
+   "g": "673af10c",
+   "gd": "2026-11-19"
   },
   {
    "date": "2026-11-19",
@@ -1832,7 +2536,29 @@
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQalNFeUduVUUxZnpBTzd6NGVoOThucmZHY1pZTEVxZVlGSHV2MXhUVlcydTUzWnhUcWNxaEpvdzg5N09sWFpnRGwtYmE5ZVR6cWxWYWlXemlMb0ZqYVhQaXJ2OFhyelVZQzMxVmkzM05uOGZfTUthZlhER09odk5rbFdOVy1URkkxay1RTjZVMzJpY0hJWXfSAZABQVVfeXFMTmc0eGFXT1dLVWlYNFlZNlFaMjItR0t0WmVid3dsUXpPc3RiMnBFZmNhQ0lhTi1oME9sNVhiY3pRXzR1N0ozZDNMY0xwMkpvY2JqVTJqb3J3eWQyU3o1WUNNR25mb080Qk4tYlhzcFpuZ0l0UGJIY1NBcTlpRWZlRmROSTRoUFZkMlNoM1M1a2gz?oc=5",
    "tp": "incidente",
    "ent": "IMT",
-   "g": "e24dc059",
+   "g": "673af10c",
+   "gd": "2026-11-19"
+  },
+  {
+   "date": "2026-11-19",
+   "kind": "noticia",
+   "title": "IMT suspende serviços após “vários ciberataques”",
+   "source": "ECO",
+   "url": "https://eco.sapo.pt/2026/11/19/imt-suspende-servicos-apos-varios-ciberataques/",
+   "tp": "incidente",
+   "ent": "IMT",
+   "g": "673af10c",
+   "gd": "2026-11-19"
+  },
+  {
+   "date": "2026-11-19",
+   "kind": "noticia",
+   "title": "IMT alvo de “vários ciberataques” que obrigam à suspensão de serviços por precaução",
+   "source": "Diário de Notícias",
+   "url": "https://www.dn.pt/sociedade/imt-alvo-de-vrios-ciberataques-obrigam-suspenso-de-servios-por-precauo",
+   "tp": "incidente",
+   "ent": "IMT",
+   "g": "673af10c",
    "gd": "2026-11-19"
   },
   {
@@ -1843,7 +2569,18 @@
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOV1M0NFFJeDNsUDFwZHFMb1YyZ2x2TG9LQkl1czJraktaU0VhM211Y1drT0htSjJpTDVIVG83OFVOTUNfTFlrcFFTY3BwdzVSLXhIRWpjanRxX3VQS1NYWlNjT3JsVm5JR1Nhc2pxTXpuaFEzN1ZfMlhZdEx1SF8zd3VQUXpUX1hid1lVT3NuWm9EMXdVOXg5cUhxZnUzdw?oc=5",
    "tp": "incidente",
    "ent": "IMT",
-   "g": "e24dc059",
+   "g": "673af10c",
+   "gd": "2026-11-19"
+  },
+  {
+   "date": "2026-11-19",
+   "kind": "noticia",
+   "title": "Falhas no IMT foram provocadas por ataque informático. Site continua inacessível",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/nacional/artigo/falhas-no-imt-foram-provocadas-por-ataque-informatico-site-continua-inacessivel/18150144",
+   "tp": "incidente",
+   "ent": "IMT",
+   "g": "673af10c",
    "gd": "2026-11-19"
   },
   {
@@ -1885,8 +2622,19 @@
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcHE3SE93VmdDMVFZQld2OWZHTWJKSDQwRTNWNzAwMzRicGRORmdwQVRRMnF2YzU4Z2ZZLU1WSVBJNUFWZnN6d005ZHFFQlBMSDV3WkVISEZlRnhPUmZsQ3psZHJvVGVSWXZ5S2QyNFUzcmc1elh2NXMyZkRFVGlWdUNOSklDaF95N3Z1dmJMZkgwY01tWmpVZEVNaXQtLTBsM2RYdElCdU5tNm53T0hqQ1diVS1UUXVXekFTR29KNFZoRXk1MGVyMkthUjbSAccBQVVfeXFMTU1vRTV1UEl2WWNYMU9LenEzbklYb1VNZXlXVTBqOUNrRk51MXdiUGlzbnJ2bUllcTBQYy0wS1BlVXBFakhEejhwSmxZWEVteHhweHhQekljcmxMZnMwUmkycTRwbWxlRTFGR2tSeVU2b2htUmx0b2djR0JMV2ZYQ2xzamhRWGdzeTVzbmZUMXpZb2lJVDlXWVNVeE9xMldlOEwzUmhWMjUxeVBFdWdDbXJDRks3WE9seXVLU29ONWZPRWpNVEJjVQ?oc=5",
    "tp": "incidente",
    "ent": "ASAE",
-   "g": "db428b0f",
+   "g": "fa2d9648",
    "gd": "2026-11-15"
+  },
+  {
+   "date": "2026-11-16",
+   "kind": "noticia",
+   "title": "Portugal poderia demorar até 48 horas a recuperar de um ciberataque",
+   "source": "TVI",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdm9nWDhxMUxLakpBc3RnclJXYVQ4TzhvRDgwUXl3Q1FDNUt3SUU1dkRqcXRMMTVVZXBUQ2REanZVdGg0RFB3aXQ4SzVYT0VvajVzR2VGQTlpcXVmeWxhei1TZmNnWnlOUTBwZFJ6bGRNaUt0M0lGdHlBUEs0aTQ3UFFvUm9hWW44azRNX0QwS2U2Yl94eV9QTGFXdlJqYXJlTEQtcHUxbmVwRVVocTRuRUZkbC1UVmdhUjVDWlRzVUhzVEJmeUE?oc=5",
+   "tp": "contexto",
+   "ent": "",
+   "g": "e21b6623",
+   "gd": "2026-11-16"
   },
   {
    "date": "2026-11-16",
@@ -1896,7 +2644,7 @@
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSU1NN21rRWc2YzNHVkd0WHRiQnlndU9sRnR2Wm9hRWJpQ3lmaG1SMzRsdGdpTXgyRV9OTnlZc0hCaVZGOF9lS09OTGw2X3JoUE9majhkQ1JYV2lCVFFpLWRZZ090bEwzVU94bGF6NUFTMlZ1VXh3eThzSkpiQ0hjb1hfaElqLVdReUVBSW1LWWNuNWt5VlpSTXAxeTJYVnM3d3RjTHc3RHlaZUItdFJINXZqdzBzRnJqVDJnZUJOU2NFd9IBswFBVV95cUxNa0FjaXBUeHRIQ2ZQWFNIcS14bDhZX2ZvS1IyZ05Za0NoTDU0N1A1OUM2NGt1bE0tM0hISkxCZ2hoVDY1RlFEMU1IVEthY2gydHJYWC1ndnJaelRkd2x5cmk4MDlDUm1ENU50eUhibzF2UVEzOG9TQUw5Sy1pVjVQNU1iSHl6NFMwMzh2RjU4TThKdTdUQmtUWVJWbzBJdkEtRFRmMmhBTXJaSHBlV0hsT0I5VQ?oc=5",
    "tp": "incidente",
    "ent": "ASAE",
-   "g": "db428b0f",
+   "g": "fa2d9648",
    "gd": "2026-11-15"
   },
   {
@@ -1907,7 +2655,7 @@
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOF9IcHBhaC1yek0xUU5PbVJaRFdyNnFIZGpNWlhVV0NISW1ONTZYNklta3JiTkVhb2JXdXlnbEdld002aWhuZHFtMWxTYVZfX3B5XzNBbmpuRmJaOXBmaDFQWC1tdHV5QUJidWpfRUlrSmVCWXAyZkx2X1FwODBza3hyN19mX0Y4ZFQ4Wi1wMTFMc29JRlE?oc=5",
    "tp": "incidente",
    "ent": "ASAE",
-   "g": "db428b0f",
+   "g": "fa2d9648",
    "gd": "2026-11-15"
   },
   {
@@ -1918,7 +2666,7 @@
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZFI2ODA3YlowOWotZjI5UUdWazlWTWhINGJIRGloSmVma25DMDNsdldHNFR3SEhBU1JwT0xTdjM4NFZ0T0xzVU1JLU9KN3VoRXRXSnR1clJGSDlsY2lrS3FXVktCM3Y3ak53M0VKOW90WnNZRl9TdDhWWDdTQlJPV0ZMa0RpeW5FM3hrMUcydkhabGJGZk5LR3ZfQ2d0VG1L?oc=5",
    "tp": "incidente",
    "ent": "ASAE",
-   "g": "db428b0f",
+   "g": "fa2d9648",
    "gd": "2026-11-15"
   },
   {
@@ -1929,8 +2677,30 @@
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRDNqTUhJSGtxR0dHaEpRZUJoZ2xjM1l0VVFLVFBqU2JCQURSajBobk42b2xmeVNZQkhHTW9iellHck55TEthbVBCc3NFeVNaQmFfS0x6U0JhRWVwbGYwQXIwdnpJTmJld0JaWks2bWYyTmk5bWllTTNkclpfYVdCNThlRUJQc011d0dCaDd2M25wRXBnYWt3OS1lRdIBjAFBVV95cUxQd0VrcFAwMURoMHBQSHpDUFlfVGRXNldqU1JxOTZmb0hzODc3LVZQOHZCS1U4WnJ0THZBZ0xKRkdUQnRsNl9XcXd1dmJXZmdyNHV5bFJvamxjMkZGaUVhVHRodFlyTzhmYXY0ZGpNZnBuTzZGbjZfR2RxQzBCNVlDRkk2blZKUW9NWkZTcQ?oc=5",
    "tp": "incidente",
    "ent": "ASAE",
-   "g": "db428b0f",
+   "g": "fa2d9648",
    "gd": "2026-11-15"
+  },
+  {
+   "date": "2026-11-15",
+   "kind": "noticia",
+   "title": "Ataque informático à ASAE usou imagem alojada noutro sistema do Estado",
+   "source": "Público",
+   "url": "https://www.publico.pt/2026/11/15/enter/noticia/ataque-informatico-asae-usou-imagem-alojada-noutro-sistema-estado-2195056",
+   "tp": "incidente",
+   "ent": "ASAE",
+   "g": "fa2d9648",
+   "gd": "2026-11-15"
+  },
+  {
+   "date": "2026-11-14",
+   "kind": "noticia",
+   "title": "Ciberataque à Worten expôs NIF e contactos de clientes: o que precisa de saber",
+   "source": "SAPO",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNa0piMUJ1dVJ6NWt4WW13SXZLYjh4VDRUVjl2UmdqVF9lSlNMbXNFd1EydGdRUHAwZ1h1dTEzUUdHVnhsaVYzekQyT19ydk91elVyTHNwUTNlUDQyZndzNmdHc084eE1yWldYRjVBRTRaWXZCQ2luM1lZQmJVbGw4OG5saFM0Qy1HTzZldGp2cDJqaWluUDBXQVZIcTFTSnZQSi1fSnRhWnc5V0pnZUp6YnRPN3c5ZXl3Umhta2FnMUUxWXc?oc=5",
+   "tp": "incidente",
+   "ent": "Worten",
+   "g": "421ff940",
+   "gd": "2026-11-11"
   },
   {
    "date": "2026-11-13",
@@ -1938,6 +2708,17 @@
    "title": "Ciberataque à Worten é uma \"questão complicada\" e devia ter sido feito \"um aviso claro\"",
    "source": "CNN Portugal",
    "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPSkkxUnhSTHUxcmwtcDAtRm9BTXoyUkxtNlYzcDdjU2RwX0lVbDRXYmZDcjJFVE1UQlVPSTlEYU5mZXVFX0V0emFQLUpoWFJfQXZ2ZWd0czhNUE9qQ0o2T21rUDFRWm1xZnZlNGJoWm9CSkVTQTM1NUl0QUZPUEdJSG9za05YY0VDOGpBVzROMUoxNzBfZHhMRzJHQ2t2QmNkVmQ2WThIeG1nMExtQ2JZclFkUWRfdFdzSE1aVGNacFVuQ1l4MlphY1hnQW9aU2tOX0hKR3RQRm9NZFhJdEdKc2s0cTlabHVnbkZ4NXprX3dSekoxMzZuWS1jQjBzbHhld0E0b3pMOW9PN3Q3ZjdDYlg0N2pNbVgzSTRaOWZqTUdWQUpfU2tSdThrc0t4Y2s?oc=5",
+   "tp": "incidente",
+   "ent": "Worten",
+   "g": "421ff940",
+   "gd": "2026-11-11"
+  },
+  {
+   "date": "2026-11-13",
+   "kind": "noticia",
+   "title": "Ciberataque na Worten. \"Qualquer um de nós podia ser vítima. Confiamos os dados às entidades e acreditamos que os vão proteger\"",
+   "source": "CNN Portugal",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOTjlnTHhySUhYYXR1TzVkY1p3ZndHV1hDNm5McVZhcGhJek1TWFpWUzdjLTdVTUw0WmtoN01uTWlMc3lvTzlaSndaanhZRXFtbVhBOHZqdzRxMnhUZnlpTFAzUU5zZ3Z1V21ud0dvcmEyeU1zQjM5QURBTFBOTk5jTU9MRW1FTXY2ZVBkN3BpSlIzWGJXRDc1VExQazh6bnJLZmlIbUJ0SFFrX3h1WDRRSGlIVHdfQWdCMk5xWTU4UG5NYTN1bklwQ2otbG1semRTMkY3SXBNMGZpeXJWWlBvQ2hxdXZxWWVwTnJMLXZsZjlrOC0zcWdheTRjR3B5amhKbktEY2FfTmN5cFowTlFZ?oc=5",
    "tp": "incidente",
    "ent": "Worten",
    "g": "421ff940",
@@ -2006,8 +2787,19 @@
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPV2xoSWdlekZ2eExHcjVFcGYxUXFqbXpRMnNPbUJVOEtTWjBFYlVjdWhxbWc4aklrOEJDTUxjVnhUdFhNd09FRmIzRFRMbV9RWTlIZ1pHTXE3ZlpJXzVxMkFwMF9hT1c4RDVoamtMZk5tRzVyUS01ZlNGRTV4VE9wZkozNVJtZ1dtUDh4bTNDc09qRE42M1hLdTZ6azZOVkZ1OW5BZzlyNlBEY2RGdnRpSE94YzJpazhWQkJoMEJIdkJURVdDQnFIc3V3Vkg?oc=5",
    "tp": "incidente",
    "ent": "Intermarché",
-   "g": "c11b3caf",
+   "g": "777155dc",
    "gd": "2026-11-02"
+  },
+  {
+   "date": "2026-11-12",
+   "kind": "noticia",
+   "title": "Ataque informático à Worten: que dados dos clientes foram comprometidos?",
+   "source": "TVI",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYWJrSHBtX2pELXBTcC1HLVJKZFA2ellXdXNtbDhSUTVNMDhrekFkTEdYZEVCaUNZT04tcXZFXzdHX0lVajUyV1VTSzFRcEZDSEUxZURlWlhIendCVTFKazJoU25XRklFRUJjcFVMMVRfWE1seFBGRUgtcjJmU1RDMFlveEQ5QldFUHpPMGxBWlpBTDRSdDVLeF9ITk1BV0MwLWhKWmhXMC1XSzBGN013ajNrVGtxUmVIT0NIVFpGSW50UXQwMWtwSkpn?oc=5",
+   "tp": "incidente",
+   "ent": "Worten",
+   "g": "421ff940",
+   "gd": "2026-11-11"
   },
   {
    "date": "2026-11-12",
@@ -2043,6 +2835,28 @@
    "gd": "2026-11-12"
   },
   {
+   "date": "2026-11-12",
+   "kind": "noticia",
+   "title": "Alerta máximo na Worten: Ciberataque expõe dados financeiros e pessoais de clientes em Portugal",
+   "source": "SAPO",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONkNUZU1fckJSdlFaYkR6VDVnbUx3b0xaLWRNM2l0X0RoZ3QyX1BsVkNqUjdXcW9zVWEtcmg0c3N0SF92dDRIc2VFRHVhWFdFWUsxX2VzcTZ0QU5MM0lBNE5xNmk0dzNWR3ZSQTBNY3FUNGRKUkFMWTRpUDI5MDRMbVdwVUpHbzFsYWJKeEw2cU5EV1U0SEhRQTFxd1ctaGFNRy03U3Q3Y2NZSkFvNFlsWlhieDB0RklMQktsZU9OeWNsVDg5YU5CU1VleFY2NkVCNFUwWmU5dW5OQQ?oc=5",
+   "tp": "incidente",
+   "ent": "Worten",
+   "g": "421ff940",
+   "gd": "2026-11-11"
+  },
+  {
+   "date": "2026-11-11",
+   "kind": "noticia",
+   "title": "Worten confirma ciberataque: dados de clientes expostos",
+   "source": "Pplware",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9CdGVSS09icnVTYk9TdFBYYWFueWFGQVdmSVVaeUVrRnpXWXpWdk1STm5Kems5TWhvb3NCMFNuSWhBamI5cHh3cjNIUzBmNlhWdlNLYWpBZ25iOFVIV0U1TWJKX0FUYzRRb0x2blA0a0ZiT1JKenFYbtIBfkFVX3lxTE9pTk4xTW1iQm1OMFh1a0lfOFBNYS1qNjJfcG1XaHQ0c2tGTlNYRUpYX2Nyd21nSFY0Ri1NOUxOZVhVTHVSRjdXdnRncXF6TnhOa004Vk5ZaVJmcDF5Ymd0NXlkYzhKZVRWMzVfZ3hWNFV4SUlSdEgxWlZPUDh3dw?oc=5",
+   "tp": "incidente",
+   "ent": "Worten",
+   "g": "421ff940",
+   "gd": "2026-11-11"
+  },
+  {
    "date": "2026-11-11",
    "kind": "noticia",
    "title": "Worten alvo de ciberataque que acedeu a dados de clientes e prestadores de serviços",
@@ -2076,6 +2890,17 @@
    "gd": "2026-11-10"
   },
   {
+   "date": "2026-11-09",
+   "kind": "noticia",
+   "title": "Câmara da Feira recupera atendimento após ciberataque",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/pais/artigo/camara-da-feira-recupera-atendimento-apos-ciberataque/18146407",
+   "tp": "incidente",
+   "ent": "Câmara da Feira",
+   "g": "61661595",
+   "gd": "2026-11-05"
+  },
+  {
    "date": "2026-11-07",
    "kind": "ransomware",
    "title": "Alegada vítima de ransomware (setor: N/A) reivindicada por qilin",
@@ -2086,6 +2911,149 @@
    "gd": "2026-11-07"
   },
   {
+   "date": "2026-11-07",
+   "kind": "noticia",
+   "title": "Ciberataques a câmaras frigoríficas têm \"todos os sinais de sabotagem\"",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/mundo/artigo/ciberataques-a-camaras-frigorificas-tem-todos-os-sinais-de-sabotagem/18145553",
+   "tp": "contexto",
+   "ent": "",
+   "g": "4a561f7c",
+   "gd": "2026-11-07"
+  },
+  {
+   "date": "2026-11-05",
+   "kind": "noticia",
+   "title": "Ministro da Defesa relativiza ataque informático a telemóvel. “Ninguém está imune a intrusões”",
+   "source": "ECO",
+   "url": "https://eco.sapo.pt/2026/11/05/ministro-da-defesa-relativiza-ataque-informatico-a-telemovel-ninguem-esta-imune-a-intrusoes/",
+   "tp": "incidente",
+   "ent": "EMGFA/Defesa",
+   "g": "b2728ded",
+   "gd": "2026-11-02"
+  },
+  {
+   "date": "2026-11-05",
+   "kind": "noticia",
+   "title": "Ministro da Defesa relativiza ataque informático a telemóvel e diz que \"ninguém está imune\"",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/nacional/artigo/ministro-da-defesa-relativiza-ataque-informatico-a-telemovel-e-diz-que-ninguem-esta-imune/18144932",
+   "tp": "incidente",
+   "ent": "EMGFA/Defesa",
+   "g": "b2728ded",
+   "gd": "2026-11-02"
+  },
+  {
+   "date": "2026-11-05",
+   "kind": "noticia",
+   "title": "Ministro da Defesa relativiza ataque informático a telemóvel e diz que \"ninguém está imune a intrusões\"",
+   "source": "TSF",
+   "url": "https://www.tsf.pt/politica/artigo/ministro-da-defesa-relativiza-ataque-informatico-a-telemovel-e-diz-que-ninguem-esta-imune-a-intrusoes/18144945",
+   "tp": "incidente",
+   "ent": "EMGFA/Defesa",
+   "g": "b2728ded",
+   "gd": "2026-11-02"
+  },
+  {
+   "date": "2026-11-05",
+   "kind": "noticia",
+   "title": "Câmara da Feira alvo de ataque informático",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/pais/artigo/camara-da-feira-alvo-de-ataque-informatico/18144884",
+   "tp": "incidente",
+   "ent": "Câmara da Feira",
+   "g": "61661595",
+   "gd": "2026-11-05"
+  },
+  {
+   "date": "2026-11-05",
+   "kind": "noticia",
+   "title": "Câmara Municipal de Santa Maria da Feira alvo de ataque informático",
+   "source": "Pplware",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWW5ZMUdMaXlGV25JUExwdTZEY1A4VXNzTXlvV3NJejVuUnFLeWpqdGN1ekVtNjFXU3hhX3ZPTlZadjZfcGZURV9PUkFPMlVqTzZSeW03c1RqZWRSUUl4cDZiTzJ0X0pyVHlYOWJhRjY5bzU4VzNRQ2pGaUVaR0g0WWdoTHZqUEhsYzJSZ252NWVJTF9rRFduWll1QUZra1dkMjlF0gGoAUFVX3lxTE5jZ0ZHTjEtSkRkSFpoSjdhd2xCXzFPVkRJTUkzR0ZPNHlVRlN2UHlOUlFSR2FjZjZPZzdXUW9TeDhvSGc5OUlycmlwMW1lMDhXUmhuZ2NZdVNFTjNENWlGYWdNeUxJb0FOTmN3NkEyVGFUaVBxcTlNMVlGV1IyQmVDblN4SzBVRGFRUm5oa0Nyd2tadlBNR1dFWUwzZWJGd1Bvc3FwMGVQdg?oc=5",
+   "tp": "incidente",
+   "ent": "Câmara da Feira",
+   "g": "61661595",
+   "gd": "2026-11-05"
+  },
+  {
+   "date": "2026-11-05",
+   "kind": "noticia",
+   "title": "Ciberataque a arcas frigoríficas de supermercados europeus atinge Intermarché em Portugal",
+   "source": "Expresso",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQLUdQV3R0ejNJSzlvMldUdGM2OEZjekw2dkc1T2pzZi1Tb3lvMGJ0aUFlUkNYZTg0aVcxZFRSTmx2cjJpVHVHSjdvUEZxOEwxNGlmeURHSHRPbTZ2RUtzbS1LaUU4dnc4N3VqQXRFLWNsZnJDak5rOV9lQm8xSDhKd1BSQXAtQVZFajJrb1VVN0xjaFhha19uWVF6T0R1ekJHR0RrYzlCRTlTcEdqTXlGQ2sycmZUbkwxNV92Znlud0FELWhaNEpMR1AxQWdWTnJ6Zy1GZXBabW52WWRHcHVKQ0JOWm1Jc1NVVDNLaXhWN2lFdw?oc=5",
+   "tp": "incidente",
+   "ent": "Intermarché",
+   "g": "777155dc",
+   "gd": "2026-11-02"
+  },
+  {
+   "date": "2026-11-05",
+   "kind": "noticia",
+   "title": "Ataque informático coloca panda numa tenda no site do Instituto da Habitação e da Reabilitação Urbana",
+   "source": "ECO",
+   "url": "https://eco.sapo.pt/2026/11/05/ataque-informatico-coloca-panda-numa-tenda-no-site-do-instituto-da-habitacao-e-da-reabilitacao-urbana/",
+   "tp": "contexto",
+   "ent": "",
+   "g": "e6ecde9c",
+   "gd": "2026-11-05"
+  },
+  {
+   "date": "2026-11-04",
+   "kind": "noticia",
+   "title": "Portugal tem 62 centrais frigoríficas expostas a ciberataques",
+   "source": "Expresso",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPR2ZXYko1dTdmMVBvRkRaM0RSMnQ3WEJodkNteUNDcE8xN3hOV2tYdmpmSlJtNDNQdXlEMWVNeWZoZUFaMnNGMWxRSWN1aS1IMUlIMmJNOEVRS2Y4MC1tanM1R0dVRjVxQm5wNjFzeW5seURfX2gweXJyM3EwNzFaWGpWMGdrNDd6bnVPdUhtWHF3bXRKdFo3R0YwZ254ekxUenUxSG93ejFBN202WTNITUc1dFRZT3ZLekhFS2RoN3E?oc=5",
+   "tp": "contexto",
+   "ent": "",
+   "g": "e0cf6601",
+   "gd": "2026-11-04"
+  },
+  {
+   "date": "2026-11-04",
+   "kind": "noticia",
+   "title": "Ciberataque a frigoríficos causou perdas materiais em três supermercados",
+   "source": "Público",
+   "url": "https://www.publico.pt/2026/11/04/economia/noticia/ciberataque-frigorificos-causou-perdas-materiais-tres-supermercados-2193769",
+   "tp": "incidente",
+   "ent": "",
+   "g": "ed7eb418",
+   "gd": "2026-11-04"
+  },
+  {
+   "date": "2026-11-03",
+   "kind": "noticia",
+   "title": "Sete supermercados portugueses da cadeia Intermaché foram alvo de ciberataque europeu",
+   "source": "TVI",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNV0t3dmE4b0w1ZlJkN3d2ZzhZY2NHb3lnTWpfY3lvcW9iQk9KZlA3WWVUeXJ5dTZubjI5UUxadk9XUTY4S05zOG1hNC1QNVAtbHFKVGtvTEtaWTJ0MkdtZFhSRlNMMGpTT0xKcTBWdEpnQi1vam94dVN0TWZCN011VGNTX1F0OHhJLU9Hc3h6d2N0TC1uZmItR2F6LUxQVjUwRW1lYjVWN0hlc1NBR0VKYm8yNXFWRmdfNE9VZW44bFN0SVJ4dW94dnlpUmlibUhadjI3NjlWZDd4TG80clE?oc=5",
+   "tp": "incidente",
+   "ent": "",
+   "g": "ad6f98cc",
+   "gd": "2026-11-03"
+  },
+  {
+   "date": "2026-11-03",
+   "kind": "noticia",
+   "title": "Página de Segurança Privada da PSP alvo de ataque informático",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/justica/artigo/pagina-de-seguranca-privada-da-psp-alvo-de-ataque-informatico/18144185",
+   "tp": "incidente",
+   "ent": "PSP",
+   "g": "38db4c07",
+   "gd": "2026-11-03"
+  },
+  {
+   "date": "2026-11-03",
+   "kind": "noticia",
+   "title": "Ciberataques \"são diários\". Três supermercados em Portugal com \"prejuízo grande\"",
+   "source": "TSF",
+   "url": "https://www.tsf.pt/economia/artigo/ciberataques-sao-diarios-tres-supermercados-em-portugal-com-prejuizo-grande/18143986",
+   "tp": "contexto",
+   "ent": "",
+   "g": "797dae5e",
+   "gd": "2026-11-03"
+  },
+  {
    "date": "2026-11-03",
    "kind": "noticia",
    "title": "CNCS acompanha ciberataque a sete lojas Intermarché em Portugal que comprometeu sistemas de refrigeração",
@@ -2093,7 +3061,51 @@
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQR0t2OU16VUZQSThaajduMFVEd09DSlREbTRiUGtFZ2RVa3ZCZ1dVT0tVeDBWRDhUTHpkX3BnSFRacmItRm5MWmlpa001eDR1TUhvODVhbHNqUDVWMUZ1OEJiWThHcWFEdHVKbUZZQnZEcl9xWk8wZDFCLXF6YVZhdEZhYk8xMDZOaXZWdU1wUUhEbmJaQXBKS3JHNDNabGM4ME9YalF3N1hncmlYMTg5MmVabzQxMmRqdGVYLTBERGZPZ1BEM1Vha3BFcDR2c2sxSkUzZg?oc=5",
    "tp": "incidente",
    "ent": "Intermarché",
-   "g": "c11b3caf",
+   "g": "777155dc",
+   "gd": "2026-11-02"
+  },
+  {
+   "date": "2026-11-02",
+   "kind": "noticia",
+   "title": "Toneladas de alimentos estragados após ataque informático. O que se passa em Portugal e na Europa?",
+   "source": "Renascença",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSGlmUkZpZzRvbjhkUXNOWnVtNEdDUGZMQ2pOT0hRTWtMZEpwZlJBSlZxR2kxWTRjV013YlU4TDhpaHNwZHdxMGhuNThUSkdoVWdTaUxXcThPd0hEZTFOM0pETWx3R0RwN2o4MW9aQ0V3Y3FvZTByNHNfaDFFTUNZamlUZWV6dnBETk96eVlQa05QaEJFRmYtOUJiWWZiMzR6RGpONTdZV2YyRXJZSENkaEE3d1BIZ3JjYkFsTlJMYjZzaURhTmluNVBwanpzVGtqakdTYTF1RkNuRTNMSjdtX2NCQlpNSTN4dWY2bUpJa9IB9gFBVV95cUxNWlBrSlpORDR3RmVhbE5NQWRqZUlybDd2QnpHSVRzZWlJc0N0UXIyRUphdm9yVURWTEFRa21pbUZBQjM3Nnh0c1dNbklwWUp6a1VKUFpKVlhibEtxUUJYZFBVZi1oVTZqeG9sYkJsb25Pdk5JQ3BwX3EtMWpWSU51UW43Sk82WXZlOFVsMWRyVFU0NGMyRUtpSmtxR2JZRnBsYzRpY195dGVrcU9HTTFzWmI0akYtWDdpaVdQN1RsNFBReGxxbWZVamk1aGYxRjRoblNxSi11b1BGSmR1XzRjV0kyRV93LXdzOWM0N18yVkFOX2FFY0E?oc=5",
+   "tp": "incidente",
+   "ent": "",
+   "g": "5bc74756",
+   "gd": "2026-11-02"
+  },
+  {
+   "date": "2026-11-02",
+   "kind": "noticia",
+   "title": "Sistemas de refrigeração de sete lojas Intermarché em Portugal alvo de ciberataque",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/justica/artigo/sistemas-de-refrigeracao-de-sete-lojas-intermarche-em-portugal-alvo-de-ciberataque/18143714",
+   "tp": "incidente",
+   "ent": "Intermarché",
+   "g": "777155dc",
+   "gd": "2026-11-02"
+  },
+  {
+   "date": "2026-11-02",
+   "kind": "noticia",
+   "title": "Sete supermercados em Portugal foram afetados no mesmo ciberataque que atingiu vários países europeus",
+   "source": "CNN Portugal",
+   "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOXzM1S1VweG51VVhONVpiNXo1bGpZWV9rWkdXTVJaNm5PbXhERUdWTGdHb01Zbk5CaHhzekx4S2hYdHk0NUluNU9lakVmRVpOY1QtSEdGSmxvaVdJNnFFdnR3OHZZb0IxTHRqTHpXRnpMZWVZcWNJWFE4MWkzOGlUT29LZ0lucDkxaE5tOFRPSGtTanAxcE1YWmZhUlVNYzZZVERkc3lZdnM2Y001TklQb000ZGJUU3Rjdl8xTFFNd3VuWHdoNGQ2NTZqSF93RmFxamZlTmtuMW9FZDZyRU9rSDB2Y0xjQmxuc1NiZ1JhR1FWTGpfRlFEZjhtOTg3TDZaaWY1UExqWTI1cXVWckxqQWpmNmlnZ0R0RWhFa25nR2hLLXlMNDA0dkJMNmZsc0N1cUJQNkhPcldQRXltc2VyMzlGU0doZlZ6V0J1WEtB?oc=5",
+   "tp": "contexto",
+   "ent": "",
+   "g": "534f445d",
+   "gd": "2026-11-02"
+  },
+  {
+   "date": "2026-11-02",
+   "kind": "noticia",
+   "title": "Sete supermercados Intermarché em Portugal afetados por ataque informático",
+   "source": "SIC Notícias",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeXUwdlBOWFRzLVRyRTBwa2s1LUdsTHNvX19KbVVRa1g3cGVhWDZwOXVpOWcxalk3TXZkZURiOXZXQ0x1eGU2T1BDRTFacUJ4cHd3Qzk2M0g2WENzbnZGUmNnNWU0SHNqLVVtRVNSQlFFYmVRTXJmZXhlNS1rUm9HNVZVV3ctNU1BN211SUFYUDdXLTNacVZSRnpqNnh4YjR2ZUkwQ1d3OVVCY0VHeFNweW9ZaUpma2YzLTFEV3J3MXI1QjNGTU53eERib3o4UXV4OEl0dktRTQ?oc=5",
+   "tp": "incidente",
+   "ent": "Intermarché",
+   "g": "777155dc",
    "gd": "2026-11-02"
   },
   {
@@ -2104,7 +3116,62 @@
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSmxKNElpa0d6azNhMGs1NUU0U1JBSTFfU0k5eWRBems1U1NSaUw4SXh2OXlrMWFlM1hhVmRFNW8xOTRRdkF1Q1VQRlBpbjVEWW1zeDE0elRuSFUzZTFZbU13bGcwaVpjMjhaSXNvYkNFMThvTy1FaW1qb2pIbFMxeWhLZklnOTJ6NlRBQXVkY25hTFpnSUFKZV9VVTg2eWhtTkVoVEpFYmk?oc=5",
    "tp": "incidente",
    "ent": "Intermarché",
-   "g": "c11b3caf",
+   "g": "777155dc",
+   "gd": "2026-11-02"
+  },
+  {
+   "date": "2026-11-02",
+   "kind": "noticia",
+   "title": "Sete lojas Intermarché em Portugal afetadas por ataque informático a sistemas de refrigeração",
+   "source": "Expresso",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNOWlhTVo2NS1iMXMyYm85QmJieTh2UWFjVkRTMFc5Yk1vZGRCRE9zYnktNWhGZVdNcHlMNmh6UnZRcElyUlN3RXlTREU4RjNCUWtpQUdzTzBMSVVQVlNUSEJGYmJ1OGxEY3FUb21xdDBXZkFKS0V0N3gwS2JIa0tHS2xIOHlxb3c0UXJ3OWhuS3Juc3V2VGhBNFFDenJ4bjJTcjVpZEpIS2steVFqSTFZRVd6R3ZwcGx4bVdlOUNpc0hOc2Q5MUh2NGNDUkhfdkFaaXBVVFVXemxlb0dTa3VwMGpnZXAwQ2NkNGNz?oc=5",
+   "tp": "incidente",
+   "ent": "Intermarché",
+   "g": "777155dc",
+   "gd": "2026-11-02"
+  },
+  {
+   "date": "2026-11-02",
+   "kind": "noticia",
+   "title": "Portugal: supermercados Intermarché afetados por ataque informático",
+   "source": "Pplware",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZTUzdkcydThoZ1Brd3pTTmItdUw4VFZIaHVpb2RaN21zb3NFS1c3T0VEbUxUSmJKRGJQdzJvWk84OFgzbGdkeGlwc0hQMS0tblZUVkhqMnRGUWFabXQ5ZlRlajQ1NGlyc2p0WGxtX01OdUF5QVhrSXN5NkVSbG1PcTFOZjZxZW4yWllZcXBzRkJpWDljdnM2Z1V3a3dYQzZqSUd5ZWVUTHE3TGNxZHkw0gG0AUFVX3lxTFA1TkUwZXZPdXdOTzQ1cUNJa1FCSGtSLWZONURkQ3dEb21vWGZfWjBIZG1TT1dHbkNXTnJTS3VxVHpSOGhCbDM5cGR2QUU2QlNkbmlXZW80eTdOMklOTEwtMHNRMzBBSk5UaHlXNFV2aldPai1BWm5ITHo2M0Y3VFRUM1N3VWgwblBWcmd2M2VjRVhUZlVZRDVuV0pWNkdia0FxeXpfb2hZZTZpcldEbHRNWnFFbg?oc=5",
+   "tp": "incidente",
+   "ent": "Intermarché",
+   "g": "777155dc",
+   "gd": "2026-11-02"
+  },
+  {
+   "date": "2026-11-02",
+   "kind": "noticia",
+   "title": "Notas do dia: tribunal permite tenda no Rossio e os ciberataques a supermercados já incluem Portugal",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/nacional/artigo/notas-do-dia-tribunal-permite-tenda-no-rossio-e-os-ciberataques-a-supermercados-ja-incluem-portugal/18143809",
+   "tp": "contexto",
+   "ent": "",
+   "g": "221882a4",
+   "gd": "2026-11-02"
+  },
+  {
+   "date": "2026-11-02",
+   "kind": "noticia",
+   "title": "Ministro da Defesa alvo de ataque informático que permitiu enviar mensagens em seu nome",
+   "source": "Público",
+   "url": "https://www.publico.pt/2026/11/02/enter/noticia/ministro-defesa-alvo-ataque-informatico-permitiu-enviar-mensagens-nome-2193476",
+   "tp": "incidente",
+   "ent": "EMGFA/Defesa",
+   "g": "b2728ded",
+   "gd": "2026-11-02"
+  },
+  {
+   "date": "2026-11-02",
+   "kind": "noticia",
+   "title": "Intermarché em Portugal afetado por ataque informático",
+   "source": "TSF",
+   "url": "https://www.tsf.pt/sociedade/artigo/intermarche-em-portugal-afetado-por-ataque-informatico/18143775",
+   "tp": "incidente",
+   "ent": "Intermarché",
+   "g": "777155dc",
    "gd": "2026-11-02"
   },
   {
@@ -2115,7 +3182,84 @@
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWl95ckkwYTEwYzRfMmQ5d1IxTUF5UUhaci1JVlJIYml6cUxZQWdvcjZ5c1JWMXp0OUtkWnJwNHByMU54c0xzSnM5Mk10TUhKTEVkOVByLS1uS0kzVElPUzlOU2RuTHk3WW9MbGZ4YWVwWlFaTUoxUVo0MnFnUzVqQmZ0M2QzVmlyempDNElfYWxQR1BFLTBZZg?oc=5",
    "tp": "incidente",
    "ent": "Intermarché",
-   "g": "c11b3caf",
+   "g": "777155dc",
+   "gd": "2026-11-02"
+  },
+  {
+   "date": "2026-11-02",
+   "kind": "noticia",
+   "title": "Ciberataque atinge sete supermercados Intermarché em Portugal",
+   "source": "LUSA",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcmVOd3o4RUxkbEJJQUdtSzNIRVo4cTRBQ2ctSG5GcU1SdkxzeEs5VHVfWWtJMFhNdjBqVmVQd1l1aGNuTXotMVY1bmNiZ2VQNU40cVY2NVkzMGVINFNDM1dUQXlpZkE5dmVWZEZaTlV1SkJOcTR1V1drQzQtOWtOZWZ4SFFlTkRiQWVBcS11UGxzRE0ybmxxWWRBQWlKaTlZMy1YVUVB?oc=5",
+   "tp": "incidente",
+   "ent": "Intermarché",
+   "g": "777155dc",
+   "gd": "2026-11-02"
+  },
+  {
+   "date": "2026-11-02",
+   "kind": "noticia",
+   "title": "Ciberataque atinge frigoríficos do Intermarché em Portugal",
+   "source": "Renascença",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWmxsRW5ab3BPRG5iSFJhSHNPN3pQaHdmbnplSG1vdXBfVkx2TW8xUzdWRTNvSEpVM19wcmVJWURKSFJQc3lYRTFiWlh3R01NMm41eXB2Q1NEcU1uNi11Yzk3T28ybzRpNGJBMlRYQXlZU2xaOWNVanBlNjVBcFNpa0JKd1JNMDVrR052dU9xUjY1S2YyQzNfUlV4Y2haX09sYzVMRElkUdIBrAFBVV95cUxQR3hwZFp5RFJ0dGhwSlZXYzNPVW1HZlZWaXJqMzBRcU1IbWVkelJBRVhSR3BiOXJObDRZN2dPYlRIUkxaSWFEQmFxTm5KbTVZN09QN3BDY25RQWZ3QnVCMUdNSVJLRy1rUVJIVkdLdlV3dWw4UnUtd3B4TTNEcjlSSldsandGZ2hHbHNfY05qamJWM2R6dlB1MURGZGZLQUdoMmJuM21yeXZnSjY3?oc=5",
+   "tp": "incidente",
+   "ent": "Intermarché",
+   "g": "777155dc",
+   "gd": "2026-11-02"
+  },
+  {
+   "date": "2026-11-02",
+   "kind": "noticia",
+   "title": "Ciberataque atinge frigoríficos de supermercados em Portugal",
+   "source": "Observador",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZm12cExlV3FxY0lRNk9YZHNWNG5sS3c1cE9JbFM4N19YWlhUZXJSam4xYnV6Rk91eEFnMU5MSENPZ3VveUN4dlA5aFU2MDFTdGl6OWVvbGI0V05PVlJwMFJCdWpFWmQ4TnBCbzVMMXJVYlB4MHFiMk5CcEJrT1NLUzFpRHpZLWtwdDhqRXo0Z09wRjZMUDJpVnU0TmhhRTkyS3M0NGlZOVlJMmFMbl84Z0xaWnlMdUR5Q3k0cFlEV0NNZlV1SXdhU0VtbGZlb0lz?oc=5",
+   "tp": "contexto",
+   "ent": "",
+   "g": "6095e4a8",
+   "gd": "2026-11-02"
+  },
+  {
+   "date": "2026-11-02",
+   "kind": "noticia",
+   "title": "Ciberataque afecta sistemas de refrigeração de pelo menos sete lojas Intermarché em Portugal",
+   "source": "Público",
+   "url": "https://www.publico.pt/2026/11/02/enter/noticia/nova-onda-ciberataques-atinge-frigorificos-supermercados-europeus-2193429",
+   "tp": "incidente",
+   "ent": "Intermarché",
+   "g": "777155dc",
+   "gd": "2026-11-02"
+  },
+  {
+   "date": "2026-11-02",
+   "kind": "noticia",
+   "title": "Ataque informático ao telemóvel de Nuno Melo permitiu enviar mensagens em seu nome",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/justica/artigo/ataque-informatico-permitiu-enviar-mensagens-em-nome-do-ministro-sa-defesa/18143703",
+   "tp": "incidente",
+   "ent": "EMGFA/Defesa",
+   "g": "b2728ded",
+   "gd": "2026-11-02"
+  },
+  {
+   "date": "2026-11-02",
+   "kind": "noticia",
+   "title": "Ataque informático ao Intermarché desliga frigoríficos em sete supermercados de norte a sul do País",
+   "source": "Jornal de Negócios",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/ataque-informatico-ao-intermarche-desliga-frigorificos-em-sete-supermercados-de-norte-a-sul-do-pais",
+   "tp": "incidente",
+   "ent": "Intermarché",
+   "g": "777155dc",
+   "gd": "2026-11-02"
+  },
+  {
+   "date": "2026-11-02",
+   "kind": "noticia",
+   "title": "10 minutos: ataque informático desligou frigoríficos em supermercados portugueses",
+   "source": "SIC Notícias",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQeldzWWYwc1pHR2o4XzlFcHRTQVlJMUhwYkdmS0NRWDJNVlF3TzlfQ0ItV3ZiMEdNTGdfNjdLc0xiVFJnTl9nT056UTBKWEhoU3ZKdTNjWHhhM3M5cjg2NWh6dkE5YzB0emYwV1AwQTlVZ2dKQXpSTkJESnVzRjM3bXhQWHJjQkp1VEFDM3J3bHJhMC1obzZVS2lIWFYzaWI5aWdIclJuVlpwaFI1cWRkdExiZ3Vpb18wWnZLaWowOE1tQnNZd1FwRTRzN20zay1BRG1IZXd2eFVuNTV1UUxCSk9lbVRtQ3d2ZE5rTEdIRjNzQlNIMjZLeFlVbmoyNkJ4TzBiTDNWemo5dzg?oc=5",
+   "tp": "contexto",
+   "ent": "",
+   "g": "6095e4a8",
    "gd": "2026-11-02"
   },
   {
@@ -2146,6 +3290,17 @@
    "title": "Proteção Civil confirma ciberataque e aconselha “atenção redobrada” aos bombeiros",
    "source": "Público",
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUlpUMFZUN0pFcGlTZlltcmpMMXc2UVhldkdTc3cwZVAyOWVweUloVUJfS1hiUTFUUDMza0pmbjduTVVWei1RZnNrZVpXY0Rva3h6UlNkd3RSeE9vZkxDb05HWmxwSVV6WlJoY3BNSUdYejZ3Q1FtUVB6bG1TQ1FPYkFGd1lDVExRWklTcnVIVy00MV9YczBVT2tfYkJjQW40MFF0eklKUF8tb1dnOGoydGJkMFJVNm1tNWwwTmVUY3dObUMyV0piclFnb3JEaUpZSUVNN3B5QUMxazI5RVpibw?oc=5",
+   "tp": "incidente",
+   "ent": "Base de dados dos bombeiros",
+   "g": "452bf3b3",
+   "gd": "2026-10-24"
+  },
+  {
+   "date": "2026-10-24",
+   "kind": "noticia",
+   "title": "Ciberataque rouba dados da Base de dados dos Bombeiros Portugueses",
+   "source": "Pplware",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPT25faS0zMDRKLXB6QkVDTWZrVGlBWHZnaGQzQ3VzMGJjMmtHaGQ0WXc1Z2xzbU0wZ0lOZnMwRlJxYklkTTRBN2ZDMjFsUHA4bERCdjV5ZVpVQV83R3hNMkR3elBqODBlUG5KdDM3bzBkLTdNbFdTc21FSjhuMFg3OVBKSHNGRHdMQkN0MElkYlg0VDVMZkFiYlJiR0FGM3VjYUl2ddIBqgFBVV95cUxQdGZfdDVFWUI1MjA2UlVBNC1OOFpMbW9WN0UzdFF5QW5tNlBaQW4ySGw1NHZ3aDFUWE9SWmdKNUs1M1NWMGpoOTF4SmpEVDlOSnBHeXk4QzhwX0ZUVU44aUwzV01NOGhscS1MbVBXMGtoNW5jWjBqSXR2bXRQYnBtbWZRaGt5Rkg0RXRSOUhIZXFGWG41cC1BZXJBTWc2d1FYajh1bjREalFjdw?oc=5",
    "tp": "incidente",
    "ent": "Base de dados dos bombeiros",
    "g": "452bf3b3",
@@ -2208,12 +3363,23 @@
   {
    "date": "2026-10-21",
    "kind": "noticia",
+   "title": "Câmara de Ovar reabre serviços após ataque informático mas de forma condicionada",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/pais/artigo/camara-de-ovar-reabre-servicos-apos-ataque-informatico-mas-de-forma-condicionada/18139652",
+   "tp": "incidente",
+   "ent": "Câmara de Ovar",
+   "g": "767503d7",
+   "gd": "2026-10-18"
+  },
+  {
+   "date": "2026-10-21",
+   "kind": "noticia",
    "title": "Ataque informático à Câmara de Ovar pode ter comprometido dados pessoais",
    "source": "Jornal de Notícias",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOGlnOEhKQ2lYVEhmMGc1YmdJeG1BV1BLMTFiRUJZNEw0SFUxbGpBYnluQ09aVTZhS1NKNUZJeXU2MTNISGtSdnp1UWlZWVJ0TUxuQmRiX0huNzluN2c5b19MdGl3SXBpSHBTcHozbFFwMVVRajJ5c2NIZEJscUdqaEJtZ3BjWXZsRk0wOUNuNUUtRnc3YzBTS1VWeGFmb0RKeEdCOUdXUnB4cWdHMWZsTtIBpgFBVV95cUxPcUtLX2s5NnBBd3hFNHZaQkkxSDdMNHVXdFIwMHRwSTdfWHhtSGZiWWwyTEtHV0RxWjlmNTl2b2dpUWYwaDlyaGYteUk4MklJR2ZOYnBjTXRDbmVUUG9pUEFNdThTUTBJdWNNMUdjUnlpUWJTNU9MZjR3ZE9mVzR3ZHVKMG9uMExkbk5DTGZlTUJyQ0RCMnpadG5PYXlWMlNIdmxOS0tB?oc=5",
    "tp": "incidente",
    "ent": "Câmara de Ovar",
-   "g": "a17a6fa8",
+   "g": "767503d7",
    "gd": "2026-10-18"
   },
   {
@@ -2227,6 +3393,17 @@
    "gd": "2026-10-19"
   },
   {
+   "date": "2026-10-19",
+   "kind": "noticia",
+   "title": "Segunda-feira caótica: SNS sofre falha informática e Câmara de Ovar é alvo de ciberataque",
+   "source": "Tek Notícias",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNDZ3RWVsMjVYZTJfVEFHamN4S0hCM05hRlU3R09zenVQQk9MZ1NFb1BUZDhDbzBXMjdWZS1jUnd4aGJsY0VQbnRzYVQ1cDBJcWszTGJYazc5QVFBUXRfR2hCX2QwUHpENk5LbUVvYmVsRndaQ0ZDX2RSY2x6aVhtYjNHdFJlQ0paMWV5bVFOcEM0SDVoLW94ajJvdzgzaldYMHcwYVc1NlZiUm1XZGFPdE1WZ1U0U3R6cEE3ZVU0bUV3UldWMlU0U2wxUy1LdXFC?oc=5",
+   "tp": "incidente",
+   "ent": "Câmara de Ovar",
+   "g": "767503d7",
+   "gd": "2026-10-18"
+  },
+  {
    "date": "2026-10-18",
    "kind": "noticia",
    "title": "Câmara de Ovar foi alvo de ataque informático e terá serviços encerrados até quarta-feira",
@@ -2234,8 +3411,30 @@
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPalktWnBhUHMzZ1UyWGNVa0lTMG5DVDBLNGFhNVlEeHYwMnh5ejlpYWpadWJBa3R2anhFQVQwM1dpNDRyakpaMy1SZmdpTkw2cXRxYThZdEhmdW1XWEM2VFQ4TFNGTFJFQm9lbWlUT09LLWc4cVBvUU4tVTlMUTdaUWlPbEozQVdBdzM1NkZJSWU4WkdtTUh3cW54RUtoZ2xZWV9rWlU3VEhMQVpXXzNxTlJUX1ZyS2hmTGJibFRMQkZVa3BZTmxBai1fWHhXaVNS0gHWAUFVX3lxTFBocjdTak9UX0hDeHQ5dHRKZG42ZngyMnhsRlVLWEtITm9IVjJDNWJJSTQ0eWZWZFZwNTRYZUJrVXBLOFJzUm9rS25pbG5BZTVzMHBtWjJaaDh4WERUUTA4bi05c3piQlVCazMxWXJQSmZfT2VDWlBmV09vS3htWGlFSHFHMUdUdThSMVRDd002VDZWcFhaaXh3UlB3aEVicXkyWEJEYTFyUmFkdWs3T2xrX3pjb2VlX0tWVU01bjg1SXhLZ1NQbmxWRFJjdHMwWFF6Q2x6aEE?oc=5",
    "tp": "incidente",
    "ent": "Câmara de Ovar",
-   "g": "a17a6fa8",
+   "g": "767503d7",
    "gd": "2026-10-18"
+  },
+  {
+   "date": "2026-10-18",
+   "kind": "noticia",
+   "title": "Ataque informático deixa Câmara de Ovar sem serviços até quarta-feira",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/pais/artigo/ataque-informatico-deixa-camara-de-ovar-sem-servicos-ate-quarta-feira/18138392",
+   "tp": "incidente",
+   "ent": "Câmara de Ovar",
+   "g": "767503d7",
+   "gd": "2026-10-18"
+  },
+  {
+   "date": "2026-10-12",
+   "kind": "noticia",
+   "title": "Nem Portugal escapou: o que se passou no dia em que os supermercados europeus foram alvo de um ciberataque em \"grande escala\" - CNN Portugal",
+   "source": "CNN Portugal",
+   "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQQWVjMGxQVWdRNlpJbGh4T3ZBd21MSE1vczV3RGl2UEhhNmg4c3hTR05YRHZ1czBIbXh0bXV3RlhZWGlCLS01eEtVeWNZUDkzSEhsWGZsOGVBMUVRdUdwMXB4TW1zVkZFd0VLUE5jb0VzWUlxekQ3ZU52VmthWWh3bWtGdnZ2ZVNkd0dzcXN1U2lIRGdpa1ZOM1RRc2lkX1lTM3hVX3NRLUFvVzkxa1FIc1ZhYXBmRjVac0RJS2FKSXdZcnRMbERUSnIzd01kYnFJa1dnQUpGcDZqZXlNR0lSUkUzRG5uQ2Rha1NDYnBRWjdiUGwtbDVtTy1LTWI2M050NWlFNEhtZWJxRkRZUklXLWZJdnZpdHlvcVVHQnN4X1dfTjNNZDNhNWNmelRqQQ?oc=5",
+   "tp": "incidente",
+   "ent": "",
+   "g": "501b06c7",
+   "gd": "2026-10-12"
   },
   {
    "date": "2026-10-09",
@@ -2304,6 +3503,17 @@
    "gd": "2026-10-07"
   },
   {
+   "date": "2026-10-08",
+   "kind": "noticia",
+   "title": "Ciberataque expõe dados não classificados das secretas portuguesas",
+   "source": "TSF",
+   "url": "https://www.tsf.pt/sociedade/artigo/ciberataque-expoe-dados-nao-classificados-das-secretas-portuguesas/18134807",
+   "tp": "incidente",
+   "ent": "SIRP/Secretas",
+   "g": "c45022ab",
+   "gd": "2026-10-07"
+  },
+  {
    "date": "2026-10-07",
    "kind": "noticia",
    "title": "Alerta Portugal: hackers dizem ter roubado 120 GB de dados do SIRP",
@@ -2366,6 +3576,17 @@
    "gd": "2026-09-16"
   },
   {
+   "date": "2026-09-16",
+   "kind": "noticia",
+   "title": "CIM de Leiria alvo de ataque informático. Apenas um dos dez municípios está desligado",
+   "source": "ECO",
+   "url": "https://eco.sapo.pt/2026/09/16/cim-de-leiria-alvo-de-ataque-informatico-apenas-um-dos-dez-municipios-esta-desligado/",
+   "tp": "incidente",
+   "ent": "CIM de Leiria",
+   "g": "872f8a34",
+   "gd": "2026-09-16"
+  },
+  {
    "date": "2026-09-15",
    "kind": "noticia",
    "title": "Meo alvo de ciberataque: o que aconteceu?",
@@ -2373,8 +3594,19 @@
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZ0pqRlNQQVlGbWs0c2x2Tkh0eUxwc19wYm5FU0x3LWQya1RYQnhwc2U2MGJhN3JhaXpvTVFuaFN0RkkxSGc4bDZkWHV2dExRbXpfMGJwWEFLZm43VjRzTHZvQ2x2OGJma1NUOU9XRlhfODctNEtBVGZVV1lyY2hlT3RndjlLTHRib2YyVHZqUQ?oc=5",
    "tp": "incidente",
    "ent": "Altice/MEO",
-   "g": "837ac573",
-   "gd": "2026-09-15"
+   "g": "f35c26dd",
+   "gd": "2026-09-14"
+  },
+  {
+   "date": "2026-09-14",
+   "kind": "noticia",
+   "title": "MEO confirma que foi alvo de ciberataque que provocou problemas no acesso à rede mas não houve roubo de dados",
+   "source": "Jornal Económico",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNd3NHcno3WUhvd2pudXBVaklkdlV1NDBrVXVkMlJFY19IclBBYVB6WVNZcm1nckpENjhXR0tRWDE3QnFfNzZ6b3A5X3hmdFZ3czQwZlhrNjBneWMwdE5QX1R6cmtBbkZoLWw4VWhsTjlQU2dnSVVRWnV5RUdYUVdiQlp5RVdJYmhQNjVoY0wwcEVjbmNpSFpjUnRCeDVjcnRaMmNXMHlVeGU0dUF3eVN0cnRkVGt2UjVjRGpJYlZEeGN5TVV5WThkUmkzWTlBTnVWMTJTT09uejA5QlMzRW9IMXFJVy1pQQ?oc=5",
+   "tp": "incidente",
+   "ent": "Altice/MEO",
+   "g": "f35c26dd",
+   "gd": "2026-09-14"
   },
   {
    "date": "2026-09-08",
@@ -2395,6 +3627,17 @@
    "rid": "Q2hpcDdAdGhlZ2VudGxlbWVu",
    "g": "98ec4d0f",
    "gd": "2026-09-07"
+  },
+  {
+   "date": "2026-09-02",
+   "kind": "noticia",
+   "title": "Atenção ao phishing: Segurança Social alerta para mensagens fraudulentas",
+   "source": "TSF",
+   "url": "https://www.tsf.pt/economia/artigo/atencao-ao-phishing-seguranca-social-alerta-para-mensagens-fraudulentas/18122584",
+   "tp": "alerta",
+   "ent": "",
+   "g": "59ce4d7e",
+   "gd": "2026-09-02"
   },
   {
    "date": "2026-08-28",
@@ -2438,6 +3681,17 @@
    "gd": "2026-08-04"
   },
   {
+   "date": "2026-08-07",
+   "kind": "noticia",
+   "title": "Ministra garante que ciberataque ao grupo Águas de Portugal não afetou fornecimento de água",
+   "source": "Diário de Notícias",
+   "url": "https://www.dn.pt/sociedade/ministra-garante-que-ciberataque-ao-grupo-guas-de-portugal-no-afetou-fornecimento-de-gua",
+   "tp": "incidente",
+   "ent": "Águas de Portugal",
+   "g": "226ab23d",
+   "gd": "2026-08-04"
+  },
+  {
    "date": "2026-08-06",
    "kind": "noticia",
    "title": "Grupo Águas de Portugal foi alvo de ataque informático",
@@ -2458,6 +3712,17 @@
    "ent": "Águas de Portugal",
    "g": "226ab23d",
    "gd": "2026-08-04"
+  },
+  {
+   "date": "2026-08-05",
+   "kind": "noticia",
+   "title": "Escudo português usa IA para proteger utilizadores de ciberataques",
+   "source": "TSF",
+   "url": "https://www.tsf.pt/sociedade/artigo/escudo-portugues-usa-ia-para-proteger-utilizadores-de-ciberataques/18113425",
+   "tp": "contexto",
+   "ent": "",
+   "g": "230a56bd",
+   "gd": "2026-08-05"
   },
   {
    "date": "2026-08-04",
@@ -2495,6 +3760,17 @@
   {
    "date": "2026-08-04",
    "kind": "noticia",
+   "title": "Águas de Portugal alvo de ataque informático de \"elevada complexidade\"",
+   "source": "TSF",
+   "url": "https://www.tsf.pt/sociedade/artigo/aguas-de-portugal-alvo-de-ataque-informatico-de-elevada-complexidade/18113049",
+   "tp": "incidente",
+   "ent": "Águas de Portugal",
+   "g": "226ab23d",
+   "gd": "2026-08-04"
+  },
+  {
+   "date": "2026-08-04",
+   "kind": "noticia",
    "title": "Ataque informático afeta sistemas de empresas do Grupo Águas de Portugal",
    "source": "Expresso",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOa2FaWGRrT3lVcUJDMDAybXpicHJQaHY0emMyU2xDenVlMzZpUUNDNHQwM1JEbVBuVW5iOEhvWVJqQXJXOC1mOEt6V0tnU25tclhrdl9IbFJrZ2NPNjhKUjFORjVRVmR3eVBrQm9DWUNLbGNmREl5U1JuVEhlOEdYbDRlYzZxWTNUSlJrQXVEenRJb1NZODd2QWpLTUhUWl9fQnpIc3hPZGZiVmVmZFBISDJTUFhXLUdXeWJPOGV5dEkzdWFUQmxxMC13?oc=5",
@@ -2515,6 +3791,17 @@
    "gd": "2026-08-04"
   },
   {
+   "date": "2026-07-30",
+   "kind": "noticia",
+   "title": "Universidade de Aveiro alvo de ataque informático",
+   "source": "Público",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNm1pOG15WFB3MlVWN3A1R3pOR0xFdFNyQlo4dE1LOW9XaHYzZzVYN0tOdWFILTdFUnR2NFJMT3dQOUg1ZGlMa0hHcXFDYmFYQlhBX3g4RUhkZzVhcm5iSjh4Ukk0VEFTdk00TGh6ZFRpQ0VQamV6cGtUNmlxQzBIWjdoOXdESzE0SWxvc0VDTjNScFRrT1VSS3RFM2g5V19jSVM0VXZB?oc=5",
+   "tp": "incidente",
+   "ent": "Universidade Aveiro",
+   "g": "ed7f754b",
+   "gd": "2026-07-29"
+  },
+  {
    "date": "2026-07-29",
    "kind": "noticia",
    "title": "Universidade de Aveiro sofreu ataque informático: contas de e-mail violadas e dados pessoais expostos",
@@ -2522,7 +3809,7 @@
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZnB2aUhTZ0xLSEJSSi1NNV9mV2RSWVc4SUNBWXRmRE1rYVhJZThaNjJNV0F6RDFYTGJ6VC1QX2NFaHB6RE5sd0k2QWpqaG1sRy1KdmZTVGEzai0yQWZKLUVXSFREd2NQZEZuVGxTNW5tWDZxNVo1X2xJaGt0bjlxRUk2Q3N0Rmw3aDJPQllnNk05TzdrZURBbDIzMFlWdmxnd24xblM4TEktOEl4YVJ0eE9hZGU1bjF2YzRVaE16YkQyWjhUbDkyZEEtRjBQdGM?oc=5",
    "tp": "incidente",
    "ent": "Universidade Aveiro",
-   "g": "b77506d9",
+   "g": "ed7f754b",
    "gd": "2026-07-29"
   },
   {
@@ -2533,7 +3820,18 @@
    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNRC1mcFg3bnN6UmJZQlZ4bWQwTWUtVnRoNE1NZHg4YWVoNzRjeC1iQUhiVHp1bWc5NGxVRUwwTUNtQ0JKQTE5bGk0ck1ZcTBvak1RSGZpYy0wREVmZUVMTTN5YmR6ZlZOU0FFd1ozUl9BS3hmZXQ4cmI3YVZib1B6Umkza1RpWkRidGJoQXVEODg2UmwzUzFWbXRZWjJtMEhrTnpIZ2wwU1BySjZJcExYMnZSMDBYMWVtOFdmamtrcGVhaUVFcDRpak5KRm0xaEpvREdYVTdveDd6Q1RiVEtnU25aTnhqNmc?oc=5",
    "tp": "incidente",
    "ent": "Universidade Aveiro",
-   "g": "b77506d9",
+   "g": "ed7f754b",
+   "gd": "2026-07-29"
+  },
+  {
+   "date": "2026-07-29",
+   "kind": "noticia",
+   "title": "Universidade de Aveiro alvo de ataque informático",
+   "source": "Público",
+   "url": "https://www.publico.pt/2026/07/29/sociedade/noticia/universidade-aveiro-alvo-ataque-informatico-2183428",
+   "tp": "incidente",
+   "ent": "Universidade Aveiro",
+   "g": "ed7f754b",
    "gd": "2026-07-29"
   },
   {
@@ -2554,8 +3852,8 @@
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTkxJTlN5MTJQQzA5eWJxSm9nZlNsbmN1Vjk1NWc2Nm8wRWNOV0ZQcXFXYXRFR3FRT3A2Q2gzUS1SUGJFOUdYTWU0NmxhQWVXdXZEazNsdEJPOF9ROUhqTFJQVHRKWGdfSGh4TFVHMThHeWR0T01tc214VllfaFBaQmZmMkdTakpOTDZKUERubEhacDhxYkxrREZjVFFJVUJYVU91bUllM01vSDZ3MXJsdEV1dUMtTDRQZ1R4NnZqOFRNenVrRGJWSzJ5NjVJdldGNENfM2Jn?oc=5",
    "tp": "incidente",
    "ent": "Metro Mondego",
-   "g": "57b263a8",
-   "gd": "2026-07-26"
+   "g": "a935fbdd",
+   "gd": "2026-07-17"
   },
   {
    "date": "2026-07-26",
@@ -2565,8 +3863,41 @@
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWE55TWhzemN6YVFXSjZWRnFRT1NWSWtFVkVWaS1yS2EyYlR4ZFZMc011czZKbFBoeHF4ZjJzVTRxdVBFZmtVOVc4Z2YzY2VkVjZNZ1VpMXF5bG9CbTRVRThpY0ptS3p0VEdpd2ZKLWdyeGJTWGF3VUhTYUtGSGxSXzBSZ3dBd2xWd0ctcm5xY0hsVF9UdDViLTRnXzFsZTI2cTRmU2JoOXZGRm1Cc0VzbmpCdWptVWRh0gGuAUFVX3lxTFBSQnVxczdVQnQ0Qk54eTJRRUFRYzVXV0F3Vi1UOVdmRWpYMXRHV19vNkpTX0cyWHBVMVBURjAwSG1XaHJmOTZ0RURtRHBPVTFsWjlFTTN6UUFDYmxnWGlZSTVDUUlBaG9jYUdMMUtOOUdPWEV4TnY5bWY2M3Y4TFFBcWI3NGFkcmtQdlhrOTVqci1JbjBCaTRzZ0pLT1JFZFdXMTZGWUs0X0puaXpNZw?oc=5",
    "tp": "incidente",
    "ent": "Metro Mondego",
-   "g": "57b263a8",
-   "gd": "2026-07-26"
+   "g": "a935fbdd",
+   "gd": "2026-07-17"
+  },
+  {
+   "date": "2026-07-26",
+   "kind": "noticia",
+   "title": "Dados pessoais poderão ter sido copiados durante ataque informático à Metro Mondego",
+   "source": "Jornal de Negócios",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/dados-pessoais-poderao-ter-sido-copiados-durante-ataque-informatico-a-metro-mondego",
+   "tp": "incidente",
+   "ent": "Metro Mondego",
+   "g": "a935fbdd",
+   "gd": "2026-07-17"
+  },
+  {
+   "date": "2026-07-26",
+   "kind": "noticia",
+   "title": "Dados pessoais podem ter sido copiados durante ataque informático à Metro Mondego",
+   "source": "TSF",
+   "url": "https://www.tsf.pt/sociedade/artigo/dados-pessoais-podem-ter-sido-copiados-durante-ataque-informatico-a-metro-mondego/18109965",
+   "tp": "incidente",
+   "ent": "Metro Mondego",
+   "g": "a935fbdd",
+   "gd": "2026-07-17"
+  },
+  {
+   "date": "2026-07-26",
+   "kind": "noticia",
+   "title": "Dados pessoais em risco durante ataque informático à Metro Mondego",
+   "source": "ECO",
+   "url": "https://eco.sapo.pt/2026/07/26/dados-pessoais-em-risco-durante-ataque-informatico-a-metro-mondego/",
+   "tp": "incidente",
+   "ent": "Metro Mondego",
+   "g": "a935fbdd",
+   "gd": "2026-07-17"
   },
   {
    "date": "2026-07-23",
@@ -2608,6 +3939,17 @@
    "ent": "CCDR Algarve",
    "g": "3c3e434e",
    "gd": "2026-07-20"
+  },
+  {
+   "date": "2026-07-17",
+   "kind": "noticia",
+   "title": "Metro Mondego alvo de ataque informático que afetou sistemas internos",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/pais/artigo/metro-mondego-alvo-de-ataque-informatico-que-afetou-sistemas-internos/18107201",
+   "tp": "incidente",
+   "ent": "Metro Mondego",
+   "g": "a935fbdd",
+   "gd": "2026-07-17"
   },
   {
    "date": "2026-07-16",
@@ -2841,6 +4183,17 @@
   {
    "date": "2026-05-30",
    "kind": "noticia",
+   "title": "Médicos do privado estão a passar baixas à mão depois de ataque informático ao SNS",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/nacional/artigo/medicos-do-privado-estao-a-passar-baixas-a-mao-depois-de-ataque-informatico-ao-sns/18090118",
+   "tp": "incidente",
+   "ent": "SNS",
+   "g": "ae33ec14",
+   "gd": "2026-05-28"
+  },
+  {
+   "date": "2026-05-30",
+   "kind": "noticia",
    "title": "Ataque informático ao SNS continua a causar falhas: médicos estão a ser obrigados a passar baixas à mão",
    "source": "TVI",
    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPazItYnlJTTlJQWN0RURtN1BzcHJrMFZKeFhSRDZtRmJBTkRpQWFtekF2cm96YlJmMzA5aGE2UGNrQUNNUGRXbzhyek56OGlPd21CbDJVa0lNajdvbVVzZ0pVSjlLRTNCcTJNZHJyY0pfX1d6eFFudjhXYXI4d2xxYzV5SDVYMVFzUHFLV2Y4WFJPZ1haLTFyNzhYSWRFdFgxeTNiWGFuWHdmcEQ3c1MwT3VDTjRvd0lNdzlEeXF5OF9uYVJzeVFtM1hzZWhYZkZGdWZadDdpam5oM1hUNkpxaHBxZC11LXpvX0hVbTRacXlDMGs?oc=5",
@@ -2858,6 +4211,39 @@
    "tp": "incidente",
    "ent": "SNS",
    "g": "ae33ec14",
+   "gd": "2026-05-28"
+  },
+  {
+   "date": "2026-05-29",
+   "kind": "noticia",
+   "title": "Câmara de Serpa com serviços condicionados devido a ataque informático",
+   "source": "TSF",
+   "url": "https://www.tsf.pt/sociedade/artigo/camara-de-serpa-com-servicos-condicionados-devido-a-ataque-informatico/18089651",
+   "tp": "incidente",
+   "ent": "Câmara de Serpa",
+   "g": "69a53e58",
+   "gd": "2026-05-28"
+  },
+  {
+   "date": "2026-05-28",
+   "kind": "noticia",
+   "title": "Entidades do SNS arriscam milhares de coimas por roubo de dados dos utentes",
+   "source": "Público",
+   "url": "https://www.publico.pt/2026/05/28/sociedade/noticia/entidades-sns-arriscam-milhares-coimas-roubo-dados-utentes-2176214",
+   "tp": "contexto",
+   "ent": "",
+   "g": "ad17e40b",
+   "gd": "2026-05-28"
+  },
+  {
+   "date": "2026-05-28",
+   "kind": "noticia",
+   "title": "Câmara de Serpa com serviços condicionados devido a ataque informático",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/pais/artigo/camara-de-serpa-com-servicos-condicionados-devido-a-ataque-informatico/18089536",
+   "tp": "incidente",
+   "ent": "Câmara de Serpa",
+   "g": "69a53e58",
    "gd": "2026-05-28"
   },
   {
@@ -2933,7 +4319,7 @@
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNc2prcFRxSy0ybVhTRkhuakpxOGw3c2dvRWdhZEltRHpEd2NWcjFsQy1nRkYyYU81VjdvWENGWDdUcEJQVWpGM09uSmFaTWVHaVotS2NKVDc0eEg1N0JLSTVpMmV0RUFxX3FweVNqWGdrejN0c0pnYU9hMFptWm45NHFveEVmUzUyYy1aeHN3WDhpbG42ejhMVElsV0RzdzZPVF8wMzRkYTFBQ1ZLQ1lHMmZNZnlablJRMHlsdHhaSTItNnZGX3NvRmxFQk9RUVJBQndMcXhJUm9TbnFtNG9NaNIB5wFBVV95cUxNcDNqNlNERl9hNWpZU2UwZHMyTW9GaTU2TGVEWkU0UzJMaUNtWldYSFIza0lxanYxRHhOUWpFU24yeHhiY3BLY0dsRW1kNzFISFMtMUNvOTkydXpWaHBTdWRlbi1qbnR4MjhId3hPaFR0SUtDdGxqRU81VkxhZkhmam8xRHI4M0ZrSmtKU3NSS3llVGJSUzNjY3BYVnBpWTN2ZjhQZkY5YzVGWWF2dlh4R2lKRHVXTVhUYjFEbzFOM0xDNy1qLVlmaXF5ZXpRTmd5cW9yaFdWRzlETzkwMnhfQVZEZFdhMEU?oc=5",
    "tp": "incidente",
    "ent": "CTT",
-   "g": "2113a1e5",
+   "g": "a7c75f8d",
    "gd": "2026-04-27"
   },
   {
@@ -2944,7 +4330,7 @@
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNS0tHUE56SzB1R3hicHYtMmdQTENjRV93c1E2TjFJczZfV1NDVE16ZmhTd2tqT2Z0aUtoSm5xOGQzczc2dEo0RFVvT29STWVTRWNPN0F4Z0cxRFhGZ2c5U2l6eHBlSEVYa21oWnhRRjJCNlFaYXdfSHpJbGo1VWt6RFFCN1J4eFBBNmV4bWw3WExlNnVlT0J0MGxNeC1EaE44dUJHUXZvYlFoZzlNeV9xbl9SeUZ2OV9xUVhCc0p3WjVMakZTMTFr?oc=5",
    "tp": "incidente",
    "ent": "CTT",
-   "g": "2113a1e5",
+   "g": "a7c75f8d",
    "gd": "2026-04-27"
   },
   {
@@ -2955,7 +4341,7 @@
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZ1NTNk1SX1ZsV185YlFoY1FPRkMtRW9zWktMMDg2ZmJ5Q2JYc0EwRW81MTI5RG1jR2VWTmhfeExSaDNYREN4NWI3aFhTRlhWcWV6ckRDWVB1YzVaRDFIbTdEWlRNZGhPVEVXTWg2ZmdGZ25pNklNdmVsdVM0YzJFY0NMT3owajlVTmFFTno0N1dQTG42a0xDX1FaWER2VGg1NEZndUFYT2hKdGJ6dF9sYXB1cHd6OGhEWGplM2x5VmVoeGFsd2ZVbFJmekl4TXVyS0V5R1N5Szdwb2ozcEU4Rg?oc=5",
    "tp": "incidente",
    "ent": "CTT",
-   "g": "2113a1e5",
+   "g": "a7c75f8d",
    "gd": "2026-04-27"
   },
   {
@@ -2972,6 +4358,17 @@
   {
    "date": "2026-04-27",
    "kind": "noticia",
+   "title": "CTT confirma roubo de dados de clientes",
+   "source": "Renascença",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdTJlQUpWX21DdWZWdE0za2dobVhKSkNIQ3A0TUNUZ3FwZm5QcHZaLTlHc0EwM2ZmRU9kQkU0SmhyV2t6V1IyanZfRW1GLVl4djIyVEd2TllhVGZZTFZFZjdtcVdIeEZLTnhwbE1UOVpuUVhOU2xNWnV4c1Q5ay15dm1zYTNuY1c0VVVDLW1lXzZnVFHSAZgBQVVfeXFMUEVtNVU1M1l3MTg2NTBrRFB6VWh3LW92OTFQMEFtTmQzdHJJNENFVllvSTM1UUVwamo0UnNVQmt4WVZ6TnUyMXp6TWgzY1JZcG1iOUlZVjZmTjJlSU5hc0QxNHR0WVBMOHJwRFRWejgwcVBIQVNPb2paTnVoSlJoamt6QlRUSXp6cFlqLU1fMmNBcU90dGtGQ0k?oc=5",
+   "tp": "incidente",
+   "ent": "CTT",
+   "g": "a7c75f8d",
+   "gd": "2026-04-27"
+  },
+  {
+   "date": "2026-04-27",
+   "kind": "noticia",
    "title": "Ataque informático pode ter resultado em mais de um milhão de dados roubados dos cacifos Locky",
    "source": "SIC Notícias",
    "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxNaG9Ic2JrZWtrMG9Zak1IZnR3WHdLMzlUX296cDZZZ0tXQ2lhWXE3dzhsazNaREY0WTQ1aU42V1pNUVpZalk4SVZXdld5YzZOZXlUVXVWVExrb1BFQ0dkcmZXVjAtclFEUDdYRU5lZEVnSjZQdEdhWmRQRUxWRWlfVDdWd21KM1dxMmJIZHFjQlg0LVpEekowYjI5VE1wUmpxbDBFT2NrRWg4WnA0WXFZVVkwYUF1UGlfcGQtcWNRSTFvY0hXNUh3OTBwdmpFZkFtZmNjUl9EUDBOWG9fZWxCQXVhNmVYdVkwYThuTkRUd1E2MkhNX2NaVDRNNms0bHlGRmJDTFhOeUxQNWo0UjBWNHl6amV2aG9fRXZBM2FHeXM2MlNJSnFSSzBZcFFVZEpkVENCUlpUZGx3cU5uaWJLZnREU0lvemFKZFBuUGIyQk10QUdYUkM0alFzQU1JaTVVZ3RobHg0QkhhUF80MzhtTXhxUnlqSmJkajJpTExnUDNqVUtYak95TDNSN19OdlZVYlVKYkFad1F5dWswUi00VHV2RHpuY2lqV2RIYUVFWGxyc2dPY0dmVG5RVXE?oc=5",
@@ -2983,12 +4380,23 @@
   {
    "date": "2026-04-16",
    "kind": "noticia",
+   "title": "Ciberataques, retenção de talento e confrontos geoeconómicos entre as preocupações das empresas portuguesas",
+   "source": "Jornal de Negócios",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/ciberataques-retencao-de-talento-e-confrontos-geoeconomicos-entre-as-preocupacoes-das-empresas-portuguesas",
+   "tp": "contexto",
+   "ent": "",
+   "g": "4faf5142",
+   "gd": "2026-04-16"
+  },
+  {
+   "date": "2026-04-16",
+   "kind": "noticia",
    "title": "Ciberataque expõe contratos e dados da Navigator na dark web",
    "source": "ECO",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeGlQanZTNDdRM0lwRmJsOFBrZFlPNE5BQkpjUDlYd3hCU09Gem0zQUhTOEt6XzZURGlnMldrWVVQS0VuQmxRakxFSzh3NWU2eTJNaVg0M1AwdV9Rd0NkekdGVkJyRzU1NDR1NWpMZHJqa2JTR3dQbkJPRHBhWGIwdnEzRWp2aDZlNGN3RGxwdThlbUVVc2pj?oc=5",
    "tp": "incidente",
    "ent": "Navigator",
-   "g": "36119aff",
+   "g": "63974301",
    "gd": "2026-04-16"
   },
   {
@@ -3000,6 +4408,17 @@
    "tp": "contexto",
    "ent": "",
    "g": "0631bb32",
+   "gd": "2026-04-16"
+  },
+  {
+   "date": "2026-04-16",
+   "kind": "noticia",
+   "title": "Ataque informático expõe dados da Navigator na \"darkweb\"",
+   "source": "Jornal de Negócios",
+   "url": "https://www.jornaldenegocios.pt/empresas/industria/detalhe/ataque-informatico-expoe-dados-da-navigator-na-darkweb",
+   "tp": "incidente",
+   "ent": "Navigator",
+   "g": "63974301",
    "gd": "2026-04-16"
   },
   {
@@ -3077,6 +4496,17 @@
   {
    "date": "2026-03-11",
    "kind": "noticia",
+   "title": "Secretas portuguesas alertam para ciberataques a WhatsApp e Signal de governantes",
+   "source": "ECO",
+   "url": "https://eco.sapo.pt/2026/03/11/secretas-portuguesas-alertam-para-ciberataques-a-whatsapp-e-signal-de-governantes/",
+   "tp": "incidente",
+   "ent": "WhatsApp",
+   "g": "37e8d109",
+   "gd": "2026-03-11"
+  },
+  {
+   "date": "2026-03-11",
+   "kind": "noticia",
    "title": "Ciberataque global tenta roubar dados sensíveis de governantes e militares, avisa SIS",
    "source": "Público",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVS1Db0dJbF9DZ2F2Q2tMOTdFenFJLWw1NWRlTGNoVXFhLS01eDZ0V2tpazVxYURwaVV6VkVRQ21aS3U5NDU3bmJ6eWlYTzdjRjNRdE5FdnUxTUh1dHZ1MnNkdmROZUM2d2hLcGlFTjhuQTB1eVQ3WXdFczZwV2VUNURfV01RMFJjWUU0M1c5Uko1Z096RW5hYkkxenpfcmtuZS1YcWpSRHJvNmMxQVV3WWhIZVBGVm1BQnVIRFhVeUF4cTdDbGgtcjFvNVdpSTNVdEZpYTVR?oc=5",
@@ -3084,6 +4514,17 @@
    "ent": "",
    "g": "b56d21e3",
    "gd": "2026-03-11"
+  },
+  {
+   "date": "2026-03-04",
+   "kind": "noticia",
+   "title": "Desmantelada maior plataforma de \"phishing\" que visou 160 organizações em Portugal",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/justica/artigo/desmantelada-maior-plataforma-de-phishing-que-visou-160-organizacoes-em-portugal/18058543",
+   "tp": "contexto",
+   "ent": "",
+   "g": "3c633a71",
+   "gd": "2026-03-04"
   },
   {
    "date": "2026-02-25",
@@ -3097,6 +4538,17 @@
    "gd": "2026-02-25"
   },
   {
+   "date": "2026-02-12",
+   "kind": "noticia",
+   "title": "Empresas portuguesas acreditam no TACO e têm medo de nova crise financeira e de ciberataques",
+   "source": "Jornal de Negócios",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/empresas-portuguesas-acreditam-no-taco-e-tem-medo-de-nova-crise-financeira-e-de-ciberataques",
+   "tp": "contexto",
+   "ent": "",
+   "g": "09811413",
+   "gd": "2026-02-12"
+  },
+  {
    "date": "2026-02-10",
    "kind": "ransomware",
    "title": "Alegada vítima de ransomware (setor: museudocaramulo.pt zoominfo.com/c/museu-do-caramulo/54703245) reivindicada por thegentlemen",
@@ -3105,6 +4557,17 @@
    "rid": "TXVzZXUgZG8gQ2FyYW11bG9AdGhlZ2VudGxlbWVu",
    "g": "dbbcaec9",
    "gd": "2026-02-10"
+  },
+  {
+   "date": "2025-12-23",
+   "kind": "noticia",
+   "title": "Portugal tem novas regras contra ciberataques no mundo financeiro um ano depois",
+   "source": "Público",
+   "url": "https://www.publico.pt/2025/12/23/economia/noticia/portugal-novas-regras-ciberataques-mundo-financeiro-ano-2159096",
+   "tp": "contexto",
+   "ent": "",
+   "g": "fc26ba11",
+   "gd": "2025-12-23"
   },
   {
    "date": "2025-12-19",
@@ -3175,6 +4638,39 @@
    "rid": "QXJtaXMgR3JvdXBAcmFuc29taG91c2U",
    "g": "f9639ba3",
    "gd": "2025-11-20"
+  },
+  {
+   "date": "2025-11-18",
+   "kind": "noticia",
+   "title": "Ataque informático afeta plataformas digitais dos municípios do Oeste",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/nacional/artigo/ataque-informatico-afeta-plataformas-digitais-dos-municipios-do-oeste/18021201",
+   "tp": "contexto",
+   "ent": "",
+   "g": "79c5929d",
+   "gd": "2025-11-18"
+  },
+  {
+   "date": "2025-11-06",
+   "kind": "noticia",
+   "title": "Denúncia de violação de dados clínicos no Barreiro vale distinção a médico português",
+   "source": "Público",
+   "url": "https://www.publico.pt/2025/11/06/sociedade/noticia/denuncia-violacao-dados-clinicos-barreiro-vale-distincao-medico-portugues-2153430",
+   "tp": "contexto",
+   "ent": "",
+   "g": "00ae31dd",
+   "gd": "2025-11-06"
+  },
+  {
+   "date": "2025-10-30",
+   "kind": "noticia",
+   "title": "Ciberataques: o novo teste de sobrevivência das PME portuguesas",
+   "source": "ECO",
+   "url": "https://eco.sapo.pt/2025/10/30/ciberataques-o-novo-teste-de-sobrevivencia-das-pme-portuguesas/",
+   "tp": "contexto",
+   "ent": "",
+   "g": "59d23d37",
+   "gd": "2025-10-30"
   },
   {
    "date": "2025-10-28",
@@ -3250,6 +4746,17 @@
    "gd": "2025-09-22"
   },
   {
+   "date": "2025-09-20",
+   "kind": "noticia",
+   "title": "Ataque informático no aeroporto de Bruxelas cancela vários voos, dois eram ligações da TAP",
+   "source": "TSF",
+   "url": "https://www.tsf.pt/mundo/artigo/ataque-informatico-no-aeroporto-de-bruxelas-cancela-varios-voos-dois-eram-ligacoes-da-tap/17960615",
+   "tp": "incidente",
+   "ent": "TAP",
+   "g": "a6068ca2",
+   "gd": "2025-09-20"
+  },
+  {
    "date": "2025-09-19",
    "kind": "ransomware",
    "title": "Alegada vítima de ransomware (setor: Espectral specializes in providing testing and measurement e) reivindicada por obscura",
@@ -3258,6 +4765,50 @@
    "rid": "RXNwZWN0cmFsQG9ic2N1cmE",
    "g": "cff97ee0",
    "gd": "2025-09-19"
+  },
+  {
+   "date": "2025-09-19",
+   "kind": "noticia",
+   "title": "Ciberataque parou produção da Jaguar Land Rover e impacta fabrico de componentes em Portugal",
+   "source": "Jornal de Negócios",
+   "url": "https://www.jornaldenegocios.pt/empresas/automovel/detalhe/ciberataque-parou-producao-da-jaguar-land-rover-e-impacta-fabrico-de-componentes-em-portugal",
+   "tp": "contexto",
+   "ent": "",
+   "g": "70c9ba32",
+   "gd": "2025-09-19"
+  },
+  {
+   "date": "2025-09-16",
+   "kind": "noticia",
+   "title": "PJ deteve 64 suspeitos de grupo organizado sueco por phishing",
+   "source": "TSF",
+   "url": "https://www.tsf.pt/portugal/artigo/pj-deteve-64-suspeitos-de-grupo-organizado-sueco-por-phishing/17961023",
+   "tp": "contexto",
+   "ent": "",
+   "g": "612c1d84",
+   "gd": "2025-09-16"
+  },
+  {
+   "date": "2025-09-16",
+   "kind": "noticia",
+   "title": "Operação Pivot. PJ deteve 64 suspeitos de grupo organizado sueco por ‘phishing’",
+   "source": "ECO",
+   "url": "https://eco.sapo.pt/2025/09/16/operacao-pivot-pj-deteve-64-suspeitos-de-grupo-organizado-sueco-por-phishing/",
+   "tp": "contexto",
+   "ent": "",
+   "g": "612c1d84",
+   "gd": "2025-09-16"
+  },
+  {
+   "date": "2025-09-12",
+   "kind": "noticia",
+   "title": "Tem cartão Continente? Há um alerta de burla sobre roubo de dados bancários",
+   "source": "Jornal de Negócios",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/tem-cartao-continente-ha-um-alerta-de-burla-sobre-roubo-de-dados-bancarios",
+   "tp": "alerta",
+   "ent": "",
+   "g": "b19bfc11",
+   "gd": "2025-09-11"
   },
   {
    "date": "2025-09-11",
@@ -3293,6 +4844,17 @@
    "gd": "2025-09-11"
   },
   {
+   "date": "2025-08-23",
+   "kind": "noticia",
+   "title": "Plataforma fogos.pt foi alvo de ciberataques",
+   "source": "Pplware",
+   "url": "https://pplware.sapo.pt/internet/plataforma-fogos-pt-foi-alvo-de-ciberataques/",
+   "tp": "contexto",
+   "ent": "",
+   "g": "1c96a0e4",
+   "gd": "2025-08-23"
+  },
+  {
    "date": "2025-08-21",
    "kind": "ransomware",
    "title": "Alegada vítima de ransomware (setor: Dualinfor : Desde 1998\n\nOperamos no mercado português desde ) reivindicada por dragonforce",
@@ -3301,6 +4863,17 @@
    "rid": "RHVhbGluZm9yIGhpdG8gaW5vdmF0aW9uQGRyYWdvbmZvcmNl",
    "g": "941542ff",
    "gd": "2025-08-21"
+  },
+  {
+   "date": "2025-08-02",
+   "kind": "noticia",
+   "title": "PJ alerta para phishing tendo como “isco” pornografia infantil",
+   "source": "Pplware",
+   "url": "https://pplware.sapo.pt/internet/pj-alerta-para-phishing-tendo-como-isco-pornografia-infantil/",
+   "tp": "alerta",
+   "ent": "",
+   "g": "050fc8e7",
+   "gd": "2025-08-02"
   },
   {
    "date": "2025-07-31",
@@ -3363,7 +4936,18 @@
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSFpxRmc5SDRtek9JeUJGYTVyZFd2c1l4eV9KbUo4eUNzdTdSV2dSMm5Xb3F5OXVaTy1RcS01Q0pZbmUwT1E3cEdNU05WU3VaTUJHb19GNHZ2UC1Uam8ydlM5T0NYZHNUS0pzdlBQUGYxX2ZqYVpPaU1ETURhaS16WDVOZ2ExSGE5MmVLb3plNDBpVjJBQXg5YWdla0FQSDFVcnIwMTRUZl9TVGJEVDZUeDFPdFlKdHU1YXc?oc=5",
    "tp": "incidente",
    "ent": "Conselho Superior da Magistratura",
-   "g": "8be06871",
+   "g": "980d88ac",
+   "gd": "2025-06-28"
+  },
+  {
+   "date": "2025-06-28",
+   "kind": "noticia",
+   "title": "Conselho Superior da Magistratura alvo de ataque informático, mas sem comprometer dados",
+   "source": "TSF",
+   "url": "https://www.tsf.pt/portugal/artigo/conselho-superior-da-magistratura-alvo-de-ataque-informatico-mas-sem-comprometer-dados/18005789",
+   "tp": "incidente",
+   "ent": "Conselho Superior da Magistratura",
+   "g": "980d88ac",
    "gd": "2025-06-28"
   },
   {
@@ -3374,7 +4958,18 @@
    "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQbnZoQnl1Q1UxTVYwY21Zekt3OERYQUFEMjR4MlR2LWhGS3pkQzBaMS1uNjNLLUtpcmhKNXBOZ1QyUnd1M1kzdFRvd0FzRmhIUkgwbDdCdGZ5WVFMRGQtdUJUdmQxX2doOHVDVEN1YUh6ZHBMcW91V2l1NjN6ekhyQ2tJb25YOTNyUGtkZ0ZHZFE4SEJGdUtacEFsQjVXME9NYjktWFBCWk44Y1VNQVhBcDllanVXbE5NcEVFMmhtbGhZblVFcFJOX2F5VkhtQ0puMG9yOTBSckhrQ0pBeHFXeGotS05VeFoxbXRHYzdoTTFwMkdtczB1eWl6aDliR013T3NaemYwYXktSEZfblJFOV95ZW4wMjVBQ1VzUHZ6bmNCdUpHLVhHUzhnbi1YVG5haHNINlVFVTQ5R2VwMl84MTMxakpCQ3pLaXdmX0RTVGpsa0dJNzVjWHBlaU9vRUU?oc=5",
    "tp": "incidente",
    "ent": "Conselho Superior da Magistratura",
-   "g": "8be06871",
+   "g": "980d88ac",
+   "gd": "2025-06-28"
+  },
+  {
+   "date": "2025-06-28",
+   "kind": "noticia",
+   "title": "Ciberataque paralisa site do Conselho Superior da Magistratura",
+   "source": "ECO",
+   "url": "https://eco.sapo.pt/2025/06/28/ciberataque-paralisa-site-do-conselho-superior-da-magistratura/",
+   "tp": "incidente",
+   "ent": "Conselho Superior da Magistratura",
+   "g": "980d88ac",
    "gd": "2025-06-28"
   },
   {
@@ -3385,7 +4980,18 @@
    "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQeGp1TFRIOVFSVlF2ajhUQTNFcXA0b05WMVRGYmNUbDJTTVBscXRrWkY1UkpDSE1HU3FRTDJQX1dOdE1NaC1uNFlNa3czRkY5ZW14TTNTd2hSdzVsdzF2NGdZN29YNU5sR0xNaHBsNmJqd0E1WS1DOEdDcThSNFV0Tl91bGRhY2F5Zm9IWWlkaVFmcnIxTURWOHQtaXo2UXJpNFNjU3ZxWC1aUVNLLTV5ejlxODQ5b1FTSEI3a0ZyNG81UnFmUmg1WEJzbmhTRWRxR2dxNTdVN0piYjZvQUt0M3o4c2t0bTIxVktDRTFhb2tLZU5mSGxaMlhoSndCSHo5WDBzTWZ5ZkJaU0pNQzc2TW9vb0tEM2hBLUNPcDV5cWNIbXJE?oc=5",
    "tp": "contexto",
    "ent": "",
-   "g": "432e0d23",
+   "g": "f7ebf19c",
+   "gd": "2025-06-25"
+  },
+  {
+   "date": "2025-06-25",
+   "kind": "noticia",
+   "title": "Ataque informático à Segurança Social. PJ detém 45 suspeitos de lesar mais de 500 pensionistas",
+   "source": "ECO",
+   "url": "https://eco.sapo.pt/2025/06/25/ataque-informatico-a-seguranca-social-pj-detem-45-suspeitos-de-lesar-mais-de-500-pensionistas/",
+   "tp": "contexto",
+   "ent": "",
+   "g": "f7ebf19c",
    "gd": "2025-06-25"
   },
   {
@@ -3396,8 +5002,30 @@
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUHl0QkNRQVRNN09SYkJPb1dqLVI3Q1N1UVphMWpYS3daaXRGVGp1NTRldVVfMjJhekE3TV9NOElDXzNjMjc3YVdpY1VobWdFTGhRRkRfbUFOb0c4YlF6T0ZTNlZaQmFSdjhnaDZtYTI2dHpIeEpTWTkxX0hlN0docGpiWHRaTHBjR3RNQjdvSjdZTHpucVVFeEdrQTRQYmlz?oc=5",
    "tp": "incidente",
    "ent": "Generali Tranquilidade",
-   "g": "1110f2d2",
+   "g": "23fb6a1c",
    "gd": "2025-06-24"
+  },
+  {
+   "date": "2025-06-24",
+   "kind": "noticia",
+   "title": "Dados de clientes da Generali Tranquilidade comprometidos em ciberataque",
+   "source": "Público",
+   "url": "https://www.publico.pt/2025/06/24/tecnologia/noticia/dados-clientes-generali-tranquilidade-comprometidos-ciberataque-2137713",
+   "tp": "incidente",
+   "ent": "Generali Tranquilidade",
+   "g": "23fb6a1c",
+   "gd": "2025-06-24"
+  },
+  {
+   "date": "2025-05-28",
+   "kind": "noticia",
+   "title": "\"Anúncio altamente credível que quase acabou em phishing.\" Metropolitano de Lisboa confirma publicidade fraudulenta",
+   "source": "TSF",
+   "url": "https://www.tsf.pt/portugal/artigo/anuncio-altamente-credivel-que-quase-acabou-em-phishing-metropolitano-de-lisboa-confirma-publicidade-fraudulenta/17985088",
+   "tp": "alerta",
+   "ent": "",
+   "g": "cd5fcf5b",
+   "gd": "2025-05-28"
   },
   {
    "date": "2025-05-23",
@@ -3430,6 +5058,17 @@
    "gd": "2025-05-05"
   },
   {
+   "date": "2025-04-28",
+   "kind": "noticia",
+   "title": "Apagão de energia: CNCS diz que não há evidências de ciberataque",
+   "source": "Pplware",
+   "url": "https://pplware.sapo.pt/internet/apagao-de-energia-cncs-diz-que-nao-ha-evidencias-de-ciberataque/",
+   "tp": "contexto",
+   "ent": "",
+   "g": "2bfae87f",
+   "gd": "2025-04-28"
+  },
+  {
    "date": "2025-04-25",
    "kind": "ransomware",
    "title": "Alegada vítima de ransomware (setor: M'AR De AR Hotels is a hotel group in Portugal, offering a r) reivindicada por nitrogen",
@@ -3458,6 +5097,17 @@
    "rid": "R2xvYmFsIE1lZGlhIEdyb3VwQG5pdHJvZ2Vu",
    "g": "103766f2",
    "gd": "2025-04-18"
+  },
+  {
+   "date": "2025-04-16",
+   "kind": "noticia",
+   "title": "Portugal é dos países mais visados por esquemas de Phishing",
+   "source": "Pplware",
+   "url": "https://pplware.sapo.pt/internet/portugal-e-dos-paises-mais-visados-por-esquemas-de-phishing/",
+   "tp": "contexto",
+   "ent": "",
+   "g": "f28b0d54",
+   "gd": "2025-04-16"
   },
   {
    "date": "2025-04-15",
@@ -3513,9 +5163,53 @@
   {
    "date": "2025-03-30",
    "kind": "noticia",
+   "title": "Sites do JN, Jogo e TSF alvo de ataque informático",
+   "source": "Jornal de Negócios",
+   "url": "https://www.jornaldenegocios.pt/empresas/media/detalhe/sites-do-jn-jogo-e-tsf-alvo-de-ataque-informatico",
+   "tp": "incidente",
+   "ent": "Global Media",
+   "g": "43560528",
+   "gd": "2025-03-30"
+  },
+  {
+   "date": "2025-03-30",
+   "kind": "noticia",
    "title": "Jornal de Notícias, O Jogo e TSF alvo de ataque informático",
    "source": "SIC Notícias",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZGQxUV9jVGc1Rmh1R3lDUloxZmw4V1hBR3hwYk0zNFcyZHFZU1A4N0k5dExCU2J2WEFGV2FTY216c3QwN3IxSmZrM0lhMnpEWjlZYUg4bWFNazREejc4dDNDdzNuRUZWamxnY2NwbFhGcnNfU0tfLU8wRmJ2T2hrRERlNlJ5dXpBcFJDaXJqTlhKcXVsSGVsbEw1RlNYamhEUE1EVldUbGxnZw?oc=5",
+   "tp": "incidente",
+   "ent": "Global Media",
+   "g": "43560528",
+   "gd": "2025-03-30"
+  },
+  {
+   "date": "2025-03-30",
+   "kind": "noticia",
+   "title": "Ataque informático condiciona títulos da Notícias Ilimitadas e da Global Media",
+   "source": "ECO",
+   "url": "https://eco.sapo.pt/2025/03/30/ataque-informatico-condiciona-titulos-da-noticias-ilimitadas-e-da-global-media/",
+   "tp": "incidente",
+   "ent": "Global Media",
+   "g": "43560528",
+   "gd": "2025-03-30"
+  },
+  {
+   "date": "2025-03-30",
+   "kind": "noticia",
+   "title": "Ataque informático condiciona TSF, JN, O Jogo e revistas",
+   "source": "TSF",
+   "url": "https://www.tsf.pt/portugal/artigo/ataque-informatico-condiciona-tsf-jn-o-jogo-e-revistas/18001965",
+   "tp": "contexto",
+   "ent": "",
+   "g": "1d14f252",
+   "gd": "2025-03-30"
+  },
+  {
+   "date": "2025-03-30",
+   "kind": "noticia",
+   "title": "Ataque informático condiciona JN, O Jogo, TSF e revistas",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/media/artigo/ataque-informatico-condiciona-jn-o-jogo-tsf-e-revistas/17851313",
    "tp": "incidente",
    "ent": "Global Media",
    "g": "43560528",
@@ -3535,9 +5229,31 @@
   {
    "date": "2025-03-26",
    "kind": "noticia",
+   "title": "Worten nega roubo de dados mencionado online. PJ está a investigar alegado ataque",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/justica/artigo/worten-nega-roubo-de-dados-mencionado-online-pj-esta-a-investigar-alegado-ataque/17847718",
+   "tp": "incidente",
+   "ent": "Worten",
+   "g": "95e521df",
+   "gd": "2025-03-25"
+  },
+  {
+   "date": "2025-03-26",
+   "kind": "noticia",
    "title": "Worten nega \"evidências\" de ciberataque e diz que fuga de dados de 9,6 milhões de clientes \"não corresponde à verdade\"",
    "source": "Expresso",
    "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOZ2huTUd1SnVzVjVRS3JXbEQ1TEw5LWxhRDVBa3ZWQU5SUGFieGZPS0NJb1VkQjU2Nk1yQ0FiYmctQk9KOTFiVkU0N1BSdDBqMmQxcFZSSUp1SkRSVVVuRXFtOFNLQ180MUNNRXFCLUMyNlBGSTFidWN5c0JUYnUyRGNWVnczR2ZmZVMxLVU3T1AxcWNQbm9yN2lzVU5qelRtX0N2SHNjQ2pVenQ0LU5zZTlXVXV0ODBSTGszT1JCaGItUWw4LWtvSzBxWnBOWGNpdkNPbm1RR05sYVk0bUdQaTkxaEN3NzcxeXctaG1KN183Ukx2Y1BRbUt1LWVYT1VGSy1MOTVQSTlObWs?oc=5",
+   "tp": "incidente",
+   "ent": "Worten",
+   "g": "95e521df",
+   "gd": "2025-03-25"
+  },
+  {
+   "date": "2025-03-26",
+   "kind": "noticia",
+   "title": "Ataque informático? Worten diz que \"não tem evidências que tenha sido feita uma extração da sua base de dados\"",
+   "source": "TSF",
+   "url": "https://www.tsf.pt/portugal/artigo/ataque-informatico-worten-diz-que-nao-tem-evidencias-que-tenha-sido-feita-uma-extracao-da-sua-base-de-dados/17982595",
    "tp": "incidente",
    "ent": "Worten",
    "g": "95e521df",
@@ -3565,6 +5281,39 @@
    "gd": "2025-03-05"
   },
   {
+   "date": "2025-02-26",
+   "kind": "noticia",
+   "title": "Football Leaks: Benfica sofreu ataque informático antes de divulgações no Porto Canal",
+   "source": "Público",
+   "url": "https://www.publico.pt/2025/02/26/desporto/noticia/football-leaks-benfica-sofreu-ataque-informatico-divulgacoes-porto-canal-2124001",
+   "tp": "incidente",
+   "ent": "Benfica",
+   "g": "f2d0f816",
+   "gd": "2025-02-26"
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "noticia",
+   "title": "Benfica sofreu ataque informático antes de divulgações no Porto Canal",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/justica/artigo/benfica-sofreu-ataque-informatico-antes-de-divulgacoes-no-porto-canal/17852533",
+   "tp": "incidente",
+   "ent": "Benfica",
+   "g": "f2d0f816",
+   "gd": "2025-02-26"
+  },
+  {
+   "date": "2025-02-10",
+   "kind": "noticia",
+   "title": "Caso da pen: Segurança Social arrisca multa por não ter notificado violação de dados",
+   "source": "Público",
+   "url": "https://www.publico.pt/2025/02/10/sociedade/noticia/caso-pen-seguranca-social-arrisca-multa-nao-notificado-violacao-dados-2121906",
+   "tp": "incidente",
+   "ent": "Segurança Social",
+   "g": "94f62bcf",
+   "gd": "2025-02-10"
+  },
+  {
    "date": "2025-01-31",
    "kind": "ransomware",
    "title": "Alegada vítima de ransomware (setor: Extract from Taking stock of 2024 Part 1) reivindicada por akira",
@@ -3582,7 +5331,18 @@
    "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxPMUxzbjBtdGFDTVR0ejFfUnBBVktJeGFTTVdrSFd6R2praDVsaHJreE85YVBobl9kUXJZVUViZ29ST1lET21MR3JWV1RkR203R3l0R29uNV81YndoNThmb29iYlFjajdnMHpwcEFfSXhlRkpxUkxNVGZ0bnVxNkJvdENGcVFFcXBjNnBDR2QzLW1NZUhBV3k2a0lVWTYwaHd6YnhxUnNXU053Nllxd0JQakdCNjV0X0xWYVBuamttSk5iSmNld2ktTklCVlU5Zk9EOU9DbUhWTVlkVlQzcmxWWkphVUlxSjFCdThvM2FGb2FOUGlxbUZISk9hOW5JV1NYejhxTEt2a2xyb3pGM19PZ29PNV9HNW5pZ1g5RzFQYWxkQTlhZ2UtdHpoOWoweXdpWENSaWRtV2xaY25qXzN5c1Axc0FjOGRXYVNtQlZTX1Fnblc3MTllb3AySGFaSXJ4QzZfRlBDd0steE5hbVZ6cGVMX2xIQnJQa3V4YVRRcWxFTXh4WXRpVGh0Y2NMcVhJLUtiTy0zTjJKcjlveWxOOGxDaGxMUGI1V2RocDBWSGNFRzktc3JRY3ZvZWg?oc=5",
    "tp": "contexto",
    "ent": "",
-   "g": "df29a42a",
+   "g": "c473c4ca",
+   "gd": "2025-01-11"
+  },
+  {
+   "date": "2025-01-11",
+   "kind": "noticia",
+   "title": "Recebem chamadas com pedidos de informação bancárias em russo: ucranianos em Portugal queixam-se de violação de dados",
+   "source": "TSF",
+   "url": "https://www.tsf.pt/portugal/artigo/recebem-chamadas-com-pedidos-de-informacao-bancarias-em-russo-ucranianos-em-portugal-queixam-se-de-violacao-de-dados/17973896",
+   "tp": "contexto",
+   "ent": "",
+   "g": "c473c4ca",
    "gd": "2025-01-11"
   },
   {
@@ -19087,33 +20847,9 @@
  "quarentena": [
   {
    "date": "2026-12-24",
-   "title": "Fidelidade sem evidências de acesso a dados após alegado ataque informático",
-   "source": "Jornal de Negócios",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/fidelidade-sem-evidencias-de-acesso-a-dados-apos-alegado-ataque-informatico"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Fidelidade confirma ameaça de ciberataque, mas garante não haver evidências de acesso a dados dos clientes",
-   "source": "Diário de Notícias",
-   "url": "https://www.dn.pt/economia/fidelidade-confirma-ameaa-de-ciberataque-mas-garante-no-haver-evidncias-de-acesso-a-dados-dos-clientes"
-  },
-  {
-   "date": "2026-12-24",
    "title": "Revista de imprensa: Orçamento, ciberataques e a morte de Clint Eastwood marcam as capas dos jornais",
    "source": "Diário de Notícias",
    "url": "https://www.dn.pt/sociedade/revista-de-imprensa-oramento-ciberataques-e-a-morte-de-clint-eastwood-marcam-as-capas-dos-jornais"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "12h. Fidelidade também alvo de \"ataque informático\"",
-   "source": "Observador",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-12h-2535/"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "\"Se foi uma máquina interna de um colaborador dentro da Fidelidade, houve um ransomware e eles não sabem, temos um problema grave\"",
-   "source": "CNN Portugal",
-   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOT3kzX2xfSHRtUDJCZ0MzWlVfUnRMRHM2TkhlOEFUN3dzNFlPNjlDYnRjRkgzTVZpZTJvaXJwQ0FHSnJzX2QzOVUyT0VidndpWldDUnA4UkRmTG5Ec1NWbnFiYks2WGRHeHVZZThpbFlVME1seklyNHNzZ1lTcVN3QlRfOXhkVGh6RWxUclltUWE5dk9mTUVScXhTWjJlUjZMbVMxX1NCNnU0UVlTLUoxMERobmNIb0tzWTJwakRFOFk3YVVGSmpFZzUtdFhKY0FIaEpnZ01XQkUzczBhSHd6U0ozUEZkVWQtNy1Ba3JsWWczNkVYaGxsTnlXVHdncnlLMjJZMFFXODE3VXpISVdkVV95WQ?oc=5"
   },
   {
    "date": "2026-12-24",
@@ -19141,12 +20877,6 @@
   },
   {
    "date": "2026-12-23",
-   "title": "Caixa não explica natureza e origem do ciberataque",
-   "source": "Expresso",
-   "url": "https://expresso.pt/politica/2026-12-23-caixa-nao-explica-natureza-e-origem-do-ciberataque-4aeb51b9"
-  },
-  {
-   "date": "2026-12-23",
    "title": "Governo prevê fim de ano “difícil” com ciber-ataques",
    "source": "Expresso",
    "url": "https://expresso.pt/politica/2026-12-23-governo-preve-fim-de-ano-dificil-com-ciber-ataques-d8504bcb"
@@ -19170,10 +20900,730 @@
    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPZ0xZNmlYMm9uaEVGNmxacTQzQW9UMTFqVWJkT1FhSFUzN3FQMWNQa21yZTIxOWctTXUwMk51N0hybWNsX3VZdlZUVW16X09oQjUzR1Q3dnZNbG1WcXNnenlVVkkxSnZqY3JpVmo1SFNsTElmdW9RNndkbWpvZThQSUZvQmc2RHFWbEdZQ19GVlpJRmFyTldZRGhRY1BVTElWOUJPZXFVYXdqTjl5RWt4cXRsZ3dQeGJHazFhelIwMklacjV3VGxUWXFwcWs3eGo4WkNOSExqZkVRN1BINUhMNFEwbXk3azBZZkRTQW5nTm1SbTVIVktHX2RUeVFuRlpodG5N?oc=5"
   },
   {
-   "date": "2026-04-16",
-   "title": "Ataque informático expõe dados da Navigator na \"darkweb\"",
+   "date": "2026-12-21",
+   "title": "Governo alerta para escalada de ciberataques com IA e aprova 3,3 mil milhões para a Ciência",
+   "source": "Diário de Notícias",
+   "url": "https://www.dn.pt/política/governo-alerta-para-escalada-de-ciberataques-com-ia-e-aprova-33-mil-milhes-para-a-cincia"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "BCE aconselha pequena reserva de dinheiro em casa face a aumento de ciberataques",
+   "source": "ECO",
+   "url": "https://eco.sapo.pt/2026/12/21/bce-aconselha-pequena-reserva-de-dinheiro-em-casa-face-a-aumento-de-ciberataques/"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "Ciberataque ao governo de Alberta expõe dados de 350 mil habitantes",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/mundo/artigo/ciberataque-ao-governo-de-alberta-expoe-dados-de-350-mil-habitantes/18160957"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "Ciberataque ao governo da província de Alberta expõe dados de 350 mil habitantes",
+   "source": "TSF",
+   "url": "https://www.tsf.pt/mundo/artigo/ciberataque-ao-governo-da-provincia-de-alberta-expoe-dados-de-350-mil-habitantes/18160963"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Ciberataque pode ter divulgado dados pessoais de dezenas de alunos em Macau",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/mundo/artigo/ciberataque-pode-ter-divulgado-dados-pessoais-de-dezenas-de-alunos-em-macau/18160304"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Do imobiliário aos ciberataques. Há riscos “elevados” para seguros e fundos de pensões",
    "source": "Jornal de Negócios",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZks1TndySVZOSUJVSVU5WHA1UGlmc050QTY1aHM5Y1MwMlFHelllajRpMmd3WTFodW00SG5lSUtEQnYwV0U5bzlVSXVTcUl0RHdtYjdlLWJ4Q0pJMG9uTUl5WnRDMjIyd085NnNsdUEzYm41VE1Va3J0S2RHV1Niblh6M3dlempwVS1QamQtNWt4TVVXZUU4bmRnUjQwaE5YTXVCNXZvSmxIUnczQURsTS0xVdIBrgFBVV95cUxNUTZPQS1CdDV2V3dsTEc4enBTMC1MQ1BVa3AxalY5NTRJNXVtZS1WZE5kbGMzMkxOSU00NjNkNUV0VmdXSGpoV0RxTHJMa0tNRnZ0X2czRFp2VGFEUHBrbi1oLVdwQUVZSmVVS1lUbXYwXzViTU9RSmQtbEFUSGk0dFVacDJoN0MzWmhYV2w0dzJXQzhDQkVFVVc4ZlJ0YzV4WTE0b1hmM2ZVclI2QlE?oc=5"
+   "url": "https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/do-imobiliario-aos-ciberataques-ha-riscos-elevados-para-seguros-e-fundos-de-pensoes"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Dinheiro físico, documentos impressos e números de telefone para resistir a ciberataques",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/mundo/artigo/dinheiro-fisico-documentos-impressos-e-numeros-de-telefone-para-resistir-a-ciberataques/18160002"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Supervisor dos seguros alerta para subseguro, PPR e ciberataques",
+   "source": "ECO",
+   "url": "https://eco.sapo.pt/2026/12/17/supervisor-dos-seguros-alerta-para-subseguro-ppr-e-ciberataques/"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Ciberataques? \"É uma ilusão pensar que conseguimos estar à frente\", diz Sandra Maximiano",
+   "source": "Jornal de Negócios",
+   "url": "https://www.jornaldenegocios.pt/empresas/telecomunicacoes/detalhe/ciberataques-e-uma-ilusao-pensar-que-conseguimos-estar-a-frente-diz-sandra-maximiano"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Bancos espanhóis bloqueiam milhares de cartões após ciberataque na Black Friday",
+   "source": "Jornal de Negócios",
+   "url": "https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/bancos-espanhois-bloqueiam-milhares-de-cartoes-apos-ciberataque-na-black-friday"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "E se o Pai Natal sofrer um ataque informático?",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/opiniao/artigo/e-se-o-pai-natal-sofrer-um-ataque-informatico/18158547"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Líderes mundiais, estrelas de Hollywood e membros da realeza entre as personalidades com dados expostos",
+   "source": "Diário de Notícias",
+   "url": "https://www.dn.pt/sociedade/lderes-mundiais-estrelas-de-hollywood-e-membros-da-realeza-entre-as-personalidades-com-dados-expostos"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "António Costa entre dirigentes internacionais vítimas de fuga de dados",
+   "source": "ECO",
+   "url": "https://eco.sapo.pt/2026/12/11/antonio-costa-entre-dirigentes-internacionais-vitimas-de-fuga-de-dados/"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Revista de imprensa. Médicos com uma média de 24 horas de trabalho por dia e a exposição do país a ciberataques",
+   "source": "Diário de Notícias",
+   "url": "https://www.dn.pt/media-geral/revista-de-imprensa-mdicos-com-uma-mdia-de-24-horas-de-trabalho-por-dia-e-a-exposio-do-pas-a-ciberataques"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Nestlé alvo de ciberataque com acesso a dados de colaboradores e consumidores",
+   "source": "TSF",
+   "url": "https://www.tsf.pt/mundo/artigo/nestle-alvo-de-ciberataque-com-acesso-a-dados-de-colaboradores-e-consumidores/18157392"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Ciberataque obriga LG Energy Solution a parar fábricas em todo o mundo",
+   "source": "Público",
+   "url": "https://www.publico.pt/2026/12/07/enter/noticia/ciberataque-obriga-lg-energy-solution-parar-fabricas-mundo-2197459"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "LG Energy Solution suspende produção após detetar ciberataque. Ações caem quase 3%",
+   "source": "ECO",
+   "url": "https://eco.sapo.pt/2026/12/07/lg-energy-solution-suspende-producao-apos-detetar-ciberataque-acoes-caem-quase-3/"
+  },
+  {
+   "date": "2026-12-05",
+   "title": "Chefe do MI6 alerta para \"mundo de não-paz\" em 2027 marcado por ciberataques, sabotagem russa e riscos da IA",
+   "source": "Diário de Notícias",
+   "url": "https://www.dn.pt/internacional/chefe-do-mi6-alerta-para-mundo-de-no-paz-em-2027-marcado-por-ciberataques-sabotagem-russa-e-riscos-da-ia"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Agentes de IA e ciberataques trazem novos riscos à banca",
+   "source": "Jornal de Negócios",
+   "url": "https://www.jornaldenegocios.pt/negocios-iniciativas/banca-do-futuro/detalhe/agentes-de-ia-e-ciberataques-trazem-novos-riscos-a-banca"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Banqueiros já sabem que vão sofrer um ciberataque, querem é recuperar rapidamente",
+   "source": "Público",
+   "url": "https://www.publico.pt/2026/12/03/economia/noticia/banqueiros-ja-sabem-vao-sofrer-ciberataque-querem-recuperar-rapidamente-2197109"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Secretas alertam para vaga de ciberataques com recurso a nova ferramenta de IA",
+   "source": "ECO",
+   "url": "https://eco.sapo.pt/2026/11/30/secretas-alertam-para-vaga-de-ciberataques-com-recurso-a-nova-ferramenta-de-ia/"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "O custo dos ciberataques e como podem as empresas defender-se?",
+   "source": "Jornal de Negócios",
+   "url": "https://www.jornaldenegocios.pt/podcast/partida-de-xadrez/detalhe/o-custo-dos-ciberataques-e-como-podem-as-empresas-defender-se"
+  },
+  {
+   "date": "2026-11-29",
+   "title": "\"Setor segurador vai ter que responder aos riscos de ciberataques\"",
+   "source": "Jornal de Negócios",
+   "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/setor-segurador-vai-ter-que-responder-aos-riscos-de-ciberataques"
+  },
+  {
+   "date": "2026-11-27",
+   "title": "Rolando Martins: Empresas devem \"assumir que ciberataques vão acontecer\"",
+   "source": "Jornal de Negócios",
+   "url": "https://www.jornaldenegocios.pt/inteligencia-artificial/detalhe/rolando-martins-empresas-devem-assumir-que-ciberataques-vao-acontecer"
+  },
+  {
+   "date": "2026-11-26",
+   "title": "FIFA alvo de ciberataque com fuga de informações confidenciais",
+   "source": "Público",
+   "url": "https://www.publico.pt/2026/11/26/desporto/noticia/fifa-alvo-ciberataque-fuga-informacoes-confidenciais-2196411"
+  },
+  {
+   "date": "2026-11-26",
+   "title": "FIFA vítima de ciberataque que acedeu a \"informações pessoais e comerciais\"",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/desporto/artigo/fifa-vitima-de-ciberataque-que-acedeu-a-informacoes-pessoais-e-comerciais/18152646"
+  },
+  {
+   "date": "2026-11-23",
+   "title": "Ciberataques e falhas técnicas. Estamos demasiado dependentes da tecnologia?",
+   "source": "Público",
+   "url": "https://www.publico.pt/2026/11/23/enter/podcast/ciberataques-falhas-tecnicas-demasiado-dependentes-tecnologia-2195779"
+  },
+  {
+   "date": "2026-11-18",
+   "title": "Piratas enfrentam pena de prisão por roubo de dados sobre o GTA VI e de criptomoedas",
+   "source": "Público",
+   "url": "https://www.publico.pt/2026/11/18/enter/noticia/piratas-enfrentam-pena-prisao-roubo-dados-gta-vi-criptomoedas-2195391"
+  },
+  {
+   "date": "2026-11-13",
+   "title": "Sabotagem e ciberataques: o que muda na espionagem alemã para a \"guerra na sombra\"",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/mundo/artigo/sabotagem-e-ciberataques-o-que-muda-na-espionagem-alema-para-a-guerra-na-sombra/18147885"
+  },
+  {
+   "date": "2026-11-13",
+   "title": "Microsoft afasta ciberataque como causa da falha global de serviços",
+   "source": "TSF",
+   "url": "https://www.tsf.pt/mundo/artigo/microsoft-afasta-ciberataque-como-causa-da-falha-global-de-servicos/18147713"
+  },
+  {
+   "date": "2026-11-11",
+   "title": "Se até os frigoríficos são alvo de ciberataques, que outros riscos correm as empresas?",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/opiniao/artigo/se-ate-os-frigorificos-sao-alvo-de-ciberataques-que-outros-riscos-correm-as-empresas/18147157"
+  },
+  {
+   "date": "2026-11-11",
+   "title": "Ciberataques podem gerar litígios entre empresas e seguradoras",
+   "source": "ECO",
+   "url": "https://eco.sapo.pt/2026/11/11/ciberataques-podem-gerar-litigios-entre-empresas-e-seguradoras/"
+  },
+  {
+   "date": "2026-11-10",
+   "title": "Web Summit resiste a um vendaval de ciberataques na estreia mas não à tempestade",
+   "source": "Público",
+   "url": "https://www.publico.pt/2026/11/10/economia/noticia/web-summit-resiste-vendaval-ciberataques-estreia-nao-tempestade-2194519"
+  },
+  {
+   "date": "2026-11-06",
+   "title": "Giorgia Meloni denuncia ciberataques em curso “contra infra-estruturas civis”",
+   "source": "Público",
+   "url": "https://www.publico.pt/2026/11/06/mundo/noticia/giorgia-meloni-denuncia-ciberataques-curso-infraestruturas-civis-2194073"
+  },
+  {
+   "date": "2026-11-02",
+   "title": "Moscovo e Kiev alvos de ciberataques mútuos contra sistemas de alerta à população",
+   "source": "Diário de Notícias",
+   "url": "https://www.dn.pt/internacional/moscovo-e-kiev-alvos-de-ciberataques-mtuos-contra-sistemas-de-alerta-populao"
+  },
+  {
+   "date": "2026-11-02",
+   "title": "Bancos obrigados a reembolsar vítimas de phishing mesmo quando alegam negligência grosseira do cliente",
+   "source": "ECO",
+   "url": "https://eco.sapo.pt/2026/11/02/bancos-obrigados-a-reembolsar-vitimas-de-phishing-mesmo-quando-alegam-negligencia-grosseira-do-cliente/"
+  },
+  {
+   "date": "2026-11-02",
+   "title": "Clientes da Binance tiram mais de 4 mil milhões de euros após ataque informático",
+   "source": "Jornal de Negócios",
+   "url": "https://www.jornaldenegocios.pt/mercados/criptoativos/detalhe/clientes-da-binance-tiram-mais-de-4-mil-milhoes-de-euros-apos-ataque-informatico"
+  },
+  {
+   "date": "2026-10-30",
+   "title": "Da falida Mt. Gox até à Binance. Os maiores ciberataques de sempre nas criptomoedas",
+   "source": "ECO",
+   "url": "https://eco.sapo.pt/2026/10/30/da-falida-mt-gox-ate-a-binance-os-maiores-ciberataques-de-sempre-nas-criptomoedas/"
+  },
+  {
+   "date": "2026-10-16",
+   "title": "Países do G7 vão testar defesa contra ciberataques com IA",
+   "source": "ECO",
+   "url": "https://eco.sapo.pt/2026/10/16/paises-do-g7-vao-testar-defesa-contra-ciberataques-com-ia/"
+  },
+  {
+   "date": "2026-10-16",
+   "title": "Países do G7 vão realizar exercícios de defesa contra ciberataques de inteligência artificial",
+   "source": "Jornal de Negócios",
+   "url": "https://www.jornaldenegocios.pt/inteligencia-artificial/detalhe/paises-do-g7-vao-realizar-exercicios-de-defesa-contra-ciberataques-de-inteligencia-artificial"
+  },
+  {
+   "date": "2026-10-08",
+   "title": "Notas do dia: Orçamento, Nobel da Literatura e espiões alvo de ciberataque",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/nacional/artigo/notas-do-dia-temos-orcamento-nobel-da-literatura-e-espioes-alvo-de-ciberataque/18135004"
+  },
+  {
+   "date": "2026-09-19",
+   "title": "Comissão Eleitoral denuncia ciberataque a sistema de votação eletrónica em Moscovo",
+   "source": "TSF",
+   "url": "https://www.tsf.pt/mundo/artigo/comissao-eleitoral-denuncia-ciberataque-a-sistema-de-votacao-eletronica-em-moscovo/18128316"
+  },
+  {
+   "date": "2026-09-14",
+   "title": "Dos ciberataques autónomos aos alertas apocalípticos: o caminho que obrigou as gigantes da IA a pedir um travão",
+   "source": "Público",
+   "url": "https://www.publico.pt/2026/09/14/enter/noticia/ciberataques-autonomos-alertas-apocalipticos-caminho-obrigou-gigantes-ia-pedir-travao-2187951"
+  },
+  {
+   "date": "2026-09-08",
+   "title": "Google alerta para ciberataques com IA cada vez mais autónomos e rápidos",
+   "source": "ECO",
+   "url": "https://eco.sapo.pt/2026/09/08/google-alerta-para-ciberataques-com-ia-cada-vez-mais-autonomos-e-rapidos/"
+  },
+  {
+   "date": "2026-09-04",
+   "title": "Burlas, inteligência artificial e malware: a desinformação antes do lançamento do GTA VI",
+   "source": "Público",
+   "url": "https://www.publico.pt/2026/09/04/enter/noticia/burlas-inteligencia-artificial-malware-desinformacao-lancamento-gta-vi-2187036"
+  },
+  {
+   "date": "2026-09-02",
+   "title": "OpenAI lança Astra, modelo capaz de ciberataques mas com sistema que limita ações",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/mundo/artigo/openai-lanca-astra-modelo-capaz-de-ciberataques-mas-com-sistema-que-limita-acoes/18122359"
+  },
+  {
+   "date": "2026-08-29",
+   "title": "Cidade de Berlim vítima de tentativa de extorsão após ciberataque",
+   "source": "Público",
+   "url": "https://www.publico.pt/2026/08/29/mundo/noticia/cidade-berlim-vitima-tentativa-extorsao-apos-ciberataque-2186439"
+  },
+  {
+   "date": "2026-08-29",
+   "title": "Berlim vítima de tentativa de extorsão de dois milhões após ciberataque",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/mundo/artigo/berlim-vitima-de-tentativa-de-extorsao-de-dois-milhoes-apos-ciberataque/18121111"
+  },
+  {
+   "date": "2026-08-26",
+   "title": "Empresas alemãs alertam para ameaça crescente de ciberataques ligados a Estados",
+   "source": "ECO",
+   "url": "https://eco.sapo.pt/2026/08/26/empresas-alemas-alertam-para-ameaca-crescente-de-ciberataques-ligados-a-estados/"
+  },
+  {
+   "date": "2026-08-23",
+   "title": "Ciberataques “contínuos e persistentes” cometidos por IA levantam preocupação",
+   "source": "Público",
+   "url": "https://www.publico.pt/2026/08/23/enter/noticia/ciberataques-continuos-persistentes-cometidos-ia-levantam-preocupacao-2185846"
+  },
+  {
+   "date": "2026-08-23",
+   "title": "OpenAI alerta para ameaça de ciberataques \"persistentes\" da inteligência artificial",
+   "source": "Diário de Notícias",
+   "url": "https://www.dn.pt/internacional/openai-alerta-para-ameaa-de-ciberataques-persistentes-da-inteligncia-artificial"
+  },
+  {
+   "date": "2026-08-15",
+   "title": "Justiça francesa investiga roubo de dados fiscais de 678 mil contribuintes",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/mundo/artigo/justica-francesa-investiga-roubo-de-dados-fiscais-de-678-mil-contribuintes/18116527"
+  },
+  {
+   "date": "2026-08-14",
+   "title": "Vítima de ciberataque, Liechtenstein descarta pagamento de eventual resgate a hackers",
+   "source": "Público",
+   "url": "https://www.publico.pt/2026/08/14/enter/noticia/vitima-ciberataque-liechtenstein-descarta-pagamento-eventual-resgate-hackers-2185078"
+  },
+  {
+   "date": "2026-08-05",
+   "title": "IA criou identidades falsas para enganar programadores e injectar malware durante testes",
+   "source": "Público",
+   "url": "https://www.publico.pt/2026/08/05/enter/noticia/ia-criou-identidades-falsas-enganar-programadores-injectar-malware-durante-testes-2184087"
+  },
+  {
+   "date": "2026-08-03",
+   "title": "CEO da Hugging Face defende comunicação obrigatória de ciberataques cometidos por agentes de IA",
+   "source": "Público",
+   "url": "https://www.publico.pt/2026/08/03/enter/noticia/ceo-hugging-face-defende-comunicacao-obrigatoria-ciberataques-cometidos-agentes-ia-2183858"
+  },
+  {
+   "date": "2026-07-31",
+   "title": "Hoje nas notícias: Dados expostos, Grupo Mello e Luís Neves",
+   "source": "ECO",
+   "url": "https://eco.sapo.pt/2026/07/31/hoje-nas-noticias-dados-expostos-grupo-mello-e-luis-neves/"
+  },
+  {
+   "date": "2026-06-16",
+   "title": "BdP estuda criação de base de dados de contas usadas para fraudes, como o phishing",
+   "source": "Público",
+   "url": "https://www.publico.pt/2026/06/16/economia/noticia/bdp-estuda-criacao-base-dados-contas-usadas-fraudes-phishing-2178392"
+  },
+  {
+   "date": "2026-06-12",
+   "title": "Bilhetes falsos, phishing e roubo de dados: cibercriminosos entram em campo no Mundial 2026",
+   "source": "Público",
+   "url": "https://www.publico.pt/2026/06/12/enter/noticia/bilhetes-falsos-phishing-roubo-dados-cibercriminosos-entram-campo-mundial-2026-2177973"
+  },
+  {
+   "date": "2026-06-02",
+   "title": "Comissão Nacional de Protecção de Dados está a receber “largas centenas” de queixas de utentes com dados expostos",
+   "source": "Público",
+   "url": "https://www.publico.pt/2026/06/02/sociedade/noticia/comissao-nacional-proteccao-dados-receber-largas-centenas-queixas-utentes-dados-expostos-2176872"
+  },
+  {
+   "date": "2026-05-10",
+   "title": "Banca em alerta com ameaça crescente de ciberataques gerados por IA",
+   "source": "Público",
+   "url": "https://www.publico.pt/2026/05/10/economia/noticia/banca-alerta-ameaca-crescente-ciberataques-gerados-ia-2174026"
+  },
+  {
+   "date": "2026-04-24",
+   "title": "Phishing, \"um fenómeno criminal antigo com nova roupagem\": criminosos utilizam cartões de imediato",
+   "source": "TSF",
+   "url": "https://www.tsf.pt/sociedade/artigo/phishing-um-fenomeno-criminal-antigo-com-nova-roupagem-criminosos-utilizam-cartoes-de-imediato/18076790"
+  },
+  {
+   "date": "2026-03-30",
+   "title": "Serviços de informações registam aumentos de ameaças de cibercrime, ciberespionagem e ciberataques",
+   "source": "TSF",
+   "url": "https://www.tsf.pt/politica/artigo/servicos-de-informacoes-registam-aumentos-de-ameacas-de-cibercrime-ciberespionagem-e-ciberataques/18067881"
+  },
+  {
+   "date": "2026-03-11",
+   "title": "Pirata informático estrangeiro roubou 500 terabytes dos ficheiros Epstein",
+   "source": "Público",
+   "url": "https://www.publico.pt/2026/03/11/mundo/noticia/pirata-informatico-estrangeiro-roubou-500-terabytes-ficheiros-epstein-2167575"
+  },
+  {
+   "date": "2026-02-18",
+   "title": "Companhia ferroviária alemã sofre ciberataque “de grande magnitude”",
+   "source": "Público",
+   "url": "https://www.publico.pt/2026/02/18/enter/noticia/companhia-ferroviaria-alema-sofre-ciberataque-magnitude-2165207"
+  },
+  {
+   "date": "2026-02-11",
+   "title": "Ciberataques à cadeia de abastecimento duplicam em 2025 e atingem um custo anual global de 53,2 mil milhões de dólares",
+   "source": "ECO",
+   "url": "https://eco.sapo.pt/2026/02/11/ciberataques-a-cadeia-de-abastecimento-duplicam-em-2025-e-atingem-um-custo-anual-global-de-532-mil-milhoes-de-dolares/"
+  },
+  {
+   "date": "2026-01-30",
+   "title": "Ciberataque ao Instituto Nobel: nome de Machado foi divulgado antes do anúncio oficial",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/mundo/artigo/ciberataque-ao-instituto-nobel-nome-de-machado-foi-divulgado-antes-do-anuncio-oficial/18046452"
+  },
+  {
+   "date": "2026-01-19",
+   "title": "Ataque informático atinge TV estatal iraniana e transmite mensagens de Reza Pahlavi",
+   "source": "Público",
+   "url": "https://www.publico.pt/2026/01/19/mundo/noticia/ataque-informatico-atinge-tv-estatal-iraniana-transmite-mensagens-reza-pahlavi-2161697"
+  },
+  {
+   "date": "2026-01-16",
+   "title": "Politécnico de Viana e Centro de Cibersegurança preparam empresários do Minho para ciberataques",
+   "source": "ECO",
+   "url": "https://eco.sapo.pt/2026/01/16/politecnico-de-viana-e-centro-de-ciberseguranca-preparam-empresarios-do-minho-para-ciberataques/"
+  },
+  {
+   "date": "2025-12-29",
+   "title": "Dona da Farfetch anuncia compensação de mil milhões a utilizadores sul coreanos por fuga de dados",
+   "source": "Público",
+   "url": "https://www.publico.pt/2025/12/29/enter/noticia/dona-farfetch-anuncia-compensacao-mil-milhoes-utilizadores-sul-coreanos-fuga-dados-2159534"
+  },
+  {
+   "date": "2025-12-29",
+   "title": "Sul-coreana Coupang oferece mil milhões de euros em cupões a clientes após fuga de dados",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/mundo/artigo/sul-coreana-coupang-oferece-mil-milhoes-de-euros-em-cupoes-a-clientes-apos-fuga-de-dados/18034943"
+  },
+  {
+   "date": "2025-12-24",
+   "title": "Ataque informático extrai quase todo o catálogo do Spotify",
+   "source": "Público",
+   "url": "https://www.publico.pt/2025/12/24/enter/noticia/ataque-informatico-extrai-quase-catalogo-spotify-2159154"
+  },
+  {
+   "date": "2025-12-23",
+   "title": "Hackers invadiram e \"copiaram\" milhões de arquivos de música do Spotify",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/media/artigo/hackers-invadiram-e-copiaram-milhoes-de-arquivos-de-musica-do-spotify/18033206"
+  },
+  {
+   "date": "2025-12-23",
+   "title": "Ataque informático compromete quase todo o catálogo da plataforma Spotify",
+   "source": "TSF",
+   "url": "https://www.tsf.pt/mundo/artigo/ataque-informatico-compromete-quase-todo-o-catalogo-da-plataforma-spotify/18033449"
+  },
+  {
+   "date": "2025-12-23",
+   "title": "Ataque informático compromete catálogo do Spotify",
+   "source": "ECO",
+   "url": "https://eco.sapo.pt/2025/12/23/ataque-informatico-compromete-quase-todo-o-catalogo-do-spotify/"
+  },
+  {
+   "date": "2025-12-23",
+   "title": "Ataque informático compromete quase todo o catálogo do Spotify",
+   "source": "Jornal de Negócios",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/ataque-informatico-compromete-quase-todo-o-catalogo-do-spotify"
+  },
+  {
+   "date": "2025-12-17",
+   "title": "Hackers ameaçam divulgar dados de subscritores do Pornhub",
+   "source": "Público",
+   "url": "https://www.publico.pt/2025/12/17/enter/noticia/hackers-ameacam-divulgar-dados-subscritores-pornhub-2158460"
+  },
+  {
+   "date": "2025-11-28",
+   "title": "Relatório da Inetum alerta para o aumento do phishing impulsionado pela IA",
+   "source": "ECO",
+   "url": "https://eco.sapo.pt/2025/11/28/relatorio-da-inetum-alerta-para-o-aumento-do-phishing-impulsionado-pela-ia/"
+  },
+  {
+   "date": "2025-11-05",
+   "title": "Lucros da Marks & Spencer com corte pela metade após ciberataque",
+   "source": "Jornal de Negócios",
+   "url": "https://www.jornaldenegocios.pt/empresas/comercio/detalhe/lucros-da-marks-spencer-com-corte-pela-metade-apos-ciberataque"
+  },
+  {
+   "date": "2025-11-04",
+   "title": "Centro Nacional de Cibersegurança alerta para ameaça de roubo de dados sensíveis",
+   "source": "Diário de Notícias",
+   "url": "https://www.dn.pt/sociedade/centro-nacional-de-cibersegurana-alerta-para-ameaa-de-roubo-de-dados-sensveis"
+  },
+  {
+   "date": "2025-10-28",
+   "title": "Ministério Público alerta para esquema de phishing que usa nome da plataforma judicial Citius",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/justica/artigo/ministerio-publico-alerta-para-esquema-de-phishing-que-usa-nome-da-plataforma-judicial-citius/18013580"
+  },
+  {
+   "date": "2025-10-19",
+   "title": "Ciberataques continuam a aumentar e assim vão continuar, alerta especialista",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/justica/artigo/ciberataques-continuam-a-aumentar-e-assim-vao-continuar-alerta-especialista/18010317"
+  },
+  {
+   "date": "2025-10-15",
+   "title": "Mango sofre ciberataque e dados pessoais dos clientes ficam expostos",
+   "source": "ECO",
+   "url": "https://eco.sapo.pt/2025/10/15/mango-sofre-ciberataque-e-dados-pessoais-dos-clientes-ficam-expostos/"
+  },
+  {
+   "date": "2025-09-21",
+   "title": "Problemas nas ligações aéreas persistem após ciberataque",
+   "source": "Diário de Notícias",
+   "url": "https://www.dn.pt/internacional/problemas-nas-ligações-aéreas-persistem-após-ciberataque"
+  },
+  {
+   "date": "2025-09-21",
+   "title": "Aeroporto de Bruxelas continua com perturbações devido a ciberataque",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/mundo/artigo/aeroporto-de-bruxelas-continua-com-perturbacoes-devido-a-ciberataque/17956715"
+  },
+  {
+   "date": "2025-09-20",
+   "title": "Ciberataque obriga a cancelar dezenas de voos em Bruxelas, Londres e Berlim",
+   "source": "Público",
+   "url": "https://www.publico.pt/2025/09/20/mundo/noticia/ciberataque-causa-atrasos-cancelamentos-aeroportos-bruxelas-berlim-2147922"
+  },
+  {
+   "date": "2025-09-19",
+   "title": "Suspeitos de ciberataque a empresas de transportes de Londres ficam em prisão preventiva",
+   "source": "Público",
+   "url": "https://www.publico.pt/2025/09/19/mundo/noticia/suspeitos-ciberataque-empresas-transportes-londres-ficam-prisao-preventiva-2147837"
+  },
+  {
+   "date": "2025-09-02",
+   "title": "Ciberataque afeta operações de venda e produção da Jaguar",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/economia/artigo/ciberataque-afeta-operacoes-de-venda-e-producao-da-jaguar/17951847"
+  },
+  {
+   "date": "2025-08-28",
+   "title": "Descoberto o primeiro ransomware que recorre à inteligência artificial",
+   "source": "Público",
+   "url": "https://www.publico.pt/2025/08/28/enter/noticia/descoberto-ransomware-recorre-inteligencia-artificial-2145295"
+  },
+  {
+   "date": "2025-08-11",
+   "title": "Google detecta aumento de ciberataques para roubo de credencias do Gmail",
+   "source": "Público",
+   "url": "https://www.publico.pt/2025/08/11/enter/noticia/google-detecta-aumento-ciberataques-roubo-credencias-gmail-2143602"
+  },
+  {
+   "date": "2025-08-11",
+   "title": "Google deteta aumento de ciberataques para roubo de credenciais do Gmail",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/mundo/artigo/google-deteta-aumento-de-ciberataques-para-roubo-de-credenciais-do-gmail/17858062"
+  },
+  {
+   "date": "2025-07-23",
+   "title": "FNS2025: “Há ciberataques e sinistros de D&O todas as semanas”",
+   "source": "ECO",
+   "url": "https://eco.sapo.pt/2025/07/23/ha-ciberataques-e-sinistros-de-do-todas-as-semanas/"
+  },
+  {
+   "date": "2025-07-21",
+   "title": "Grave falha no SharePoint permite ciberataques globais a governos e empresas",
+   "source": "Público",
+   "url": "https://www.publico.pt/2025/07/21/enter/noticia/grave-falha-sharepoint-permite-ciberataques-globais-governos-empresas-2141124"
+  },
+  {
+   "date": "2025-07-15",
+   "title": "Ciberataques a bancos com uso de IA exigem \"atenção significativa\"",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/mundo/artigo/ciberataques-a-bancos-com-uso-de-ia-exigem-atencao-significativa/17854395"
+  },
+  {
+   "date": "2025-07-02",
+   "title": "Fui alvo de um ciberataque, e agora? Quatro passos para recuperar o controlo",
+   "source": "Público",
+   "url": "https://www.publico.pt/2025/07/02/enter/noticia/alvo-ciberataque-devo-cinco-passos-recuperar-controlo-2138647"
+  },
+  {
+   "date": "2025-07-02",
+   "title": "Dados de seis milhões de clientes roubados em ataque informático contra a Qantas",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/mundo/artigo/dados-de-seis-milhoes-de-clientes-roubados-em-ataque-informatico-contra-a-qantas/17751875"
+  },
+  {
+   "date": "2025-06-30",
+   "title": "Tribunal Penal Internacional alvo de ataque informático",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/mundo/artigo/tribunal-penal-internacional-alvo-de-ataque-informatico/17752079"
+  },
+  {
+   "date": "2025-06-30",
+   "title": "Tribunal Penal Internacional alvo de novo incidente de cibersegurança",
+   "source": "ECO",
+   "url": "https://eco.sapo.pt/2025/06/30/tribunal-penal-internacional-alvo-de-novo-incidente-de-ciberseguranca/"
+  },
+  {
+   "date": "2025-06-20",
+   "title": "\"Tomar medidas proativas\" e \"atualizar passwords\". Conselhos para evitar a fuga de dados",
+   "source": "Jornal de Negócios",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/tomar-medidas-proativas-e-atualizar-passwords-conselhos-para-evitar-a-fuga-de-dados"
+  },
+  {
+   "date": "2025-05-27",
+   "title": "\"Sem precedentes\". Ciberataques automatizados e IA agravam o cenário global de ameaças, alerta Fortinet",
+   "source": "Diário de Notícias",
+   "url": "https://www.dn.pt/sociedade/sem-precedentes-ciberataques-automatizados-e-ia-agravam-o-cenário-global-de-ameaças-alerta-fortinet"
+  },
+  {
+   "date": "2025-05-21",
+   "title": "Mais de 390.000 computadores foram infetados com o malware Lumma",
+   "source": "ECO",
+   "url": "https://eco.sapo.pt/2025/05/21/mais-de-390-000-computadores-foram-infetados-com-o-malware-lumma/"
+  },
+  {
+   "date": "2025-05-21",
+   "title": "Microsoft alerta que quase 400.000 computadores foram infectados com \"malware\" Lumma",
+   "source": "Jornal de Negócios",
+   "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/microsoft-alerta-que-quase-400000-computadores-foram-infectados-com-malware-lumma"
+  },
+  {
+   "date": "2025-05-13",
+   "title": "E-mail falso da CNE para voto online? Foi só um banco a testar os funcionários para ataques de phishing",
+   "source": "ECO",
+   "url": "https://eco.sapo.pt/2025/05/13/e-mail-falso-da-cne-para-voto-online-foi-so-um-banco-a-testar-os-funcionarios-para-ataques-de-phishing/"
+  },
+  {
+   "date": "2025-05-06",
+   "title": "Ministra destaca ciberataques contra serviços essenciais entre ameaças à segurança",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/justica/artigo/ministra-destaca-ciberataques-contra-servicos-essenciais-entre-ameacas-a-seguranca/17760178"
+  },
+  {
+   "date": "2025-05-01",
+   "title": "Ministro Castro Almeida não se arrepende de ter admitido ciberataque no apagão",
+   "source": "Diário de Notícias",
+   "url": "https://www.dn.pt/nacional/apagão-ministro-castro-almeida-não-se-arrepende-de-ter-admitido-ciberataque"
+  },
+  {
+   "date": "2025-05-01",
+   "title": "Ministro Castro Almeida não se arrepende de ter admitido ciberataque",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/nacional/artigo/ministro-castro-almeida-nao-se-arrepende-de-ter-admitido-ciberataque/17760982"
+  },
+  {
+   "date": "2025-04-28",
+   "title": "Centro de Cibersegurança sem indícios de ter havido ciberataque",
+   "source": "Público",
+   "url": "https://www.publico.pt/2025/04/28/sociedade/noticia/centro-ciberseguranca-indicios-havido-ciberataque-2131181"
+  },
+  {
+   "date": "2025-04-15",
+   "title": "ISEP e Valongo têm 120 mil euros para travar ciberataques municipais",
+   "source": "ECO",
+   "url": "https://eco.sapo.pt/2025/04/15/isep-e-valongo-tem-120-mil-euros-para-travar-ciberataques-municipais/"
+  },
+  {
+   "date": "2025-04-08",
+   "title": "Erik Swords: “Ciberataques contra redes de energia e água não vão abrandar”",
+   "source": "Diário de Notícias",
+   "url": "https://www.dn.pt/economia/erik-swords-ciberataques-contra-redes-de-energia-e-água-não-vão-abrandar"
+  },
+  {
+   "date": "2025-04-03",
+   "title": "Instabilidade política e ciberataques lideram os riscos que as empresas temem em 2025",
+   "source": "Diário de Notícias",
+   "url": "https://www.dn.pt/economia/instabilidade-política-e-ciberataques-lideram-os-riscos-que-as-empresas-temem-em-2025"
+  },
+  {
+   "date": "2025-04-03",
+   "title": "O que preocupa as empresas? Instabilidade e ciberataques entre os maiores riscos",
+   "source": "Jornal de Negócios",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/o-que-preocupa-as-empresas-instabilidade-e-ciberataques-entre-os-maiores-riscos"
+  },
+  {
+   "date": "2025-03-11",
+   "title": "Musk culpa “ciberataque maciço” por interrupções na rede social X",
+   "source": "Público",
+   "url": "https://www.publico.pt/2025/03/11/tecnologia/noticia/musk-culpa-ciberataque-macico-interrupcoes-rede-social-x-2125463"
+  },
+  {
+   "date": "2025-03-10",
+   "title": "Elon Musk diz que rede social X foi alvo de \"ciberataque massivo\"",
+   "source": "Diário de Notícias",
+   "url": "https://www.dn.pt/sociedade/elon-musk-diz-que-rede-social-x-foi-alvo-de-ciberataque-massivo"
+  },
+  {
+   "date": "2025-03-10",
+   "title": "Plataforma X alvo de \"ciberataque massivo\" que fez serviço cair",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/mundo/artigo/plataforma-x-alvo-de-ciberataque-massivo-que-fez-servico-cair/17851541"
+  },
+  {
+   "date": "2025-03-10",
+   "title": "Plataforma X alvo de \"ciberataque massivo\" que fez serviço cair, alega Musk",
+   "source": "Jornal de Negócios",
+   "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/plataforma-x-alvo-de-ciberataque-massivo-que-fez-servico-cair-alega-musk"
+  },
+  {
+   "date": "2025-03-05",
+   "title": "YouTube alerta para campanha de 'phishing' com vídeo gerado por IA",
+   "source": "Diário de Notícias",
+   "url": "https://www.dn.pt/internacional/youtube-alerta-para-campanha-de-phishing-com-vídeo-gerado-por-ia"
+  },
+  {
+   "date": "2025-03-03",
+   "title": "Cipher deteta aumento de 63% nos ciberataques à indústria automóvel até 2024",
+   "source": "ECO",
+   "url": "https://eco.sapo.pt/2025/03/03/cipher-deteta-aumento-de-63-nos-ciberataques-a-industria-automovel-ate-2024/"
+  },
+  {
+   "date": "2025-03-02",
+   "title": "Vítimas ficaram sem dinheiro, mas tribunal não dá crime de phishing como provado",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/justica/artigo/vitimas-ficaram-sem-dinheiro-mas-tribunal-nao-da-crime-de-phishing-como-provado/17849051"
+  },
+  {
+   "date": "2025-02-22",
+   "title": "Procuram-se soldados para combater ciberataques",
+   "source": "Jornal de Negócios",
+   "url": "https://www.jornaldenegocios.pt/weekend/detalhe/procuram-se-soldados-para-combater-ciberataques"
+  },
+  {
+   "date": "2025-02-18",
+   "title": "Vulnerabilidades das PME a ciberataques são riscos para as grandes organizações",
+   "source": "ECO",
+   "url": "https://eco.sapo.pt/2025/02/18/vulnerabilidades-das-pme-a-ciberataques-sao-riscos-para-as-grandes-organizacoes/"
+  },
+  {
+   "date": "2025-02-12",
+   "title": "Livro de receitas digital da Bimby alvo de ciberataque",
+   "source": "ECO",
+   "url": "https://eco.sapo.pt/2025/02/12/livro-de-receitas-digital-da-bimby-alvo-de-ciberataque/"
+  },
+  {
+   "date": "2025-02-11",
+   "title": "Foi reportada quase uma violação de dados pessoais por dia o ano passado",
+   "source": "Público",
+   "url": "https://www.publico.pt/2025/02/11/sociedade/noticia/reportada-quase-violacao-dados-pessoais-dia-ano-passado-2122049"
   }
  ],
  "fontes": {
