@@ -117,7 +117,7 @@ button{font:inherit;color:inherit}
 
 <h2>Calendário</h2>
 <div class="grid" id="g"></div>
-<div class="legend"><span>menos</span><span class="sc" id="sc"></span><span>mais ocorrências</span><span>· <b>círculo = nº de ocorrências</b> · contorno verde = hoje</span></div>
+<div class="legend"><span>menos</span><span class="sc" id="sc"></span><span>mais registos</span><span>· <b>círculo = notícias e alegações do dia</b> · contorno verde = hoje</span></div>
 
 <div id="det" hidden></div>
 
@@ -142,16 +142,17 @@ function topic(e){
   return 'ataque';
 }
 const list=()=>tema==='todos'?all:all.filter(e=>e.t===tema);
+const diario=()=>list().flatMap(g=>g.items.map(e=>({...e,inicio:g.date})));
 function byDay(arr){const m={};arr.forEach(e=>(m[e.date]=m[e.date]||[]).push(e));return m}
 function monthCount(arr,y,m){const p=y+'-'+pad(m+1);return arr.filter(e=>e.date.startsWith(p)).length}
 
 function renderMonths(){
-  const box=$('months');box.replaceChildren();const arr=list();
+  const box=$('months');box.replaceChildren();const arr=diario();
   for(let o=-2;o<=2;o++){
     const d=new Date(cur.getFullYear(),cur.getMonth()+o,1);
     const b=el('button','mo'+(o===0?' cur':''));
     b.append(el('b',null,MES[d.getMonth()]));
-    b.append(el('small',null,(o===0?d.getFullYear()+' · ':'')+monthCount(arr,d.getFullYear(),d.getMonth())+' oc.'));
+    b.append(el('small',null,(o===0?d.getFullYear()+' · ':'')+monthCount(arr,d.getFullYear(),d.getMonth())+' reg.'));
     b.addEventListener('click',()=>{cur=d;render()});
     box.append(b);
   }
@@ -194,12 +195,12 @@ function level(n){return n>=6?4:n>=3?3:n>=2?2:n>=1?1:0}
 function renderGrid(){
   const g=$('g');g.replaceChildren();
   ['seg','ter','qua','qui','sex','sáb','dom'].forEach(d=>g.append(el('div','dow',d)));
-  const y=cur.getFullYear(),m=cur.getMonth(),lead=(new Date(y,m,1).getDay()+6)%7,n=new Date(y,m+1,0).getDate(),by=byDay(list());
+  const y=cur.getFullYear(),m=cur.getMonth(),lead=(new Date(y,m,1).getDay()+6)%7,n=new Date(y,m+1,0).getDate(),by=byDay(diario());
   for(let i=0;i<lead;i++)g.append(el('div','day blank'));
   for(let d=1;d<=n;d++){
     const k=y+'-'+pad(m+1)+'-'+pad(d),ev=by[k]||[];
     const b=el('button','day'+(ev.length?' has l'+level(ev.length):'')+(k===tk?' today-c':'')+(k>tk?' fut':'')+(k===sel?' sel':''));
-    b.setAttribute('aria-label','dia '+d+(ev.length?', '+ev.length+(ev.length>1?' ocorrências':' ocorrência'):', sem ocorrências'));
+    b.setAttribute('aria-label','dia '+d+(ev.length?', '+ev.length+(ev.length>1?' registos':' registo'):', sem registo público'));
     b.append(el('span','n',d));
     if(ev.length){
       b.append(el('span','cnt',ev.length));
@@ -216,7 +217,7 @@ function renderGrid(){
   }
 }
 function detail(k,ev){
-  const box=$('det');box.hidden=false;box.replaceChildren(el('h3',null,k+' · '+ev.length+(ev.length>1?' ocorrências':' ocorrência')));
+  const box=$('det');box.hidden=false;box.replaceChildren(el('h3',null,k+' · '+ev.length+(ev.length>1?' registos':' registo')));
   const ul=el('ul');
   const link=(e,txt)=>{
     if(/^https:\/\//.test(e.url)){const a=el('a',null,txt||e.title);a.href=e.url;a.target='_blank';a.rel='noopener noreferrer nofollow';return a}
@@ -225,14 +226,8 @@ function detail(k,ev){
   ev.forEach(g=>{
     const li=el('li');li.style.setProperty('--tc',TEMAS[g.t][1]);
     li.append(el('span','tag',TEMAS[g.t][0]),link(g),document.createTextNode(' '),el('span','src','— '+(g.source||'')));
-    if(g.items.length>1){
-      const dt=el('details','more');
-      dt.append(el('summary',null,g.items.length+' artigos sobre esta ocorrência'));
-      const u2=el('ul','sub');
-      g.items.forEach(e=>{const l2=el('li');l2.append(link(e),document.createTextNode(' '),el('span','src','— '+(e.source||'')+' · '+e.date));u2.append(l2)});
-      dt.append(u2);li.append(dt);
-    }
-    ul.append(li);
+    if(g.kind==='noticia' && g.inicio<k) li.append(el('small','src',' · Acompanhamento de uma ocorrência noticiada desde '+g.inicio));
+        ul.append(li);
   });
   box.append(ul);
 }
@@ -265,7 +260,13 @@ fetch('cncs-status.json',{cache:'no-store'}).then(r=>r.json()).then(s=>{
   }
 }).catch(()=>{});
 fetch('cert-pt.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{cert=j.serie||{};origem=j.origem||{};outras=j.outras||{};renderYears();renderOutras()}).catch(()=>{});
-fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{
+let versao=null, ocupado=false;
+async function atualizar(){
+  if(ocupado)return; ocupado=true;
+  try {
+  const r=await fetch('data.json',{cache:'no-cache'}); if(!r.ok)throw Error();
+  const j=await r.json(); if(!Array.isArray(j.events))throw Error();
+  if(versao!==null && j.generated===versao)return;
   const events=(j.events||[]).filter(e=>/^\d{4}-\d{2}-\d{2}$/.test(e.date));
   // uma ocorrência = grupo de artigos do mesmo incidente (g); data = a do primeiro artigo (gd)
   const G={};
@@ -282,7 +283,13 @@ fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{
   else fn.hidden=true;
   $('gen').textContent='Atualizado '+j.generated+' · '+all.length+' ocorrências ('+events.length+' artigos e alegações)';
   render();
-}).catch(()=>{$('gen').textContent='Sem dados.';render()});
+  versao=j.generated;
+  if(sel){const ev=byDay(diario())[sel]; if(ev)detail(sel,ev);else{sel=null;$('det').hidden=true}}
+  }catch{if(versao===null)$('gen').textContent='Sem dados.'}finally{ocupado=false}
+}
+atualizar();
+setInterval(()=>{if(!document.hidden)atualizar()},60000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)atualizar()});
 })();
 </script>
 </body></html>
