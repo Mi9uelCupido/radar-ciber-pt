@@ -114,6 +114,17 @@
   {
    "date": "2026-12-24",
    "kind": "noticia",
+   "title": "12h. Fidelidade também alvo de \"ataque informático\"",
+   "source": "Observador",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-12h-2535/",
+   "tp": "incidente",
+   "ent": "",
+   "g": "d7ee4168",
+   "gd": "2026-12-24"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "noticia",
    "title": "11h CGD repõe serviços digitais após ciberataque",
    "source": "RTP",
    "url": "https://www.rtp.pt/noticias/noticiario-antena1/11h-cgd-repoe-servicos-digitais-apos-ciberataque_a1_1787617",
@@ -121,6 +132,17 @@
    "ent": "CGD",
    "g": "dbcce2fc",
    "gd": "2026-12-20"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "noticia",
+   "title": "\"Se foi uma máquina interna de um colaborador dentro da Fidelidade, houve um ransomware e eles não sabem, temos um problema grave\"",
+   "source": "CNN Portugal",
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOT3kzX2xfSHRtUDJCZ0MzWlVfUnRMRHM2TkhlOEFUN3dzNFlPNjlDYnRjRkgzTVZpZTJvaXJwQ0FHSnJzX2QzOVUyT0VidndpWldDUnA4UkRmTG5Ec1NWbnFiYks2WGRHeHVZZThpbFlVME1seklyNHNzZ1lTcVN3QlRfOXhkVGh6RWxUclltUWE5dk9mTUVScXhTWjJlUjZMbVMxX1NCNnU0UVlTLUoxMERobmNIb0tzWTJwakRFOFk3YVVGSmpFZzUtdFhKY0FIaEpnZ01XQkUzczBhSHd6U0ozUEZkVWQtNy1Ba3JsWWczNkVYaGxsTnlXVHdncnlLMjJZMFFXODE3VXpISVdkVV95WQ?oc=5",
+   "tp": "contexto",
+   "ent": "",
+   "g": "a722494e",
+   "gd": "2026-12-24"
   },
   {
    "date": "2026-12-23",
@@ -296,6 +318,17 @@
    "tp": "incidente",
    "ent": "IKEA",
    "g": "dbef1128",
+   "gd": "2026-12-23"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "noticia",
+   "title": "Caixa não explica natureza e origem do ciberataque",
+   "source": "Expresso",
+   "url": "https://expresso.pt/politica/2026-12-23-caixa-nao-explica-natureza-e-origem-do-ciberataque-4aeb51b9",
+   "tp": "contexto",
+   "ent": "",
+   "g": "347bf42a",
    "gd": "2026-12-23"
   },
   {
@@ -3428,12 +3461,12 @@
   {
    "date": "2026-10-12",
    "kind": "noticia",
-   "title": "Nem Portugal escapou: o que se passou no dia em que os supermercados europeus foram alvo de um ciberataque em \"grande escala\" - CNN Portugal",
+   "title": "Nem Portugal escapou: o que se passou no dia em que os supermercados europeus foram alvo de um ciberataque em \"grande escala\"",
    "source": "CNN Portugal",
    "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQQWVjMGxQVWdRNlpJbGh4T3ZBd21MSE1vczV3RGl2UEhhNmg4c3hTR05YRHZ1czBIbXh0bXV3RlhZWGlCLS01eEtVeWNZUDkzSEhsWGZsOGVBMUVRdUdwMXB4TW1zVkZFd0VLUE5jb0VzWUlxekQ3ZU52VmthWWh3bWtGdnZ2ZVNkd0dzcXN1U2lIRGdpa1ZOM1RRc2lkX1lTM3hVX3NRLUFvVzkxa1FIc1ZhYXBmRjVac0RJS2FKSXdZcnRMbERUSnIzd01kYnFJa1dnQUpGcDZqZXlNR0lSUkUzRG5uQ2Rha1NDYnBRWjdiUGwtbDVtTy1LTWI2M050NWlFNEhtZWJxRkRZUklXLWZJdnZpdHlvcVVHQnN4X1dfTjNNZDNhNWNmelRqQQ?oc=5",
    "tp": "incidente",
    "ent": "",
-   "g": "501b06c7",
+   "g": "f8f19f0f",
    "gd": "2026-10-12"
   },
   {
@@ -21630,82 +21663,82 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-24T13:32Z"
+   "ultimo_ok": "2026-12-24T13:36Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-24T13:32Z"
+   "ultimo_ok": "2026-12-24T13:36Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-24T13:32Z"
+   "ultimo_ok": "2026-12-24T13:36Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-24T13:32Z"
+   "ultimo_ok": "2026-12-24T13:36Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-24T13:32Z"
+   "ultimo_ok": "2026-12-24T13:36Z"
   },
   "Jornal de Negócios": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": "2026-12-24T13:00Z"
+   "ok": true,
+   "n": 20,
+   "ultimo_ok": "2026-12-24T13:36Z"
   },
   "SÁBADO": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": "2026-12-24T13:00Z"
+   "ok": true,
+   "n": 20,
+   "ultimo_ok": "2026-12-24T13:36Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-24T13:32Z"
+   "ultimo_ok": "2026-12-24T13:36Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-24T13:32Z"
+   "ultimo_ok": "2026-12-24T13:36Z"
   },
   "Diário de Notícias": {
    "ok": true,
    "n": 175,
-   "ultimo_ok": "2026-12-24T13:32Z"
+   "ultimo_ok": "2026-12-24T13:36Z"
   },
   "Jornal de Notícias": {
-   "ok": true,
-   "n": 273,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2026-12-24T13:32Z"
   },
   "TSF": {
-   "ok": true,
-   "n": 94,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2026-12-24T13:32Z"
   },
   "Expresso": {
    "ok": true,
    "n": 199,
-   "ultimo_ok": "2026-12-24T13:32Z"
+   "ultimo_ok": "2026-12-24T13:36Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-24T13:32Z"
+   "ultimo_ok": "2026-12-24T13:36Z"
   },
   "Público": {
    "ok": true,
    "n": 191,
-   "ultimo_ok": "2026-12-24T13:32Z"
+   "ultimo_ok": "2026-12-24T13:36Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 102,
-   "ultimo_ok": "2026-12-24T13:32Z"
+   "ultimo_ok": "2026-12-24T13:36Z"
   }
  }
 }
