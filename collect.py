@@ -221,8 +221,12 @@ def news_events(q):
         src_name = (src.text if src is not None else "") or ""
         if not pub:
             continue
+        try:
+            day = iso_day(parsedate_to_datetime(pub))
+        except (ValueError, TypeError, OverflowError):
+            continue
         ev = make_event(it.findtext("title") or "", (it.findtext("link") or "").strip(),
-                        iso_day(parsedate_to_datetime(pub)), src_name)
+                        day, src_name)
         if ev:
             events.append(ev)
     return events
@@ -551,7 +555,7 @@ def save_quarantine(prev=()):
     cur = list(prev)
     if QUARENTENA.exists():
         try:
-            cur = json.loads(QUARENTENA.read_text()).get("itens", [])
+            cur += json.loads(QUARENTENA.read_text()).get("itens", [])
         except Exception:
             pass
     seen, out = set(), []

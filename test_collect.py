@@ -1,0 +1,49 @@
+import json
+import tempfile
+import unittest
+from pathlib import Path
+from unittest.mock import patch
+
+import collect
+
+
+def item(title):
+    return {"date": "2026-01-02", "title": title, "source": "RTP", "url": "https://example.test/"}
+
+
+class QuarantineTests(unittest.TestCase):
+    def test_merge_preserves_persisted_and_legacy_deduplicates_and_respects_curation(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            out = root / "site" / "data.json"
+            out.parent.mkdir()
+            out.write_text(json.dumps({"events": [], "quarentena": [item("Persistido"), item("Duplicado"), item("Aprovado")]}))
+            legacy = root / "quarentena.json"
+            legacy.write_text(json.dumps({"itens": [item("Legado"), item("DUPLICADO"), item("Excluido")]}))
+            with patch.object(collect, "OUT", out), patch.object(collect, "QUARENTENA", legacy), \
+                 patch.object(collect, "_quar_new", [item("Novo")]), \
+                 patch.object(collect, "APROV", {("2026-01-02", collect._norm("Aprovado"))}), \
+                 patch.object(collect, "EXCL", {("2026-01-02", collect._norm("Excluido"))}), \
+                 patch.object(collect, "_health", {}):
+                collect.merge_save([])
+            persisted = json.loads(out.read_text())["quarentena"]
+            saved = json.loads(legacy.read_text())["itens"]
+            self.assertEqual(persisted, saved)
+            self.assertEqual({i["title"] for i in saved}, {"Persistido", "Duplicado", "Legado", "Novo"})
+
+
+class NewsTests(unittest.TestCase):
+    def test_invalid_date_skips_only_that_item(self):
+        rss = b'''<rss><channel>
+          <item><title>Ciberataque em Portugal</title><link>https://example.test/one</link><source>RTP</source><pubDate>bad date</pubDate></item>
+          <item><title>Ransomware em Portugal</title><link>https://example.test/two</link><source>RTP</source><pubDate>Mon, 02 Jan 2023 10:00:00 GMT</pubDate></item>
+        </channel></rss>'''
+        with patch.object(collect, "get", return_value=rss), patch.object(collect, "EXCL", set()), patch.object(collect, "APROV", set()):
+            events = collect.news_events("teste")
+        self.assertEqual(len(events), 1)
+        self.assertEqual(events[0]["url"], "https://example.test/two")
+        self.assertEqual(events[0]["date"], "2023-01-02")
+
+
+if __name__ == "__main__":
+    unittest.main()
