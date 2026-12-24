@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T22:44Z",
+ "generated": "2026-12-24T23:02Z",
  "events": [
   {
    "date": "2026-12-24",
@@ -158,6 +158,17 @@
   {
    "date": "2026-12-24",
    "kind": "noticia",
+   "title": "Ciberataque ao Banco Credibom expõe informação de clientes",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/nacional/artigo/ciberataque-ao-banco-credibom-expoe-informacao-de-clientes/18162460",
+   "tp": "incidente",
+   "ent": "Banco Credibom",
+   "g": "176f1b8e",
+   "gd": "2026-12-24"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "noticia",
    "title": "Ciberataque a plataforma externa do Credibom expõe informação de clientes",
    "source": "CNN Portugal",
    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNakF4ZzhPSDJuakpxVHBRdXBlM0VRS2ZzMTB6eTY2bDRrRll5cTZNR1BpU2hkZ2FmMmNxNmxfV05NMlpDR1ozQmI3OUdYck1GeWpZVnk2RXBDNWxXMHYxdVJENWVJNmdSUjZVbjBrbV9SVmE4ajdVXzBYN1RyUjI4bWNGUFBwa1NOeXBkZndVSHZYNXctYUJxYkVUMVdVMC1Pc2hLQUZwWU1OTm44OURQWnlIaUlmdjNDZEFsTzlBdldKVTV3em9ELWJmVmRtUlN2UzRZX1BySVpicHhveUFRUl9GRHhmdTdGMTZPelBFSENzd2swcG9B?oc=5",
@@ -308,6 +319,17 @@
    "ent": "",
    "g": "326b9d28",
    "gd": "2026-12-22"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "noticia",
+   "title": "\"Poderá ser utilizada indevidamente.\" Ciberataque expõe informação de clientes do Credibom",
+   "source": "TSF",
+   "url": "https://www.tsf.pt/sociedade/artigo/podera-ser-utilizada-indevidamente-ciberataque-expoe-informacao-de-clientes-do-credibom/18162467",
+   "tp": "contexto",
+   "ent": "",
+   "g": "0021f158",
+   "gd": "2026-12-24"
   },
   {
    "date": "2026-12-23",
@@ -24181,82 +24203,82 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-24T22:44Z"
+   "ultimo_ok": "2026-12-24T23:02Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-24T22:44Z"
+   "ultimo_ok": "2026-12-24T23:02Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-24T22:44Z"
+   "ultimo_ok": "2026-12-24T23:02Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-24T22:44Z"
+   "ultimo_ok": "2026-12-24T23:02Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-24T22:44Z"
+   "ultimo_ok": "2026-12-24T23:02Z"
   },
   "Jornal de Negócios": {
-   "ok": true,
-   "n": 20,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2026-12-24T22:44Z"
   },
   "SÁBADO": {
-   "ok": true,
-   "n": 20,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2026-12-24T22:44Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-24T22:44Z"
+   "ultimo_ok": "2026-12-24T23:02Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-24T22:44Z"
+   "ultimo_ok": "2026-12-24T23:02Z"
   },
   "Diário de Notícias": {
    "ok": true,
    "n": 158,
-   "ultimo_ok": "2026-12-24T22:44Z"
+   "ultimo_ok": "2026-12-24T23:02Z"
   },
   "Jornal de Notícias": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": "2026-12-24T17:32Z"
+   "ok": true,
+   "n": 222,
+   "ultimo_ok": "2026-12-24T23:02Z"
   },
   "TSF": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": "2026-12-24T17:32Z"
+   "ok": true,
+   "n": 90,
+   "ultimo_ok": "2026-12-24T23:02Z"
   },
   "Expresso": {
    "ok": true,
    "n": 199,
-   "ultimo_ok": "2026-12-24T22:44Z"
+   "ultimo_ok": "2026-12-24T23:02Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-24T22:44Z"
+   "ultimo_ok": "2026-12-24T23:02Z"
   },
   "Público": {
    "ok": true,
-   "n": 164,
-   "ultimo_ok": "2026-12-24T22:44Z"
+   "n": 163,
+   "ultimo_ok": "2026-12-24T23:02Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 102,
-   "ultimo_ok": "2026-12-24T22:44Z"
+   "ultimo_ok": "2026-12-24T23:02Z"
   }
  }
 }
