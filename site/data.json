@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T16:02Z",
+ "generated": "2026-12-24T16:32Z",
  "events": [
   {
    "date": "2026-12-24",
@@ -117,6 +117,17 @@
    "title": "CEO da Caixa admite “situação exigente” após ciberataque, mas diz que o banco não parou",
    "source": "ECO",
    "url": "https://eco.sapo.pt/2026/12/24/ceo-da-caixa-admite-situacao-exigente-apos-ciberataque-mas-diz-que-o-banco-nao-parou/",
+   "tp": "incidente",
+   "ent": "CGD",
+   "g": "dbcce2fc",
+   "gd": "2026-12-20"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "noticia",
+   "title": "CEO da CGD garante que ciberataque não teve impacto nas contas dos clientes ou do banco",
+   "source": "TSF",
+   "url": "https://www.tsf.pt/sociedade/artigo/ceo-da-cgd-garante-que-ciberataque-nao-teve-impacto-nas-contas-dos-clientes-ou-do-banco/18162502",
    "tp": "incidente",
    "ent": "CGD",
    "g": "dbcce2fc",
@@ -21770,27 +21781,27 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-24T16:02Z"
+   "ultimo_ok": "2026-12-24T16:32Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-24T16:02Z"
+   "ultimo_ok": "2026-12-24T16:32Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-24T16:02Z"
+   "ultimo_ok": "2026-12-24T16:32Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-24T16:02Z"
+   "ultimo_ok": "2026-12-24T16:32Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-24T16:02Z"
+   "ultimo_ok": "2026-12-24T16:32Z"
   },
   "Jornal de Negócios": {
    "ok": false,
@@ -21805,47 +21816,47 @@
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-24T16:02Z"
+   "ultimo_ok": "2026-12-24T16:32Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-24T16:02Z"
+   "ultimo_ok": "2026-12-24T16:32Z"
   },
   "Diário de Notícias": {
    "ok": true,
-   "n": 173,
-   "ultimo_ok": "2026-12-24T16:02Z"
+   "n": 171,
+   "ultimo_ok": "2026-12-24T16:32Z"
   },
   "Jornal de Notícias": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": "2026-12-24T14:32Z"
+   "ok": true,
+   "n": 266,
+   "ultimo_ok": "2026-12-24T16:32Z"
   },
   "TSF": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": "2026-12-24T14:32Z"
+   "ok": true,
+   "n": 91,
+   "ultimo_ok": "2026-12-24T16:32Z"
   },
   "Expresso": {
    "ok": true,
    "n": 199,
-   "ultimo_ok": "2026-12-24T16:02Z"
+   "ultimo_ok": "2026-12-24T16:32Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-24T16:02Z"
+   "ultimo_ok": "2026-12-24T16:32Z"
   },
   "Público": {
    "ok": true,
-   "n": 189,
-   "ultimo_ok": "2026-12-24T16:02Z"
+   "n": 186,
+   "ultimo_ok": "2026-12-24T16:32Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 102,
-   "ultimo_ok": "2026-12-24T16:02Z"
+   "ultimo_ok": "2026-12-24T16:32Z"
   }
  }
 }
