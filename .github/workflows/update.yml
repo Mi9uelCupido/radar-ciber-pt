@@ -9,7 +9,7 @@ on:
   workflow_dispatch: {}
   push:
     branches: [main]
-    paths: ["site/**", "collect.py", "cncs.py", "curadoria.json", ".github/workflows/**"]
+    paths: ["site/**", "collect.py", "classificar.py", "cncs.py", "curadoria.json", ".github/workflows/**"]
 
 permissions:
   contents: write     # commit do data.json

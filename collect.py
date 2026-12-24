@@ -55,7 +55,7 @@ _SUF = re.compile(r"(?:\s+[-–—|]\s+" + _LABELS + r")+\s*$", re.I)
 
 def has_pt(title):
     """Sinal português no título, ignorando sufixos de site/secção."""
-    return bool(PT_STRONG.search(_SUF.sub("", title).strip()))
+    return bool(PT_STRONG.search(re.sub(r"porto rico", "", _SUF.sub("", title), flags=re.I).strip()))
 # Só Portugal: um título que refira país/nacionalidade/região estrangeira só passa
 # se também tiver um sinal português forte.
 FOREIGN = re.compile(
@@ -408,6 +408,8 @@ def from_ransomware():
 
 import hashlib, unicodedata
 
+import classificar
+
 _STOP = set("""a o as os um uma uns umas de do da dos das em no na nos nas por para com sem sob
 sobre entre apos ate que se ao aos como mais menos muito ja nao sim foi ser sao esta estao ha
 tem teve vai vao pode podem diz dizem segundo apos ainda novo nova mesmo mesma outro outra""".split())
@@ -453,37 +455,52 @@ def _sig(title):
     return dist, ents
 
 
-def assign_groups(events, window_days=3):
-    """Agrupa notícias do mesmo incidente (±window_days e entidade em comum).
-    Acrescenta g (id do grupo) e gd (data do primeiro artigo). Ransomware: um grupo por registo."""
-    news = [e for e in events if e["kind"] == "noticia"]
-    news.sort(key=lambda e: (e["date"], e["title"]))
-    sigs = [_sig(e["title"]) for e in news]
+_DE_NOVO = re.compile(r"\bsegundo (em|ataque|ciber)|volta a ser alvo|novamente alvo|de novo alvo", re.I)
+
+
+def assign_groups(events, window_days=3, gap_days=21):
+    """Junta as notícias do mesmo caso e acrescenta:
+      tp  tipo do artigo (incidente | alerta | contexto), ver classificar.py
+      ent entidade atingida ("" se não identificada)
+      g   id do grupo; gd data do primeiro artigo.
+    Com entidade: mesma entidade, sem pausas maiores que gap_days. Sem entidade: pelo menos
+    2 palavras distintivas em comum em window_days. Nunca junta tipos diferentes.
+    Ransomware: um grupo por registo."""
     day = lambda s: datetime.strptime(s, "%Y-%m-%d").toordinal()
-    ords = [day(e["date"]) for e in news]
-    parent = list(range(len(news)))
-
-    def find(i):
-        while parent[i] != i:
-            parent[i] = parent[parent[i]]
-            i = parent[i]
-        return i
-
-    for i in range(len(news)):
-        for j in range(i + 1, len(news)):
-            if ords[j] - ords[i] > window_days:
+    news = sorted((e for e in events if e["kind"] == "noticia"), key=lambda e: (e["date"], e["title"]))
+    grupos, abertos, soltos = [], {}, []
+    for e in news:
+        e["tp"] = classificar.tipo(e["title"], e["date"])
+        e["ent"] = classificar.entidade(e["title"], e["date"]) if e["tp"] == "incidente" else ""
+        o = day(e["date"])
+        if e["ent"]:
+            g = abertos.get(e["ent"])
+            novo = bool(_DE_NOVO.search(e["title"]))
+            if g and o - g["fim"] <= gap_days and not (novo and not g["novo"] and o - g["ini"] >= 2):
+                g["ms"].append(e)
+                g["fim"], g["novo"] = o, g["novo"] or novo
+            else:
+                g = {"ms": [e], "ini": o, "fim": o, "novo": novo}
+                abertos[e["ent"]] = g
+                grupos.append(g)
+            continue
+        sig = _sig(e["title"])[0]
+        for g in reversed(soltos):
+            if o - g["fim"] > window_days:
+                continue
+            if g["tp"] == e["tp"] and any(len(sig & s) >= 2 or _norm(e["title"]) == n for s, n in g["sigs"]):
                 break
-            sd = sigs[i][0] & sigs[j][0]
-            se = sigs[i][1] & sigs[j][1]
-            if se or len(sd) >= 2:
-                parent[find(j)] = find(i)
-    members = {}
-    for i, e in enumerate(news):
-        members.setdefault(find(i), []).append(e)
-    for ms in members.values():
-        first = min(ms, key=lambda e: (e["date"], e["title"]))
+        else:
+            g = {"ms": [], "tp": e["tp"], "sigs": []}
+            soltos.append(g)
+            grupos.append(g)
+        g["ms"].append(e)
+        g["fim"] = o
+        g["sigs"].append((sig, _norm(e["title"])))
+    for g in grupos:
+        first = g["ms"][0]
         gid = hashlib.md5((first["date"] + first["title"]).encode()).hexdigest()[:8]
-        for e in ms:
+        for e in g["ms"]:
             e["g"], e["gd"] = gid, first["date"]
     for e in events:
         if e["kind"] != "noticia":
@@ -529,7 +546,7 @@ def merge_save(new):
         if key in seen:
             continue
         seen.add(key)
-        merged.append({k: v for k, v in e.items() if k not in ("g", "gd")})
+        merged.append({k: v for k, v in e.items() if k not in ("g", "gd", "tp", "ent")})
     merged = [e for e in merged if e["date"] >= "2016-01-01"]  # fora do intervalo do projeto
     assign_groups(merged)
     merged.sort(key=lambda e: (e["date"], e["kind"], e["title"]), reverse=True)
