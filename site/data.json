@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T16:32Z",
+ "generated": "2026-12-24T17:01Z",
  "events": [
   {
    "date": "2026-12-24",
@@ -187,6 +187,17 @@
    "ent": "",
    "g": "a722494e",
    "gd": "2026-12-24"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "noticia",
+   "title": "\"Portugal entrou no furacão dos ciberataques\". Fidelidade, Credibom e Top Atlântico alvos de incidentes informáticos",
+   "source": "TVI",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPa2RqSzhTQndJZENfcFVrLVhVYlIzcjVNUWNGTWlMakFPaW9DTEV1QnE4clJYZVRTR0RZTnZ3d0hlYzlQUGVrNmVsd2NzUU9lcFlRdlh0MlY3QkdnM0lpWXNVZzFKUVNnREM2Sk9zSzg1WTJvRlRRNGVqRmdfOHIzUkY4aHpoS1ZvQmRUa1U0QTJXQUs1LVkwcVNVcTRQLXE0WTZhdkFHY1V6TmtHOHVnOU9BZ2U3bzVvXzNtWnVtel9TQ1l1TlB5Wl84OFczSjVuMUN0NnFTTEl0WFhHbWI3YmFmdENqQ2I2N0dXbGswLVUwT1liTW13ZWd4OVEyN3lz?oc=5",
+   "tp": "contexto",
+   "ent": "",
+   "g": "326b9d28",
+   "gd": "2026-12-22"
   },
   {
    "date": "2026-12-23",
@@ -21027,6 +21038,12 @@
    "url": "https://www.rtp.pt/noticias/noticiario-antena1/14h-ciberataque-ao-banco-credibom-expoe-dados-de-clientes_a1_1787637"
   },
   {
+   "date": "2026-12-24",
+   "title": "&quot;É garantido que mensagens, contactos de Whatsapp ou mails de phishing vão aumentar significativamente&quot; após onda de ciberataques",
+   "source": "CNN Portugal",
+   "url": "https://cnnportugal.iol.pt/videos/e-garantido-que-mensagens-contactos-de-whatsapp-ou-mails-de-phishing-vao-aumentar-significativamente-apos-onda-de-ciberataques/6b2d47d90cf22114c912c490"
+  },
+  {
    "date": "2026-12-23",
    "title": "Governo prevê fim de ano “difícil” com ciber-ataques",
    "source": "Expresso",
@@ -21781,82 +21798,82 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-24T16:32Z"
+   "ultimo_ok": "2026-12-24T17:01Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-24T16:32Z"
+   "ultimo_ok": "2026-12-24T17:01Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-24T16:32Z"
+   "ultimo_ok": "2026-12-24T17:01Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-24T16:32Z"
+   "ultimo_ok": "2026-12-24T17:01Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-24T16:32Z"
+   "ultimo_ok": "2026-12-24T17:01Z"
   },
   "Jornal de Negócios": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": "2026-12-24T15:31Z"
+   "ok": true,
+   "n": 20,
+   "ultimo_ok": "2026-12-24T17:01Z"
   },
   "SÁBADO": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": "2026-12-24T15:31Z"
+   "ok": true,
+   "n": 20,
+   "ultimo_ok": "2026-12-24T17:01Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-24T16:32Z"
+   "ultimo_ok": "2026-12-24T17:01Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-24T16:32Z"
+   "ultimo_ok": "2026-12-24T17:01Z"
   },
   "Diário de Notícias": {
    "ok": true,
    "n": 171,
-   "ultimo_ok": "2026-12-24T16:32Z"
+   "ultimo_ok": "2026-12-24T17:01Z"
   },
   "Jornal de Notícias": {
-   "ok": true,
-   "n": 266,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2026-12-24T16:32Z"
   },
   "TSF": {
-   "ok": true,
-   "n": 91,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2026-12-24T16:32Z"
   },
   "Expresso": {
    "ok": true,
    "n": 199,
-   "ultimo_ok": "2026-12-24T16:32Z"
+   "ultimo_ok": "2026-12-24T17:01Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-24T16:32Z"
+   "ultimo_ok": "2026-12-24T17:01Z"
   },
   "Público": {
    "ok": true,
    "n": 186,
-   "ultimo_ok": "2026-12-24T16:32Z"
+   "ultimo_ok": "2026-12-24T17:01Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 102,
-   "ultimo_ok": "2026-12-24T16:32Z"
+   "ultimo_ok": "2026-12-24T17:01Z"
   }
  }
 }
