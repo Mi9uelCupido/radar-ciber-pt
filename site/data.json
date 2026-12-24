@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T12:32Z",
+ "generated": "2026-12-24T12:44Z",
  "events": [
   {
    "date": "2026-12-24",
@@ -22,6 +22,17 @@
    "ent": "",
    "g": "a2823293",
    "gd": "2026-12-24"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "noticia",
+   "title": "Cinco dias após ciberataque, aplicação e site da Caixa Geral de Depósitos estão disponíveis",
+   "source": "TSF",
+   "url": "https://www.tsf.pt/economia/artigo/cinco-dias-apos-ciberataque-aplicacao-e-site-da-caixa-geral-de-depositos-estao-disponiveis/18162431",
+   "tp": "incidente",
+   "ent": "CGD",
+   "g": "dbcce2fc",
+   "gd": "2026-12-20"
   },
   {
    "date": "2026-12-24",
@@ -19082,6 +19093,12 @@
    "url": "https://www.dn.pt/sociedade/revista-de-imprensa-oramento-ciberataques-e-a-morte-de-clint-eastwood-marcam-as-capas-dos-jornais"
   },
   {
+   "date": "2026-12-24",
+   "title": "12h. Fidelidade também alvo de \"ataque informático\"",
+   "source": "Observador",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-12h-2535/"
+  },
+  {
    "date": "2026-12-23",
    "title": "Caixa não explica natureza e origem do ciberataque",
    "source": "Expresso",
@@ -19122,82 +19139,82 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-24T12:32Z"
+   "ultimo_ok": "2026-12-24T12:44Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-24T12:32Z"
+   "ultimo_ok": "2026-12-24T12:44Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-24T12:32Z"
+   "ultimo_ok": "2026-12-24T12:44Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-24T12:32Z"
+   "ultimo_ok": "2026-12-24T12:44Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-24T12:32Z"
+   "ultimo_ok": "2026-12-24T12:44Z"
   },
   "Jornal de Negócios": {
-   "ok": true,
-   "n": 20,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2026-12-24T12:32Z"
   },
   "SÁBADO": {
-   "ok": true,
-   "n": 20,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2026-12-24T12:32Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-24T12:32Z"
+   "ultimo_ok": "2026-12-24T12:44Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-24T12:32Z"
+   "ultimo_ok": "2026-12-24T12:44Z"
   },
   "Diário de Notícias": {
    "ok": true,
    "n": 175,
-   "ultimo_ok": "2026-12-24T12:32Z"
+   "ultimo_ok": "2026-12-24T12:44Z"
   },
   "Jornal de Notícias": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": "2026-12-23T22:33Z"
+   "ok": true,
+   "n": 272,
+   "ultimo_ok": "2026-12-24T12:44Z"
   },
   "TSF": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": "2026-12-23T22:33Z"
+   "ok": true,
+   "n": 96,
+   "ultimo_ok": "2026-12-24T12:44Z"
   },
   "Expresso": {
    "ok": true,
    "n": 199,
-   "ultimo_ok": "2026-12-24T12:32Z"
+   "ultimo_ok": "2026-12-24T12:44Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-24T12:32Z"
+   "ultimo_ok": "2026-12-24T12:44Z"
   },
   "Público": {
    "ok": true,
    "n": 192,
-   "ultimo_ok": "2026-12-24T12:32Z"
+   "ultimo_ok": "2026-12-24T12:44Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 102,
-   "ultimo_ok": "2026-12-24T12:32Z"
+   "ultimo_ok": "2026-12-24T12:44Z"
   }
  }
 }
