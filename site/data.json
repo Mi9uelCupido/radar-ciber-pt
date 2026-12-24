@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T19:01Z",
+ "generated": "2026-12-24T19:30Z",
  "events": [
   {
    "date": "2026-12-24",
@@ -21601,6 +21601,12 @@
    "url": "https://cnnportugal.iol.pt/videos/e-garantido-que-mensagens-contactos-de-whatsapp-ou-mails-de-phishing-vao-aumentar-significativamente-apos-onda-de-ciberataques/6b2d47d90cf22114c912c490"
   },
   {
+   "date": "2026-12-24",
+   "title": "\"É garantido que mensagens, contactos de Whatsapp ou mails de phishing vão aumentar significativamente\" após onda de ciberataques",
+   "source": "CNN Portugal",
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxON0V1eGpxdGdIbDRxS0lsbWxSX0VVN19LNFcyN3JhVC16aU1YMWR0VUs0RkhpOF9xV0Y4cllLRWxKaVdIaWs5M2lVNWxRUXRPaC0xempCUkM1VDNCNVJrQWlOc0w3N0d2SzZ1SWw3RlN5S0tROGJXT19TODhCZFFWLUdPTHBLRi1BdU5nd2VsMDJadHVCY3dRWXFQNFBYTktTZVNoMUpjQm0wYXk2Y3YzU2NUUXV1ak13Sl9mdTlGMkpkOW1fT0NuWEJQbnA5dFEyYzNvR0FjMV9NeU4wb28tM20wVldONWpfYXRMWUdoTUhMUHhzWmRvOWpZc29ubkNra3h5YlpxQ2w1X1pWVmhRUzJpUQ?oc=5"
+  },
+  {
    "date": "2026-12-23",
    "title": "Governo prevê fim de ano “difícil” com ciber-ataques",
    "source": "Expresso",
@@ -22499,52 +22505,52 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-24T19:01Z"
+   "ultimo_ok": "2026-12-24T19:30Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-24T19:01Z"
+   "ultimo_ok": "2026-12-24T19:30Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-24T19:01Z"
+   "ultimo_ok": "2026-12-24T19:30Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-24T19:01Z"
+   "ultimo_ok": "2026-12-24T19:30Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-24T19:01Z"
+   "ultimo_ok": "2026-12-24T19:30Z"
   },
   "Jornal de Negócios": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-24T19:01Z"
+   "ultimo_ok": "2026-12-24T19:30Z"
   },
   "SÁBADO": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-24T19:01Z"
+   "ultimo_ok": "2026-12-24T19:30Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-24T19:01Z"
+   "ultimo_ok": "2026-12-24T19:30Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-24T19:01Z"
+   "ultimo_ok": "2026-12-24T19:30Z"
   },
   "Diário de Notícias": {
    "ok": true,
-   "n": 161,
-   "ultimo_ok": "2026-12-24T19:01Z"
+   "n": 162,
+   "ultimo_ok": "2026-12-24T19:30Z"
   },
   "Jornal de Notícias": {
    "ok": false,
@@ -22559,22 +22565,22 @@
   "Expresso": {
    "ok": true,
    "n": 199,
-   "ultimo_ok": "2026-12-24T19:01Z"
+   "ultimo_ok": "2026-12-24T19:30Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-24T19:01Z"
+   "ultimo_ok": "2026-12-24T19:30Z"
   },
   "Público": {
    "ok": true,
-   "n": 184,
-   "ultimo_ok": "2026-12-24T19:01Z"
+   "n": 181,
+   "ultimo_ok": "2026-12-24T19:30Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 102,
-   "ultimo_ok": "2026-12-24T19:01Z"
+   "ultimo_ok": "2026-12-24T19:30Z"
   }
  }
 }
