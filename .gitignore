@@ -5,3 +5,4 @@ gh_token
 __pycache__/
 .backfill_state.json
 .arquivo_state.json
+.sitemap_cache/
