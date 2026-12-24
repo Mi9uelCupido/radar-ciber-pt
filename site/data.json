@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T22:40Z",
+ "generated": "2026-12-24T22:41Z",
  "events": [
   {
    "date": "2026-12-24",
@@ -24587,53 +24587,53 @@
  "fontes": {
   "Google Notícias": {
    "ok": true,
-   "n": 6,
-   "ultimo_ok": "2026-12-24T22:30Z"
+   "n": 4,
+   "ultimo_ok": "2026-12-24T22:41Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-24T22:30Z"
+   "ultimo_ok": "2026-12-24T22:41Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-24T22:30Z"
+   "ultimo_ok": "2026-12-24T22:41Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-24T22:30Z"
+   "ultimo_ok": "2026-12-24T22:41Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-24T22:30Z"
+   "ultimo_ok": "2026-12-24T22:41Z"
   },
   "Jornal de Negócios": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-24T22:30Z"
+   "ultimo_ok": "2026-12-24T22:41Z"
   },
   "SÁBADO": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-24T22:30Z"
+   "ultimo_ok": "2026-12-24T22:41Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-24T22:30Z"
+   "ultimo_ok": "2026-12-24T22:41Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-24T22:30Z"
+   "ultimo_ok": "2026-12-24T22:41Z"
   },
   "Diário de Notícias": {
    "ok": true,
    "n": 158,
-   "ultimo_ok": "2026-12-24T22:30Z"
+   "ultimo_ok": "2026-12-24T22:41Z"
   },
   "Jornal de Notícias": {
    "ok": false,
@@ -24648,22 +24648,22 @@
   "Expresso": {
    "ok": true,
    "n": 199,
-   "ultimo_ok": "2026-12-24T22:30Z"
+   "ultimo_ok": "2026-12-24T22:41Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-24T22:30Z"
+   "ultimo_ok": "2026-12-24T22:41Z"
   },
   "Público": {
    "ok": true,
-   "n": 165,
-   "ultimo_ok": "2026-12-24T22:30Z"
+   "n": 164,
+   "ultimo_ok": "2026-12-24T22:41Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 102,
-   "ultimo_ok": "2026-12-24T22:30Z"
+   "ultimo_ok": "2026-12-24T22:41Z"
   }
  }
 }
