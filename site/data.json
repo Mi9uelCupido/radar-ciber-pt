@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T15:00Z",
+ "generated": "2026-12-24T15:30Z",
  "events": [
   {
    "date": "2026-12-24",
@@ -906,6 +906,17 @@
   {
    "date": "2026-12-21",
    "kind": "noticia",
+   "title": "Ciberataque à Caixa Geral de Depósitos: \"Não haverá uma relação direta entre o que passou na sexta-feira e no domingo\"",
+   "source": "CNN Portugal",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPY2ZYaXQ1M0p0ZHN4bUl1Q1Rya1JNUE0wUXE0YlFoX2tYcVlGeU1rNm1JNEl5cG1sOFE2aVNDajd2bVVRUHVobGRFVFNHWmtMcDQ2Nnl4bVY3dk9aNzhjb2Jpd1p1MlliTnZPb3JYbnlWV0NKaWp6SGFRSXg5R1JQSDJVc1VlRFFuN0lFNEU2WlhXWWViSWJCNUhMTWFDX242UFJKYlMzVXJ5VG1wOThULTVCeEpIbE9la3NtMUVZT0JmRWdxaWo0dDltUWx4Mi1OOVNxcmRsakktYlNEc0VjVTBuRVhhQmdqV0FGcFZyNE5tWkp6a0xRQnZwYlkwSTJYbU5ETw?oc=5",
+   "tp": "incidente",
+   "ent": "CGD",
+   "g": "dbcce2fc",
+   "gd": "2026-12-20"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "noticia",
    "title": "Ciberataque à Caixa Geral de Depósitos. Serviços digitais deverão ser restabelecidos até quarta-feira",
    "source": "RTP",
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObFIyZHduVmUxN1IxbzlNX082YWVCel9NeHlpa2pPeHNEeEdNdGFpNTRfZ2pXcmFFOTI3emVRemJzQWdSdDc0aU5jbzczaklhSS1CYWtjQlpqVlJQM2NLTDllMTN5amlpWVUtUDFVWXVpVzVWS1cwaVpQRWFIbHRhSTlnM1p5bkNEeGdtV1lfc04tZENwX1ZCQ1Q3LVRiZ05Na1duVDVheFNITmtoUUY5T2piMGlVS2otSG1GUXNvY2lwT29NMWFqQzVxV0VJT2Z1ZVByVU1NRGVRUQ?oc=5",
@@ -953,6 +964,17 @@
    "title": "Ciberataque à CGD: \"não há indícios de entrada nas contas e fuga de dados\"",
    "source": "SIC Notícias",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOE5heHpsWTZZVWR6S2czRkFQUUJEbFlJS0JZZHY1bnRIbTktLUlIazVaeC1wM29sSDluUWlBMTgtaGpVTWd5d0hQbTE4STlod1o5YXRRM2c2V2NKZm1RZlFHcHdKLS1DSk82OWpjTTdneXNjT0JNOVFfUGNhTXZfVG1neG91RW1rT2V6OHd0Tk55V3dkQ3FaaTU2ZFpmSWJuU2NoSmxLaWVDNWJIaUYwbjkzcGV6ak9fQWdyYkFWXy1rNnc?oc=5",
+   "tp": "incidente",
+   "ent": "CGD",
+   "g": "dbcce2fc",
+   "gd": "2026-12-20"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "noticia",
+   "title": "Ciberataque à CGD revela que há \"um potencial de disrupção muito elevado caso haja um ataque em todas as frentes\"",
+   "source": "CNN Portugal",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMmhzRzVqa2dPVmNUcE8zNmxhYnhzWkY5TEp0SzllSDJjS0o5RzQ0dXRMc3NXYklEV0h1R21iMWN3TTNFVGlXa2EwWGl2VDg5NGJEU0huSEhBMlZFOEczZUMwNjU1dVNHYjJTLWtTTFRHRHVhM0dhYkk1TnF3bWNrQ1ZCZDVuTzVBRzdfbFNiVUxnQW82a0w5YmRQV0JwZy1kcWlrWE81NV9Yc3VSSHRvM1k4Ym9ia05tYy03ZlBlSDdjSFdYTGxPb2JJejRzeUFueS1BUUM3NEpOTEphR0xDOGNVbnNkXzBkZ1NWaV9zeTRfa0M1QXJmY0NUU0I0UjQ?oc=5",
    "tp": "incidente",
    "ent": "CGD",
    "g": "dbcce2fc",
@@ -21737,52 +21759,52 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-24T15:00Z"
+   "ultimo_ok": "2026-12-24T15:30Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-24T15:00Z"
+   "ultimo_ok": "2026-12-24T15:30Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-24T15:00Z"
+   "ultimo_ok": "2026-12-24T15:30Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-24T15:00Z"
+   "ultimo_ok": "2026-12-24T15:30Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-24T15:00Z"
+   "ultimo_ok": "2026-12-24T15:30Z"
   },
   "Jornal de Negócios": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-24T15:00Z"
+   "ultimo_ok": "2026-12-24T15:30Z"
   },
   "SÁBADO": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-24T15:00Z"
+   "ultimo_ok": "2026-12-24T15:30Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-24T15:00Z"
+   "ultimo_ok": "2026-12-24T15:30Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-24T15:00Z"
+   "ultimo_ok": "2026-12-24T15:30Z"
   },
   "Diário de Notícias": {
    "ok": true,
    "n": 175,
-   "ultimo_ok": "2026-12-24T15:00Z"
+   "ultimo_ok": "2026-12-24T15:30Z"
   },
   "Jornal de Notícias": {
    "ok": false,
@@ -21797,22 +21819,22 @@
   "Expresso": {
    "ok": true,
    "n": 199,
-   "ultimo_ok": "2026-12-24T15:00Z"
+   "ultimo_ok": "2026-12-24T15:30Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-24T15:00Z"
+   "ultimo_ok": "2026-12-24T15:30Z"
   },
   "Público": {
    "ok": true,
-   "n": 191,
-   "ultimo_ok": "2026-12-24T15:00Z"
+   "n": 190,
+   "ultimo_ok": "2026-12-24T15:30Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 102,
-   "ultimo_ok": "2026-12-24T15:00Z"
+   "ultimo_ok": "2026-12-24T15:30Z"
   }
  }
 }
