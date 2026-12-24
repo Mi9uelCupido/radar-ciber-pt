@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T23:02Z",
+ "generated": "2026-12-24T23:30Z",
  "events": [
   {
    "date": "2026-12-24",
@@ -22501,6 +22501,12 @@
    "url": "https://eco.sapo.pt/2026/12/21/bce-aconselha-pequena-reserva-de-dinheiro-em-casa-face-a-aumento-de-ciberataques/"
   },
   {
+   "date": "2026-12-21",
+   "title": "Inteligência artificial está a tornar os ciberataques aos bancos mais perigosos. \"É uma corrida contra o tempo\"",
+   "source": "CNN Portugal",
+   "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQOEt6UTQyem9BUWdudUxtNE5BUDFLd1djSWFMNF9nbHBhUFFFNEZLUXdGRFhVRzl0V0htaFNzeDN6aHhkajRnY2hGNTl6alEyMkFPSjM5SHNtN1RvVWs5VnlyU2dWY2hJSXFoekVTY3JOT1ZNMnZWREJRV1dNN1NfZUtlTjNyeEVWM2Q3dXdQcGU1TEdpU2VrdVpjS3I1Y1lxU0hXUG5HcVY0S0hYUG5zZElSNWxLX0h5QzlOTXc3Tkd4OXNpcjhhVy13SURKVzA3VlJ3N2RJSG5GckhMbzFhSEJYV2VEdkdNVmJmeWllMHN0emhYOEF6bC1CaS0zSjJRSFQzQzBhRnZMYjJqdUFmdVlsLTRQZ09adEFiWU5sOVFjdlJkbDkySEVOUGhQXy1vV09JdVFJQ1RnMF8yenc?oc=5"
+  },
+  {
    "date": "2026-12-20",
    "title": "Ciberataque ao governo de Alberta expõe dados de 350 mil habitantes",
    "source": "Jornal de Notícias",
@@ -24203,82 +24209,82 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-24T23:02Z"
+   "ultimo_ok": "2026-12-24T23:30Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-24T23:02Z"
+   "ultimo_ok": "2026-12-24T23:30Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-24T23:02Z"
+   "ultimo_ok": "2026-12-24T23:30Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-24T23:02Z"
+   "ultimo_ok": "2026-12-24T23:30Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-24T23:02Z"
+   "ultimo_ok": "2026-12-24T23:30Z"
   },
   "Jornal de Negócios": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": "2026-12-24T22:44Z"
+   "ok": true,
+   "n": 20,
+   "ultimo_ok": "2026-12-24T23:30Z"
   },
   "SÁBADO": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": "2026-12-24T22:44Z"
+   "ok": true,
+   "n": 20,
+   "ultimo_ok": "2026-12-24T23:30Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-24T23:02Z"
+   "ultimo_ok": "2026-12-24T23:30Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-24T23:02Z"
+   "ultimo_ok": "2026-12-24T23:30Z"
   },
   "Diário de Notícias": {
    "ok": true,
    "n": 158,
-   "ultimo_ok": "2026-12-24T23:02Z"
+   "ultimo_ok": "2026-12-24T23:30Z"
   },
   "Jornal de Notícias": {
-   "ok": true,
-   "n": 222,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2026-12-24T23:02Z"
   },
   "TSF": {
-   "ok": true,
-   "n": 90,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2026-12-24T23:02Z"
   },
   "Expresso": {
    "ok": true,
    "n": 199,
-   "ultimo_ok": "2026-12-24T23:02Z"
+   "ultimo_ok": "2026-12-24T23:30Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-24T23:02Z"
+   "ultimo_ok": "2026-12-24T23:30Z"
   },
   "Público": {
    "ok": true,
-   "n": 163,
-   "ultimo_ok": "2026-12-24T23:02Z"
+   "n": 162,
+   "ultimo_ok": "2026-12-24T23:30Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 102,
-   "ultimo_ok": "2026-12-24T23:02Z"
+   "ultimo_ok": "2026-12-24T23:30Z"
   }
  }
 }
