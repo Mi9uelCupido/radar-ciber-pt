@@ -6,8 +6,9 @@ Regras para não aceitar disparates:
   - só o total do ano anterior ao da notícia, nunca valores parciais ("até dia X");
   - a frase tem de referir o CERT.PT ou o CNCS e não pode incluir a deteção automática;
   - o valor tem de ficar entre 0,6 e 2,5 vezes o anterior e bater certo com a percentagem,
-    quando a notícia a dá; anos já preenchidos nunca são alterados.
-Enquanto não houver relatório, a página mostra só as ocorrências que encontrámos.
+    quando a notícia a dá; valores de um relatório nunca são alterados; os que o CNCS deu à
+    imprensa (2025 e 2026) são substituídos quando o relatório sair.
+Nos anos seguintes, sem relatório a página mostra só as ocorrências que encontrámos.
 """
 import html, json, re
 from pathlib import Path
@@ -60,7 +61,7 @@ def extrair(txt, publicado):
 def aceitar(j, ano, total, parcial, perc, url, fonte, dia):
     y, serie = str(ano), j["serie"]
     anteriores = [int(k) for k in serie if int(k) < ano]
-    if parcial or y in serie or not anteriores:
+    if parcial or not anteriores or (y in serie and j["origem"].get(y) != "declaracao"):
         return False
     base = max(anteriores)
     razao = total / serie[str(base)]
@@ -69,7 +70,8 @@ def aceitar(j, ano, total, parcial, perc, url, fonte, dia):
         return False
     if saltos == 1 and perc is not None and abs((razao - 1) * 100 - perc) > 2:
         return False
-    serie[y], j["origem"][y] = total, "relatorio"
+    serie[y], j["origem"][y] = total, "relatorio"   # substitui o valor dado antes à imprensa
+    j.get("parcial", {}).pop(y, None)
     j.setdefault("fontes_extra", {})[y] = {"fonte": f"Relatório do CNCS, citado por {fonte} em {dia}", "url": url}
     return True
 
