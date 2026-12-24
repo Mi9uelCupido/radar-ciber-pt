@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T12:50Z",
+ "generated": "2026-12-24T12:52Z",
  "events": [
   {
    "date": "2026-12-24",
@@ -19138,28 +19138,28 @@
  "fontes": {
   "Google Notícias": {
    "ok": true,
-   "n": 6,
-   "ultimo_ok": "2026-12-24T12:50Z"
+   "n": 5,
+   "ultimo_ok": "2026-12-24T12:52Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-24T12:50Z"
+   "ultimo_ok": "2026-12-24T12:52Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-24T12:50Z"
+   "ultimo_ok": "2026-12-24T12:52Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-24T12:50Z"
+   "ultimo_ok": "2026-12-24T12:52Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-24T12:50Z"
+   "ultimo_ok": "2026-12-24T12:52Z"
   },
   "Jornal de Negócios": {
    "ok": false,
@@ -19174,47 +19174,47 @@
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-24T12:50Z"
+   "ultimo_ok": "2026-12-24T12:52Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-24T12:50Z"
+   "ultimo_ok": "2026-12-24T12:52Z"
   },
   "Diário de Notícias": {
    "ok": true,
-   "n": 174,
-   "ultimo_ok": "2026-12-24T12:50Z"
+   "n": 175,
+   "ultimo_ok": "2026-12-24T12:52Z"
   },
   "Jornal de Notícias": {
    "ok": true,
-   "n": 271,
-   "ultimo_ok": "2026-12-24T12:50Z"
+   "n": 272,
+   "ultimo_ok": "2026-12-24T12:52Z"
   },
   "TSF": {
    "ok": true,
    "n": 96,
-   "ultimo_ok": "2026-12-24T12:50Z"
+   "ultimo_ok": "2026-12-24T12:52Z"
   },
   "Expresso": {
    "ok": true,
    "n": 199,
-   "ultimo_ok": "2026-12-24T12:50Z"
+   "ultimo_ok": "2026-12-24T12:52Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-24T12:50Z"
+   "ultimo_ok": "2026-12-24T12:52Z"
   },
   "Público": {
    "ok": true,
    "n": 190,
-   "ultimo_ok": "2026-12-24T12:50Z"
+   "ultimo_ok": "2026-12-24T12:52Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 102,
-   "ultimo_ok": "2026-12-24T12:50Z"
+   "ultimo_ok": "2026-12-24T12:52Z"
   }
  }
 }
