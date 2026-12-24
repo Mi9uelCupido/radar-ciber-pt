@@ -1,6 +1,15 @@
 {
- "generated": "2026-12-23T22:33Z",
+ "generated": "2026-12-24T01:37Z",
  "events": [
+  {
+   "date": "2026-12-24",
+   "kind": "noticia",
+   "title": "Houve um ciberataque por dia a bancos em Portugal em Dezembro",
+   "source": "Público",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBkQ2RpS1R6dXRWcFlvYzJpY05TM3R1Vm5LU1JVUDB6TnRLVTdvSVpNd0pkaGZQNUJVa2Y3Yjd4c09HSE9LQVJmMWNEdzdWd29IQXNhUVRoMmppUGNfUlVUSV9n?oc=5",
+   "g": "dbcce2fc",
+   "gd": "2026-12-20"
+  },
   {
    "date": "2026-12-23",
    "kind": "noticia",
@@ -2524,6 +2533,15 @@
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVS1Db0dJbF9DZ2F2Q2tMOTdFenFJLWw1NWRlTGNoVXFhLS01eDZ0V2tpazVxYURwaVV6VkVRQ21aS3U5NDU3bmJ6eWlYTzdjRjNRdE5FdnUxTUh1dHZ1MnNkdmROZUM2d2hLcGlFTjhuQTB1eVQ3WXdFczZwV2VUNURfV01RMFJjWUU0M1c5Uko1Z096RW5hYkkxenpfcmtuZS1YcWpSRHJvNmMxQVV3WWhIZVBGVm1BQnVIRFhVeUF4cTdDbGgtcjFvNVdpSTNVdEZpYTVR?oc=5",
    "g": "b56d21e3",
    "gd": "2026-03-11"
+  },
+  {
+   "date": "2026-02-25",
+   "kind": "noticia",
+   "title": "Portuguesa TensorOps cria ‘exército de agentes IA’ contra ciberataques para unicórnio Armis",
+   "source": "ECO",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPY0VOZzYtQ29GOENyM3VDZ2hiV2FkYklPQmYtSHZqaHpOZnVKZTNCMTdaMmZpZ1VTZkFZUEI4clNITUFqTUVIVldrZl9RSnlxZ3FycHQ1NlRTaU5EUXhrWndTZ2NIaUF0TnVtWnNGZGEwLTU2NWhVZ3JqeExpdFZsR3lQbDZ6QUk2TjRDVHljUlI3WFRtb1ZoYy1jbmduZlNrUjVjT00tSVlocHlLanhtUmxoQWp1b3ZMb1NZOFBn?oc=5",
+   "g": "9775c9f8",
+   "gd": "2026-02-25"
   },
   {
    "date": "2026-02-10",
@@ -15728,87 +15746,112 @@
    "gd": "2016-02-22"
   }
  ],
- "quarentena": [],
+ "quarentena": [
+  {
+   "date": "2026-12-23",
+   "title": "Caixa não explica natureza e origem do ciberataque",
+   "source": "Expresso",
+   "url": "https://expresso.pt/politica/2026-12-23-caixa-nao-explica-natureza-e-origem-do-ciberataque-4aeb51b9"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Governo prevê fim de ano “difícil” com ciber-ataques",
+   "source": "Expresso",
+   "url": "https://expresso.pt/politica/2026-12-23-governo-preve-fim-de-ano-dificil-com-ciber-ataques-d8504bcb"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Contas públicas, ciberataques e energia nos Altos e Baixos da Economia",
+   "source": "Expresso",
+   "url": "https://expresso.pt/semanario/primeiro/em-destaque/altos--baixos/2026-12-23-contas-publicas-ciberataques-e-energia-nos-altos-e-baixos-da-economia-9c967655"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Ciberataques a grandes organizações e empresas multiplicam-se por todo o mundo",
+   "source": "CNN Portugal",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORzcxeWJndmlFeFZqcTVnRjVLY1lVOEpIcFIwZGFLZmxxTnNTSFpDZV8zdU8xR09oLTk5V2t2TzZ2X01JWlo3UFpYaC1xQXUtaXdRN2J2R000N2ZTbEMtVDhzX3FKSDJsOEZ4eFpLS0JIa3dYLUxwYnRPS1JrZmZtckpmS1BiSWh1cG8tRVktSjYyZzBXMTF0Q05za1lnNW1OZjN4Q1JfWVF4dGZ2VEsxSXhrQktMdGk4ODRYeWk2eVlUcFluRVdEMDR5SU1vNVdKQlg0?oc=5"
+  }
+ ],
  "fontes": {
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-23T22:33Z"
+   "ultimo_ok": "2026-12-24T01:37Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-23T22:33Z"
+   "ultimo_ok": "2026-12-24T01:37Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-23T22:33Z"
+   "ultimo_ok": "2026-12-24T01:37Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-23T22:33Z"
+   "ultimo_ok": "2026-12-24T01:37Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-23T22:33Z"
+   "ultimo_ok": "2026-12-24T01:37Z"
   },
   "Jornal de Negócios": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": "2026-12-23T22:28Z"
+   "ok": true,
+   "n": 20,
+   "ultimo_ok": "2026-12-24T01:37Z"
   },
   "SÁBADO": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": "2026-12-23T22:28Z"
+   "ok": true,
+   "n": 20,
+   "ultimo_ok": "2026-12-24T01:37Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-23T22:33Z"
+   "ultimo_ok": "2026-12-24T01:37Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-23T22:33Z"
+   "ultimo_ok": "2026-12-24T01:37Z"
   },
   "Diário de Notícias": {
    "ok": true,
-   "n": 163,
-   "ultimo_ok": "2026-12-23T22:33Z"
+   "n": 174,
+   "ultimo_ok": "2026-12-24T01:37Z"
   },
   "Jornal de Notícias": {
-   "ok": true,
-   "n": 268,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2026-12-23T22:33Z"
   },
   "TSF": {
-   "ok": true,
-   "n": 112,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2026-12-23T22:33Z"
   },
   "Expresso": {
    "ok": true,
-   "n": 198,
-   "ultimo_ok": "2026-12-23T22:33Z"
+   "n": 199,
+   "ultimo_ok": "2026-12-24T01:37Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-23T22:33Z"
+   "ultimo_ok": "2026-12-24T01:37Z"
   },
   "Público": {
    "ok": true,
-   "n": 196,
-   "ultimo_ok": "2026-12-23T22:33Z"
+   "n": 193,
+   "ultimo_ok": "2026-12-24T01:37Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 102,
-   "ultimo_ok": "2026-12-23T22:33Z"
+   "ultimo_ok": "2026-12-24T01:37Z"
   }
  }
 }
