@@ -1,12 +1,13 @@
-"""Atualiza sozinho os números oficiais do CERT.PT (site/cert-pt.json) a partir das notícias.
+"""Atualiza sozinho os incidentes anuais do CERT.PT quando sai o relatório do CNCS.
 
-Quando a recolha vê um título sobre incidentes do CERT.PT/CNCS, abre o artigo e procura
-"em AAAA ... N incidentes". Regras para não aceitar disparates:
-  - a frase tem de referir o CERT.PT ou o CNCS e não pode ser sobre deteção automática incluída;
-  - o total de um ano só é aceite a partir do ano seguinte; durante o ano só com "até <dia> de <mês>";
-  - o valor tem de ficar entre 0,6 e 2,5 vezes o do ano anterior e, se a notícia der a
-    percentagem face ao ano anterior, bater certo com ela (2 pontos de margem);
-  - valores vindos do relatório do CNCS nunca são alterados.
+O site do CNCS costuma recusar programas, por isso lê-se a notícia sobre o relatório.
+Regras para não aceitar disparates:
+  - o artigo tem de falar do relatório (Riscos e Conflitos / relatório de cibersegurança);
+  - só o total do ano anterior ao da notícia, nunca valores parciais ("até dia X");
+  - a frase tem de referir o CERT.PT ou o CNCS e não pode incluir a deteção automática;
+  - o valor tem de ficar entre 0,6 e 2,5 vezes o anterior e bater certo com a percentagem,
+    quando a notícia a dá; anos já preenchidos nunca são alterados.
+Enquanto não houver relatório, a página mostra só as ocorrências que encontrámos.
 """
 import html, json, re
 from pathlib import Path
@@ -28,9 +29,14 @@ def texto(pagina):
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", pagina)))
 
 
+RELATORIO = re.compile(r"riscos (&|e) conflitos|relat[óo]rio[^.]{0,40}ciberseguran", re.I)
+
+
 def extrair(txt, publicado):
     """[(ano, total, "DD/MM" ou "", percentagem ou None)] afirmados no texto."""
     out, ano_pub = [], int(publicado[:4])
+    if not RELATORIO.search(txt):
+        return out
     for f in re.split(r"(?<=[a-zà-ÿ\"”)])\. |(?<=\d)\. (?=[A-ZÀ-Ý])", txt):
         if not re.search(r"cert\.pt|centro nacional de ciberseguran|\bcncs\b", f, re.I):
             continue
@@ -44,7 +50,7 @@ def extrair(txt, publicado):
         ano, total = int(a.group(1)), int(re.sub(r"\D", "", n.group(1)))
         ate = re.search(r"até (?:ao dia |a )?(\d{1,2}) de (%s)" % "|".join(MESES), f, re.I)
         parcial = f"{int(ate.group(1)):02d}/{MESES.index(ate.group(2).lower()) + 1:02d}" if ate else ""
-        if (ano == ano_pub and not parcial) or ano > ano_pub or ano < ano_pub - 1:
+        if parcial or ano != ano_pub - 1:
             continue
         p = re.search(r"(mais|aumento de(?: cerca de)?|menos)\s+(\d{1,3})\s?%", f)
         out.append((ano, total, parcial, (-1 if p.group(1) == "menos" else 1) * int(p.group(2)) if p else None))
@@ -52,25 +58,19 @@ def extrair(txt, publicado):
 
 
 def aceitar(j, ano, total, parcial, perc, url, fonte, dia):
-    y, serie, origem = str(ano), j["serie"], j["origem"]
-    antes = serie.get(str(ano - 1))
-    if not antes or origem.get(y) == "relatorio" or str(ano - 1) in j.get("parcial", {}):
+    y, serie = str(ano), j["serie"]
+    anteriores = [int(k) for k in serie if int(k) < ano]
+    if parcial or y in serie or not anteriores:
         return False
-    if perc is not None and abs((total / antes - 1) * 100 - perc) > 2:
+    base = max(anteriores)
+    razao = total / serie[str(base)]
+    saltos = ano - base
+    if not 0.6 ** saltos <= razao <= 2.5 ** saltos:
         return False
-    if not parcial and not 0.6 <= total / antes <= 2.5 or total / antes > 2.5:
+    if saltos == 1 and perc is not None and abs((razao - 1) * 100 - perc) > 2:
         return False
-    if y in serie:
-        velho = j.get("parcial", {}).get(y, "")
-        if not velho:                       # já há total final: não mexer
-            return False
-        if parcial and (parcial[3:] + parcial[:2] <= velho[3:] + velho[:2] or total < serie[y]):
-            return False
-    serie[y], origem[y] = total, "declaracao"
-    j.setdefault("parcial", {}).pop(y, None)
-    if parcial:
-        j["parcial"][y] = parcial
-    j.setdefault("fontes_extra", {})[y] = {"fonte": f"CNCS, citado por {fonte} em {dia}", "url": url, "auto": True}
+    serie[y], j["origem"][y] = total, "relatorio"
+    j.setdefault("fontes_extra", {})[y] = {"fonte": f"Relatório do CNCS, citado por {fonte} em {dia}", "url": url}
     return True
 
 
