@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T11:42Z",
+ "generated": "2026-12-24T12:15Z",
  "events": [
   {
    "date": "2026-12-24",
@@ -15839,58 +15839,64 @@
    "title": "Todas as empresas alvo de ciberataque \"comunicam da mesma forma\": \"Não dizem a verdade, dizem 'o site está em manutenção'\"",
    "source": "CNN Portugal",
    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPZ0xZNmlYMm9uaEVGNmxacTQzQW9UMTFqVWJkT1FhSFUzN3FQMWNQa21yZTIxOWctTXUwMk51N0hybWNsX3VZdlZUVW16X09oQjUzR1Q3dnZNbG1WcXNnenlVVkkxSnZqY3JpVmo1SFNsTElmdW9RNndkbWpvZThQSUZvQmc2RHFWbEdZQ19GVlpJRmFyTldZRGhRY1BVTElWOUJPZXFVYXdqTjl5RWt4cXRsZ3dQeGJHazFhelIwMklacjV3VGxUWXFwcWs3eGo4WkNOSExqZkVRN1BINUhMNFEwbXk3azBZZkRTQW5nTm1SbTVIVktHX2RUeVFuRlpodG5N?oc=5"
+  },
+  {
+   "date": "2026-04-16",
+   "title": "Ataque informático expõe dados da Navigator na \"darkweb\"",
+   "source": "Jornal de Negócios",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZks1TndySVZOSUJVSVU5WHA1UGlmc050QTY1aHM5Y1MwMlFHelllajRpMmd3WTFodW00SG5lSUtEQnYwV0U5bzlVSXVTcUl0RHdtYjdlLWJ4Q0pJMG9uTUl5WnRDMjIyd085NnNsdUEzYm41VE1Va3J0S2RHV1Niblh6M3dlempwVS1QamQtNWt4TVVXZUU4bmRnUjQwaE5YTXVCNXZvSmxIUnczQURsTS0xVdIBrgFBVV95cUxNUTZPQS1CdDV2V3dsTEc4enBTMC1MQ1BVa3AxalY5NTRJNXVtZS1WZE5kbGMzMkxOSU00NjNkNUV0VmdXSGpoV0RxTHJMa0tNRnZ0X2czRFp2VGFEUHBrbi1oLVdwQUVZSmVVS1lUbXYwXzViTU9RSmQtbEFUSGk0dFVacDJoN0MzWmhYV2w0dzJXQzhDQkVFVVc4ZlJ0YzV4WTE0b1hmM2ZVclI2QlE?oc=5"
   }
  ],
  "fontes": {
   "Google Notícias": {
    "ok": true,
-   "n": 5,
-   "ultimo_ok": "2026-12-24T11:42Z"
+   "n": 6,
+   "ultimo_ok": "2026-12-24T12:15Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-24T11:42Z"
+   "ultimo_ok": "2026-12-24T12:15Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-24T11:42Z"
+   "ultimo_ok": "2026-12-24T12:15Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-24T11:42Z"
+   "ultimo_ok": "2026-12-24T12:15Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-24T11:42Z"
+   "ultimo_ok": "2026-12-24T12:15Z"
   },
   "Jornal de Negócios": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-24T11:42Z"
+   "ultimo_ok": "2026-12-24T12:15Z"
   },
   "SÁBADO": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-24T11:42Z"
+   "ultimo_ok": "2026-12-24T12:15Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-24T11:42Z"
+   "ultimo_ok": "2026-12-24T12:15Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-24T11:42Z"
+   "ultimo_ok": "2026-12-24T12:15Z"
   },
   "Diário de Notícias": {
    "ok": true,
-   "n": 178,
-   "ultimo_ok": "2026-12-24T11:42Z"
+   "n": 175,
+   "ultimo_ok": "2026-12-24T12:15Z"
   },
   "Jornal de Notícias": {
    "ok": false,
@@ -15905,22 +15911,22 @@
   "Expresso": {
    "ok": true,
    "n": 199,
-   "ultimo_ok": "2026-12-24T11:42Z"
+   "ultimo_ok": "2026-12-24T12:15Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-24T11:42Z"
+   "ultimo_ok": "2026-12-24T12:15Z"
   },
   "Público": {
    "ok": true,
-   "n": 196,
-   "ultimo_ok": "2026-12-24T11:42Z"
+   "n": 194,
+   "ultimo_ok": "2026-12-24T12:15Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 102,
-   "ultimo_ok": "2026-12-24T11:42Z"
+   "ultimo_ok": "2026-12-24T12:15Z"
   }
  }
 }
