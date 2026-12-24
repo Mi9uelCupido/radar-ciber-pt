@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T11:23Z",
+ "generated": "2026-12-24T11:38Z",
  "events": [
   {
    "date": "2026-12-24",
@@ -34,6 +34,15 @@
    "title": "Acesso a homebanking e app da CGD continuam em baixo. O que devem saber os clientes depois do ciberataque que atingiu o Banco?",
    "source": "Tek Notícias",
    "url": "https://tek.sapo.pt/noticias/negocios/artigos/acesso-a-homebanking-e-app-da-cgd-continuam-em-baixo-o-que-devem-saber-os-clientes-depois-do-ciberataque-que-atingiu-o-banco/",
+   "g": "dbcce2fc",
+   "gd": "2026-12-20"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "noticia",
+   "title": "11h CGD repõe serviços digitais após ciberataque",
+   "source": "RTP",
+   "url": "https://www.rtp.pt/noticias/noticiario-antena1/11h-cgd-repoe-servicos-digitais-apos-ciberataque_a1_1787617",
    "g": "dbcce2fc",
    "gd": "2026-12-20"
   },
@@ -15836,52 +15845,52 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-24T11:23Z"
+   "ultimo_ok": "2026-12-24T11:38Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-24T11:23Z"
+   "ultimo_ok": "2026-12-24T11:38Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-24T11:23Z"
+   "ultimo_ok": "2026-12-24T11:38Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-24T11:23Z"
+   "ultimo_ok": "2026-12-24T11:38Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-24T11:23Z"
+   "ultimo_ok": "2026-12-24T11:38Z"
   },
   "Jornal de Negócios": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-24T11:23Z"
+   "ultimo_ok": "2026-12-24T11:38Z"
   },
   "SÁBADO": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-24T11:23Z"
+   "ultimo_ok": "2026-12-24T11:38Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-24T11:23Z"
+   "ultimo_ok": "2026-12-24T11:38Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-24T11:23Z"
+   "ultimo_ok": "2026-12-24T11:38Z"
   },
   "Diário de Notícias": {
    "ok": true,
-   "n": 177,
-   "ultimo_ok": "2026-12-24T11:23Z"
+   "n": 176,
+   "ultimo_ok": "2026-12-24T11:38Z"
   },
   "Jornal de Notícias": {
    "ok": false,
@@ -15896,22 +15905,22 @@
   "Expresso": {
    "ok": true,
    "n": 199,
-   "ultimo_ok": "2026-12-24T11:23Z"
+   "ultimo_ok": "2026-12-24T11:38Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-24T11:23Z"
+   "ultimo_ok": "2026-12-24T11:38Z"
   },
   "Público": {
    "ok": true,
-   "n": 196,
-   "ultimo_ok": "2026-12-24T11:23Z"
+   "n": 197,
+   "ultimo_ok": "2026-12-24T11:38Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 102,
-   "ultimo_ok": "2026-12-24T11:23Z"
+   "ultimo_ok": "2026-12-24T11:38Z"
   }
  }
 }
