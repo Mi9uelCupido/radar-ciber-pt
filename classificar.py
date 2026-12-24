@@ -44,7 +44,7 @@ _ENT = [(n, re.compile(p)) for n, p in [
     ("Autoridade Tributária", r"autoridade tributaria|portal das financas"),
     ("Parlamento", r"\bparlamento\b|assembleia da republica"),
     ("SEF", r"\bsef\b"),
-    ("AMA", r"\bama\b|\bgov\.pt|(servicos|plataformas|entidades) (e servicos )?(do estado|publicas)|ciberataque ao estado portugues|agencia para a modernizacao|autenticacao\.gov|chave movel"),
+    ("AMA", r"\bama\b|\bgov\.pt|(servicos|plataformas|entidades) (e servicos )?(do estado|publicas)|ciberataque aos servicos publicos|ciberataque ao estado portugues|agencia para a modernizacao|autenticacao\.gov|chave movel"),
     ("EMGFA/Defesa", r"\bemgfa\b|estado-maior|forcas armadas|minist(erio|ra) da defesa|n?a defesa\b|\bcemgfa\b|ministro da defesa|nuno melo|(documentos?|dados) .{0,20}\bnato\b"),
     ("Ministério da Justiça", r"ministerio da justica|a justica\b|\bcitius\b"),
     ("Ministério da Economia", r"ministerio da economia"),
