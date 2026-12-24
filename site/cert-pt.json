@@ -12,9 +12,7 @@
   "2021": 1781,
   "2022": 2023,
   "2023": 2025,
-  "2024": 2758,
-  "2025": 3864,
-  "2026": 5797
+  "2024": 2758
  },
  "origem": {
   "2016": "relatorio",
@@ -25,9 +23,7 @@
   "2021": "relatorio",
   "2022": "relatorio",
   "2023": "relatorio",
-  "2024": "relatorio",
-  "2025": "declaracao",
-  "2026": "declaracao"
+  "2024": "relatorio"
  },
  "outras": {
   "cnpd": {
@@ -57,19 +53,6 @@
     "2023": 2916,
     "2024": 3973
    }
-  }
- },
- "parcial": {
-  "2026": "14/12"
- },
- "fontes_extra": {
-  "2025": {
-   "fonte": "CNCS (Lino Santos) em audição no parlamento, via Lusa, 28/04/2026",
-   "url": "https://www.dnoticias.pt/2026/4/28/490057-incidentes-de-seguranca-informatica-em-portugal-aumentaram-40-em-2025/"
-  },
-  "2026": {
-   "fonte": "Resposta escrita do CNCS à Lusa, 18/12/2026; até 14 de dezembro, sem deteção automática",
-   "url": "https://cnnportugal.iol.pt/cncs/cert-pt/centro-nacional-de-ciberseguranca-registou-mais-50-de-incidentes-do-que-em-2025/20261218/6b258c560cf22114c912b995"
   }
  }
 }
