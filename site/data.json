@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T13:36Z",
+ "generated": "2026-12-24T14:01Z",
  "events": [
   {
    "date": "2026-12-24",
@@ -22,6 +22,17 @@
    "ent": "",
    "g": "a2823293",
    "gd": "2026-12-24"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "noticia",
+   "title": "Fuga de dados pode afetar clientes do IKEA em Portugal",
+   "source": "RTP",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUGU2NEJjdVdBUEM5bVhhd3lUSVBnSGdKRmlra29UeU5GQzdwWU82OFo4bjZGZHRMSUxiOFpFdWt6UzRiZWxxak5qdnNORGJKYW50UUV4cVoyd1dCLW1ocERsOG5DY0dDOHhrbEdnbWF6YmNmNGVoU2t2bzRxNWp5dVR1N1BiQTlaSzRMaDZtRHFUUnNXZjBkdGdiajI?oc=5",
+   "tp": "incidente",
+   "ent": "IKEA",
+   "g": "dbef1128",
+   "gd": "2026-12-23"
   },
   {
    "date": "2026-12-24",
@@ -407,6 +418,17 @@
    "ent": "Dominios.pt",
    "g": "5b757e7c",
    "gd": "2026-12-15"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "noticia",
+   "title": "Site da CGD volta a estar disponível após ciberataque",
+   "source": "RTP",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVFhseTlJNGx1aXEzSllxS2Y3el92emV0YVAtdm5PUjJQS3JIMXdMWXZtTjNqdmotY1l1dXoxVUxhZjVBcjhVQzhheldnLW1UZGtqTHBBdVQyS2JadnJ4TnRQM3AtVGdwODdMbnp3aUU1ZnNiaUpHYW5pSlBkNUxiY3ZWZEdOMXBRSzRNMVNIVWlyOHV4SlhFcmU0X2tsakRE?oc=5",
+   "tp": "incidente",
+   "ent": "CGD",
+   "g": "dbcce2fc",
+   "gd": "2026-12-20"
   },
   {
    "date": "2026-12-22",
@@ -20909,6 +20931,12 @@
    "url": "https://sicnoticias.pt/economia/2026-12-24-ciberataque-a-plataforma-externa-do-credibom-expoe-informacao-de-clientes-943325fc"
   },
   {
+   "date": "2026-12-24",
+   "title": "Credibom sofreu ciberataque e dados de clientes foram expostos",
+   "source": "Expresso",
+   "url": "https://expresso.pt/ciberseguranca/2026-12-24-credibom-sofreu-ciberataque-e-dados-de-clientes-foram-expostos-7fe15c56"
+  },
+  {
    "date": "2026-12-23",
    "title": "Governo prevê fim de ano “difícil” com ciber-ataques",
    "source": "Expresso",
@@ -21663,52 +21691,52 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-24T13:36Z"
+   "ultimo_ok": "2026-12-24T14:01Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-24T13:36Z"
+   "ultimo_ok": "2026-12-24T14:01Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-24T13:36Z"
+   "ultimo_ok": "2026-12-24T14:01Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-24T13:36Z"
+   "ultimo_ok": "2026-12-24T14:01Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-24T13:36Z"
+   "ultimo_ok": "2026-12-24T14:01Z"
   },
   "Jornal de Negócios": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-24T13:36Z"
+   "ultimo_ok": "2026-12-24T14:01Z"
   },
   "SÁBADO": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-24T13:36Z"
+   "ultimo_ok": "2026-12-24T14:01Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-24T13:36Z"
+   "ultimo_ok": "2026-12-24T14:01Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-24T13:36Z"
+   "ultimo_ok": "2026-12-24T14:01Z"
   },
   "Diário de Notícias": {
    "ok": true,
-   "n": 175,
-   "ultimo_ok": "2026-12-24T13:36Z"
+   "n": 176,
+   "ultimo_ok": "2026-12-24T14:01Z"
   },
   "Jornal de Notícias": {
    "ok": false,
@@ -21723,22 +21751,22 @@
   "Expresso": {
    "ok": true,
    "n": 199,
-   "ultimo_ok": "2026-12-24T13:36Z"
+   "ultimo_ok": "2026-12-24T14:01Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-24T13:36Z"
+   "ultimo_ok": "2026-12-24T14:01Z"
   },
   "Público": {
    "ok": true,
    "n": 191,
-   "ultimo_ok": "2026-12-24T13:36Z"
+   "ultimo_ok": "2026-12-24T14:01Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 102,
-   "ultimo_ok": "2026-12-24T13:36Z"
+   "ultimo_ok": "2026-12-24T14:01Z"
   }
  }
 }
