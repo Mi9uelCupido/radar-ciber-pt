@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T12:52Z",
+ "generated": "2026-12-24T13:00Z",
  "events": [
   {
    "date": "2026-12-24",
@@ -19099,6 +19099,18 @@
    "url": "https://observador.pt/programas/noticiario/as-noticias-das-12h-2535/"
   },
   {
+   "date": "2026-12-24",
+   "title": "\"Se foi uma máquina interna de um colaborador dentro da Fidelidade, houve um ransomware e eles não sabem, temos um problema grave\"",
+   "source": "CNN Portugal",
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOT3kzX2xfSHRtUDJCZ0MzWlVfUnRMRHM2TkhlOEFUN3dzNFlPNjlDYnRjRkgzTVZpZTJvaXJwQ0FHSnJzX2QzOVUyT0VidndpWldDUnA4UkRmTG5Ec1NWbnFiYks2WGRHeHVZZThpbFlVME1seklyNHNzZ1lTcVN3QlRfOXhkVGh6RWxUclltUWE5dk9mTUVScXhTWjJlUjZMbVMxX1NCNnU0UVlTLUoxMERobmNIb0tzWTJwakRFOFk3YVVGSmpFZzUtdFhKY0FIaEpnZ01XQkUzczBhSHd6U0ozUEZkVWQtNy1Ba3JsWWczNkVYaGxsTnlXVHdncnlLMjJZMFFXODE3VXpISVdkVV95WQ?oc=5"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "&quot;Se foi uma máquina interna de um colaborador dentro da Fidelidade, houve um ransomware e eles não sabem, temos um problema grave&quot;",
+   "source": "CNN Portugal",
+   "url": "https://cnnportugal.iol.pt/videos/se-foi-uma-maquina-interna-de-um-colaborador-dentro-da-fidelidade-houve-um-ransomware-e-eles-nao-sabem-temos-um-problema-grave/6b2d006b0cf29f111c0f8023"
+  },
+  {
    "date": "2026-12-23",
    "title": "Caixa não explica natureza e origem do ciberataque",
    "source": "Expresso",
@@ -19138,83 +19150,83 @@
  "fontes": {
   "Google Notícias": {
    "ok": true,
-   "n": 5,
-   "ultimo_ok": "2026-12-24T12:52Z"
+   "n": 6,
+   "ultimo_ok": "2026-12-24T13:00Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-24T12:52Z"
+   "ultimo_ok": "2026-12-24T13:00Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-24T12:52Z"
+   "ultimo_ok": "2026-12-24T13:00Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-24T12:52Z"
+   "ultimo_ok": "2026-12-24T13:00Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-24T12:52Z"
+   "ultimo_ok": "2026-12-24T13:00Z"
   },
   "Jornal de Negócios": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": "2026-12-24T12:32Z"
+   "ok": true,
+   "n": 20,
+   "ultimo_ok": "2026-12-24T13:00Z"
   },
   "SÁBADO": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": "2026-12-24T12:32Z"
+   "ok": true,
+   "n": 20,
+   "ultimo_ok": "2026-12-24T13:00Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-24T12:52Z"
+   "ultimo_ok": "2026-12-24T13:00Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-24T12:52Z"
+   "ultimo_ok": "2026-12-24T13:00Z"
   },
   "Diário de Notícias": {
    "ok": true,
-   "n": 175,
-   "ultimo_ok": "2026-12-24T12:52Z"
+   "n": 176,
+   "ultimo_ok": "2026-12-24T13:00Z"
   },
   "Jornal de Notícias": {
-   "ok": true,
-   "n": 272,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2026-12-24T12:52Z"
   },
   "TSF": {
-   "ok": true,
-   "n": 96,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2026-12-24T12:52Z"
   },
   "Expresso": {
    "ok": true,
    "n": 199,
-   "ultimo_ok": "2026-12-24T12:52Z"
+   "ultimo_ok": "2026-12-24T13:00Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-24T12:52Z"
+   "ultimo_ok": "2026-12-24T13:00Z"
   },
   "Público": {
    "ok": true,
-   "n": 190,
-   "ultimo_ok": "2026-12-24T12:52Z"
+   "n": 189,
+   "ultimo_ok": "2026-12-24T13:00Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 102,
-   "ultimo_ok": "2026-12-24T12:52Z"
+   "ultimo_ok": "2026-12-24T13:00Z"
   }
  }
 }
