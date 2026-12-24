@@ -1,12 +1,30 @@
 {
- "generated": "2026-12-24T07:53Z",
+ "generated": "2026-12-24T11:23Z",
  "events": [
+  {
+   "date": "2026-12-24",
+   "kind": "noticia",
+   "title": "Serviços da CGD já foram repostos mas de forma gradual. O que devem fazer os clientes depois do ciberataque que atingiu o Banco?",
+   "source": "Tek Notícias",
+   "url": "https://tek.sapo.pt/noticias/internet/artigos/servicos-da-cgd-ja-foram-repostos-o-que-devem-fazer-os-clientes-depois-do-ciberataque-que-atingiu-o-banco/",
+   "g": "dbcce2fc",
+   "gd": "2026-12-20"
+  },
   {
    "date": "2026-12-24",
    "kind": "noticia",
    "title": "Houve um ciberataque por dia a bancos em Portugal em Dezembro",
    "source": "Público",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBkQ2RpS1R6dXRWcFlvYzJpY05TM3R1Vm5LU1JVUDB6TnRLVTdvSVpNd0pkaGZQNUJVa2Y3Yjd4c09HSE9LQVJmMWNEdzdWd29IQXNhUVRoMmppUGNfUlVUSV9n?oc=5",
+   "g": "dbcce2fc",
+   "gd": "2026-12-20"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "noticia",
+   "title": "CGD repõe acesso à aplicação e ao homebanking após ciberataque",
+   "source": "Jornal de Negócios",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObWFlbjRZbkpXdE80bW84TXlXUFBzNE93ZEJUYWpaWnJYN0NCeHR4MjZHdVFzQ0FoTlVTTEVLejhETlpUbW9CMnVGc25sVURZMTRwb0sybzZ6LWJYYjFBRTNTTDFpRXdRMjUzMkNCNWZIS0Rzd0wtOGlBbXNFQ2s4OTJzNEI0QUcyclJHT2tobmxlM01KMm5VanhNZFpLandIREtXTVNBX2c2Q282T1A5MFU4ZGs0VE5BVFhWaXU5LUpLbHRkQURR0gHCAUFVX3lxTE9UUzZYZ2tSeGdLMERaMlNsWjJLUHQwUnRzc0hSa05ldG1RTmN2cGZyWTBpaWliY0ctclFFVXRsMk5RY3A3SElCNkV0MlFPaU9DSzRZMnZlRC1mZ3puLWRfYnAyQzVteTRwazVhYmM2Qi1LcUdBR1luOGJ5ZjNHelJWb3ZPaUlUTkY0c3hxcVRsSWk1WGJEendVWmZUODBadW5XcTRaalFFNnBTTEZ1TzVvZzlOdHZqLUgyclhYU1ZGVmZ3?oc=5",
    "g": "dbcce2fc",
    "gd": "2026-12-20"
   },
@@ -15766,6 +15784,24 @@
  ],
  "quarentena": [
   {
+   "date": "2026-12-24",
+   "title": "Fidelidade sem evidências de acesso a dados após alegado ataque informático",
+   "source": "Jornal de Negócios",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/fidelidade-sem-evidencias-de-acesso-a-dados-apos-alegado-ataque-informatico"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Fidelidade confirma ameaça de ciberataque, mas garante não haver evidências de acesso a dados dos clientes",
+   "source": "Diário de Notícias",
+   "url": "https://www.dn.pt/economia/fidelidade-confirma-ameaa-de-ciberataque-mas-garante-no-haver-evidncias-de-acesso-a-dados-dos-clientes"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Revista de imprensa: Orçamento, ciberataques e a morte de Clint Eastwood marcam as capas dos jornais",
+   "source": "Diário de Notícias",
+   "url": "https://www.dn.pt/sociedade/revista-de-imprensa-oramento-ciberataques-e-a-morte-de-clint-eastwood-marcam-as-capas-dos-jornais"
+  },
+  {
    "date": "2026-12-23",
    "title": "Caixa não explica natureza e origem do ciberataque",
    "source": "Expresso",
@@ -15782,58 +15818,70 @@
    "title": "Contas públicas, ciberataques e energia nos Altos e Baixos da Economia",
    "source": "Expresso",
    "url": "https://expresso.pt/semanario/primeiro/em-destaque/altos--baixos/2026-12-23-contas-publicas-ciberataques-e-energia-nos-altos-e-baixos-da-economia-9c967655"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Ciberataques a grandes organizações e empresas multiplicam-se por todo o mundo",
+   "source": "CNN Portugal",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORzcxeWJndmlFeFZqcTVnRjVLY1lVOEpIcFIwZGFLZmxxTnNTSFpDZV8zdU8xR09oLTk5V2t2TzZ2X01JWlo3UFpYaC1xQXUtaXdRN2J2R000N2ZTbEMtVDhzX3FKSDJsOEZ4eFpLS0JIa3dYLUxwYnRPS1JrZmZtckpmS1BiSWh1cG8tRVktSjYyZzBXMTF0Q05za1lnNW1OZjN4Q1JfWVF4dGZ2VEsxSXhrQktMdGk4ODRYeWk2eVlUcFluRVdEMDR5SU1vNVdKQlg0?oc=5"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Todas as empresas alvo de ciberataque \"comunicam da mesma forma\": \"Não dizem a verdade, dizem 'o site está em manutenção'\"",
+   "source": "CNN Portugal",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPZ0xZNmlYMm9uaEVGNmxacTQzQW9UMTFqVWJkT1FhSFUzN3FQMWNQa21yZTIxOWctTXUwMk51N0hybWNsX3VZdlZUVW16X09oQjUzR1Q3dnZNbG1WcXNnenlVVkkxSnZqY3JpVmo1SFNsTElmdW9RNndkbWpvZThQSUZvQmc2RHFWbEdZQ19GVlpJRmFyTldZRGhRY1BVTElWOUJPZXFVYXdqTjl5RWt4cXRsZ3dQeGJHazFhelIwMklacjV3VGxUWXFwcWs3eGo4WkNOSExqZkVRN1BINUhMNFEwbXk3azBZZkRTQW5nTm1SbTVIVktHX2RUeVFuRlpodG5N?oc=5"
   }
  ],
  "fontes": {
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-24T07:53Z"
+   "ultimo_ok": "2026-12-24T11:23Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-24T07:53Z"
+   "ultimo_ok": "2026-12-24T11:23Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-24T07:53Z"
+   "ultimo_ok": "2026-12-24T11:23Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-24T07:53Z"
+   "ultimo_ok": "2026-12-24T11:23Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-24T07:53Z"
+   "ultimo_ok": "2026-12-24T11:23Z"
   },
   "Jornal de Negócios": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-24T07:53Z"
+   "ultimo_ok": "2026-12-24T11:23Z"
   },
   "SÁBADO": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-24T07:53Z"
+   "ultimo_ok": "2026-12-24T11:23Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-24T07:53Z"
+   "ultimo_ok": "2026-12-24T11:23Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-24T07:53Z"
+   "ultimo_ok": "2026-12-24T11:23Z"
   },
   "Diário de Notícias": {
    "ok": true,
-   "n": 176,
-   "ultimo_ok": "2026-12-24T07:53Z"
+   "n": 177,
+   "ultimo_ok": "2026-12-24T11:23Z"
   },
   "Jornal de Notícias": {
    "ok": false,
@@ -15848,22 +15896,22 @@
   "Expresso": {
    "ok": true,
    "n": 199,
-   "ultimo_ok": "2026-12-24T07:53Z"
+   "ultimo_ok": "2026-12-24T11:23Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-24T07:53Z"
+   "ultimo_ok": "2026-12-24T11:23Z"
   },
   "Público": {
    "ok": true,
-   "n": 191,
-   "ultimo_ok": "2026-12-24T07:53Z"
+   "n": 196,
+   "ultimo_ok": "2026-12-24T11:23Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 102,
-   "ultimo_ok": "2026-12-24T07:53Z"
+   "ultimo_ok": "2026-12-24T11:23Z"
   }
  }
 }
