@@ -512,6 +512,25 @@ def assign_groups(events, window_days=3, gap_days=21):
     return events
 
 
+def juntar(events):
+    """Casos que o agrupamento automático parte: curadoria.json "juntar" = listas de [data, título]."""
+    try:
+        listas = json.loads((ROOT / "curadoria.json").read_text()).get("juntar", [])
+    except Exception:
+        return events
+    for lista in listas:
+        chaves = {(d, _norm(t)) for d, t in lista}
+        gs = {e["g"] for e in events if (e["date"], _norm(e["title"])) in chaves}
+        if len(gs) < 2:
+            continue
+        todos = [e for e in events if e["g"] in gs]
+        primeiro = min(todos, key=lambda e: (e["gd"], e["g"]))
+        g, gd = primeiro["g"], primeiro["gd"]
+        for e in todos:
+            e["g"], e["gd"] = g, gd
+    return events
+
+
 def merge_save(new):
     old, prev_data_quar, prev_fontes = [], [], {}
     if OUT.exists():
@@ -551,7 +570,7 @@ def merge_save(new):
         seen.add(key)
         merged.append({k: v for k, v in e.items() if k not in ("g", "gd", "tp", "ent")})
     merged = [e for e in merged if e["date"] >= "2016-01-01"]  # fora do intervalo do projeto
-    assign_groups(merged)
+    juntar(assign_groups(merged))
     merged.sort(key=lambda e: (e["date"], e["kind"], e["title"]), reverse=True)
     OUT.parent.mkdir(exist_ok=True)
     quar = save_quarantine(prev_data_quar)
