@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T18:53Z",
+ "generated": "2026-12-24T18:54Z",
  "events": [
   {
    "date": "2026-12-24",
@@ -18,6 +18,17 @@
    "title": "É cliente da Caixa Geral de Depósitos? Saiba o que fazer para proteger as suas contas após o ciberataque",
    "source": "SIC Notícias",
    "url": "https://sicnoticias.pt/economia/2026-12-24-video-e-cliente-da-caixa-geral-de-depositos--saiba-o-que-fazer-para-proteger-as-suas-contas-apos-o-ciberataque-6e49ea12",
+   "tp": "incidente",
+   "ent": "CGD",
+   "g": "dbcce2fc",
+   "gd": "2026-12-20"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "noticia",
+   "title": "É cliente da CGD? Saiba o que fazer para proteger as suas contas após o ciberataque",
+   "source": "SIC Notícias",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOZEctRm9DY3dqOTNqMHBSZ1hmQzZJclpTYmw5TlFwSDRfZjNvb3pkRnZJa2pzenZKY3F1eC1MRVpJcFdZekFpbW0ybU4xV2NSS08xX0dub3JZcTNsazIwS3VQZ2d0ZVU5em5iUGdtOFdGc1NGU0pydXE3VjFIVXBNaWpGTFFtdFVKcndMQ051X0tRNHpoMm9xTy1UdXJvbXJRdU9ZVkowdnBTRXpzcGFacnBsYmR0RjQtcjJ0QU5iQ0NhZjFmWGtUcWRsZEFxY0lxVG85YS1EeVU2MUROc3RJbjl3MXUtX2VNZ3JEbmRYbVRXbjZ1?oc=5",
    "tp": "incidente",
    "ent": "CGD",
    "g": "dbcce2fc",
@@ -81,6 +92,28 @@
   {
    "date": "2026-12-24",
    "kind": "noticia",
+   "title": "Credibom sofreu ciberataque e dados de clientes foram expostos",
+   "source": "Expresso",
+   "url": "https://expresso.pt/ciberseguranca/2026-12-24-credibom-sofreu-ciberataque-e-dados-de-clientes-foram-expostos-7fe15c56",
+   "tp": "incidente",
+   "ent": "Credibom",
+   "g": "40122486",
+   "gd": "2026-12-24"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "noticia",
+   "title": "Credibom confirma que ciberataque a prestador externo expôs informação de clientes",
+   "source": "RTP",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPR0lCa0RuSnJwVFdkSDlRTGwyeHFLWTZKRndzeGxRUnplckJ4NnVRTk1NU083bDJHdTg4emlnX2dZYjJ5UGdiZ2pwSDNvVnltT2ZTc1luSnQyNkVtMUJGZnhoeFpES3pySzZGSGxsRk5DQXhnLUdQdU4zMVZYT3ZjV2NnaFdIRFpTN1puZFJqaUxhZm1RRGZrSS0wdkRLaUNTb0d0a2phOV92Sy1odTZ5aGRteGdqaGE3T01jQVlOS2paV3V6MDFV?oc=5",
+   "tp": "incidente",
+   "ent": "",
+   "g": "c8636174",
+   "gd": "2026-12-24"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "noticia",
    "title": "Cinco dias após ciberataque, aplicação e site da Caixa Geral de Depósitos estão disponíveis",
    "source": "TSF",
    "url": "https://www.tsf.pt/economia/artigo/cinco-dias-apos-ciberataque-aplicacao-e-site-da-caixa-geral-de-depositos-estao-disponiveis/18162431",
@@ -110,6 +143,39 @@
    "ent": "GoFit",
    "g": "6f7e75dd",
    "gd": "2026-12-23"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "noticia",
+   "title": "Ciberataque a plataforma externa do Credibom expõe informação de clientes",
+   "source": "CNN Portugal",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNakF4ZzhPSDJuakpxVHBRdXBlM0VRS2ZzMTB6eTY2bDRrRll5cTZNR1BpU2hkZ2FmMmNxNmxfV05NMlpDR1ozQmI3OUdYck1GeWpZVnk2RXBDNWxXMHYxdVJENWVJNmdSUjZVbjBrbV9SVmE4ajdVXzBYN1RyUjI4bWNGUFBwa1NOeXBkZndVSHZYNXctYUJxYkVUMVdVMC1Pc2hLQUZwWU1OTm44OURQWnlIaUlmdjNDZEFsTzlBdldKVTV3em9ELWJmVmRtUlN2UzRZX1BySVpicHhveUFRUl9GRHhmdTdGMTZPelBFSENzd2swcG9B?oc=5",
+   "tp": "incidente",
+   "ent": "",
+   "g": "c8636174",
+   "gd": "2026-12-24"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "noticia",
+   "title": "Ciberataque a plataforma do Credibom expõe dados de clientes",
+   "source": "ECO",
+   "url": "https://eco.sapo.pt/2026/12/24/ciberataque-a-plataforma-externa-do-credibom-expoe-informacao-de-clientes/",
+   "tp": "incidente",
+   "ent": "",
+   "g": "46aaab9d",
+   "gd": "2026-12-24"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "noticia",
+   "title": "Ciberataque a plataforma do Credibom expõe clientes",
+   "source": "Observador",
+   "url": "https://observador.pt/2026/12/24/ciberataque-a-plataforma-externa-do-credibom-expoe-informacao-de-clientes/",
+   "tp": "incidente",
+   "ent": "",
+   "g": "a600725c",
+   "gd": "2026-12-24"
   },
   {
    "date": "2026-12-24",
@@ -176,6 +242,17 @@
    "ent": "CGD",
    "g": "dbcce2fc",
    "gd": "2026-12-20"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "noticia",
+   "title": "14h Ciberataque ao Banco Credibom expõe dados de clientes",
+   "source": "RTP",
+   "url": "https://www.rtp.pt/noticias/noticiario-antena1/14h-ciberataque-ao-banco-credibom-expoe-dados-de-clientes_a1_1787637",
+   "tp": "incidente",
+   "ent": "Banco Credibom",
+   "g": "176f1b8e",
+   "gd": "2026-12-24"
   },
   {
    "date": "2026-12-24",
@@ -3622,17 +3699,6 @@
    "ent": "Câmara de Ovar",
    "g": "767503d7",
    "gd": "2026-10-18"
-  },
-  {
-   "date": "2026-10-12",
-   "kind": "noticia",
-   "title": "Nem Portugal escapou: o que se passou no dia em que os supermercados europeus foram alvo de um ciberataque em \"grande escala\" - CNN Portugal",
-   "source": "CNN Portugal",
-   "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQQWVjMGxQVWdRNlpJbGh4T3ZBd21MSE1vczV3RGl2UEhhNmg4c3hTR05YRHZ1czBIbXh0bXV3RlhZWGlCLS01eEtVeWNZUDkzSEhsWGZsOGVBMUVRdUdwMXB4TW1zVkZFd0VLUE5jb0VzWUlxekQ3ZU52VmthWWh3bWtGdnZ2ZVNkd0dzcXN1U2lIRGdpa1ZOM1RRc2lkX1lTM3hVX3NRLUFvVzkxa1FIc1ZhYXBmRjVac0RJS2FKSXdZcnRMbERUSnIzd01kYnFJa1dnQUpGcDZqZXlNR0lSUkUzRG5uQ2Rha1NDYnBRWjdiUGwtbDVtTy1LTWI2M050NWlFNEhtZWJxRkRZUklXLWZJdnZpdHlvcVVHQnN4X1dfTjNNZDNhNWNmelRqQQ?oc=5",
-   "tp": "incidente",
-   "ent": "",
-   "g": "f8f19f0f",
-   "gd": "2026-10-12"
   },
   {
    "date": "2026-10-12",
@@ -22433,52 +22499,52 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-24T18:30Z"
+   "ultimo_ok": "2026-12-24T18:54Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-24T18:30Z"
+   "ultimo_ok": "2026-12-24T18:54Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-24T18:30Z"
+   "ultimo_ok": "2026-12-24T18:54Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-24T18:30Z"
+   "ultimo_ok": "2026-12-24T18:54Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-24T18:30Z"
+   "ultimo_ok": "2026-12-24T18:54Z"
   },
   "Jornal de Negócios": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-24T18:30Z"
+   "ultimo_ok": "2026-12-24T18:54Z"
   },
   "SÁBADO": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-24T18:30Z"
+   "ultimo_ok": "2026-12-24T18:54Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-24T18:30Z"
+   "ultimo_ok": "2026-12-24T18:54Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-24T18:30Z"
+   "ultimo_ok": "2026-12-24T18:54Z"
   },
   "Diário de Notícias": {
    "ok": true,
-   "n": 169,
-   "ultimo_ok": "2026-12-24T18:30Z"
+   "n": 163,
+   "ultimo_ok": "2026-12-24T18:54Z"
   },
   "Jornal de Notícias": {
    "ok": false,
@@ -22493,22 +22559,22 @@
   "Expresso": {
    "ok": true,
    "n": 199,
-   "ultimo_ok": "2026-12-24T18:30Z"
+   "ultimo_ok": "2026-12-24T18:54Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-24T18:30Z"
+   "ultimo_ok": "2026-12-24T18:54Z"
   },
   "Público": {
    "ok": true,
-   "n": 187,
-   "ultimo_ok": "2026-12-24T18:30Z"
+   "n": 184,
+   "ultimo_ok": "2026-12-24T18:54Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 102,
-   "ultimo_ok": "2026-12-24T18:30Z"
+   "ultimo_ok": "2026-12-24T18:54Z"
   }
  }
 }
