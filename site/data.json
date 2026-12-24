@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T18:00Z",
+ "generated": "2026-12-24T18:30Z",
  "events": [
   {
    "date": "2026-12-24",
@@ -21820,52 +21820,52 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-24T18:00Z"
+   "ultimo_ok": "2026-12-24T18:30Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-24T18:00Z"
+   "ultimo_ok": "2026-12-24T18:30Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-24T18:00Z"
+   "ultimo_ok": "2026-12-24T18:30Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-24T18:00Z"
+   "ultimo_ok": "2026-12-24T18:30Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-24T18:00Z"
+   "ultimo_ok": "2026-12-24T18:30Z"
   },
   "Jornal de Negócios": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-24T18:00Z"
+   "ultimo_ok": "2026-12-24T18:30Z"
   },
   "SÁBADO": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-24T18:00Z"
+   "ultimo_ok": "2026-12-24T18:30Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-24T18:00Z"
+   "ultimo_ok": "2026-12-24T18:30Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-24T18:00Z"
+   "ultimo_ok": "2026-12-24T18:30Z"
   },
   "Diário de Notícias": {
    "ok": true,
    "n": 169,
-   "ultimo_ok": "2026-12-24T18:00Z"
+   "ultimo_ok": "2026-12-24T18:30Z"
   },
   "Jornal de Notícias": {
    "ok": false,
@@ -21880,22 +21880,22 @@
   "Expresso": {
    "ok": true,
    "n": 199,
-   "ultimo_ok": "2026-12-24T18:00Z"
+   "ultimo_ok": "2026-12-24T18:30Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-24T18:00Z"
+   "ultimo_ok": "2026-12-24T18:30Z"
   },
   "Público": {
    "ok": true,
-   "n": 186,
-   "ultimo_ok": "2026-12-24T18:00Z"
+   "n": 187,
+   "ultimo_ok": "2026-12-24T18:30Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 102,
-   "ultimo_ok": "2026-12-24T18:00Z"
+   "ultimo_ok": "2026-12-24T18:30Z"
   }
  }
 }
