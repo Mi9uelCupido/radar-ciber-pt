@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T12:01Z",
+ "generated": "2026-12-25T12:31Z",
  "events": [
   {
    "date": "2026-12-24",
@@ -24237,52 +24237,52 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-25T12:01Z"
+   "ultimo_ok": "2026-12-25T12:31Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-25T12:01Z"
+   "ultimo_ok": "2026-12-25T12:31Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-25T12:01Z"
+   "ultimo_ok": "2026-12-25T12:31Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-25T12:01Z"
+   "ultimo_ok": "2026-12-25T12:31Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-25T12:01Z"
+   "ultimo_ok": "2026-12-25T12:31Z"
   },
   "Jornal de Negócios": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-25T12:01Z"
+   "ultimo_ok": "2026-12-25T12:31Z"
   },
   "SÁBADO": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-25T12:01Z"
+   "ultimo_ok": "2026-12-25T12:31Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-25T12:01Z"
+   "ultimo_ok": "2026-12-25T12:31Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-25T12:01Z"
+   "ultimo_ok": "2026-12-25T12:31Z"
   },
   "Diário de Notícias": {
    "ok": true,
-   "n": 125,
-   "ultimo_ok": "2026-12-25T12:01Z"
+   "n": 122,
+   "ultimo_ok": "2026-12-25T12:31Z"
   },
   "Jornal de Notícias": {
    "ok": false,
@@ -24297,22 +24297,22 @@
   "Expresso": {
    "ok": true,
    "n": 199,
-   "ultimo_ok": "2026-12-25T12:01Z"
+   "ultimo_ok": "2026-12-25T12:31Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-25T12:01Z"
+   "ultimo_ok": "2026-12-25T12:31Z"
   },
   "Público": {
    "ok": true,
-   "n": 133,
-   "ultimo_ok": "2026-12-25T12:01Z"
+   "n": 138,
+   "ultimo_ok": "2026-12-25T12:31Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 102,
-   "ultimo_ok": "2026-12-25T12:01Z"
+   "ultimo_ok": "2026-12-25T12:31Z"
   }
  }
 }
