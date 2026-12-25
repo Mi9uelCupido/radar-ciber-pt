@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T16:31Z",
+ "generated": "2026-12-25T17:02Z",
  "events": [
   {
    "date": "2026-12-24",
@@ -3631,6 +3631,17 @@
    "title": "Base de dados dos Bombeiros Portugueses alvo de ataque informático que acedeu a informações pessoais",
    "source": "SIC Notícias",
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdWpBRlhkVzczRG9XdmVVa1ZzdGEyekxXOVZnLWVPQlozaUpnYnFVeU1wOTFHZUZNcG5fUUZjNk1xY1VtM0lrNkFLdkJYTlpnZWsyZ0JkR2NrQndkeXh4TDFVdkJrTVdCeFljNmp0MVlpQUFVZkljbUowMkFRTUFyWU03aFA2UG5wR2U5bHdoY0dmcjRsQlhETGtOSU5LQ0dhcDZWUW5jb1BvRGphYmpsUl9sYVRyUmhLSTZUcE5OQWs4aEh3Wm5zQmFLczJTcXpYZzczakxKTGdNeEJhVjRNckVB?oc=5",
+   "tp": "incidente",
+   "ent": "Base de dados dos bombeiros",
+   "g": "452bf3b3",
+   "gd": "2026-10-24"
+  },
+  {
+   "date": "2026-10-24",
+   "kind": "noticia",
+   "title": "Base de dados do Recenseamento Nacional de Bombeiros Portugueses alvo de ciberataque",
+   "source": "CNN Portugal",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOSXo5SmthbVAtWFpkVWRXbU4tTnU5cTVSOVRhZmozTWFoaUlkVjlNdTVjZnBqUElZbE41cUhZX0xwV1EtYlVHcjdRaHBCU1JLbDQyU25rM1Nod2JabldzRnctSU9qNXVVdFp6bXhLMFExankxcENRTjhieU4ySDVkSXFHb1NtOFg5TVpveFJQTzg5RFJLWFV3eE9Db0JWVW1ySTRfR0k1Ukw3UTB0X0l2WjVxSzAzYnRfUWd4LURXX3gzY09Wdm5UR3lYdDltS2liN3Q0Qllfb2d5REZldXJXWDdRLXJyQ0lCLTVBNXdxSk5jT3p3LWNzbnQ4ckFnSEgwTWFvQWNLOA?oc=5",
    "tp": "incidente",
    "ent": "Base de dados dos bombeiros",
    "g": "452bf3b3",
@@ -24259,82 +24270,82 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-25T16:31Z"
+   "ultimo_ok": "2026-12-25T17:02Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-25T16:31Z"
+   "ultimo_ok": "2026-12-25T17:02Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-25T16:31Z"
+   "ultimo_ok": "2026-12-25T17:02Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-25T16:31Z"
+   "ultimo_ok": "2026-12-25T17:02Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-25T16:31Z"
+   "ultimo_ok": "2026-12-25T17:02Z"
   },
   "Jornal de Negócios": {
-   "ok": true,
-   "n": 20,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2026-12-25T16:31Z"
   },
   "SÁBADO": {
-   "ok": true,
-   "n": 20,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2026-12-25T16:31Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-25T16:31Z"
+   "ultimo_ok": "2026-12-25T17:02Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-25T16:31Z"
+   "ultimo_ok": "2026-12-25T17:02Z"
   },
   "Diário de Notícias": {
    "ok": true,
-   "n": 120,
-   "ultimo_ok": "2026-12-25T16:31Z"
+   "n": 118,
+   "ultimo_ok": "2026-12-25T17:02Z"
   },
   "Jornal de Notícias": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": "2026-12-25T11:32Z"
+   "ok": true,
+   "n": 173,
+   "ultimo_ok": "2026-12-25T17:02Z"
   },
   "TSF": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": "2026-12-25T11:32Z"
+   "ok": true,
+   "n": 64,
+   "ultimo_ok": "2026-12-25T17:02Z"
   },
   "Expresso": {
    "ok": true,
    "n": 199,
-   "ultimo_ok": "2026-12-25T16:31Z"
+   "ultimo_ok": "2026-12-25T17:02Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-25T16:31Z"
+   "ultimo_ok": "2026-12-25T17:02Z"
   },
   "Público": {
    "ok": true,
-   "n": 132,
-   "ultimo_ok": "2026-12-25T16:31Z"
+   "n": 129,
+   "ultimo_ok": "2026-12-25T17:02Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 102,
-   "ultimo_ok": "2026-12-25T16:31Z"
+   "ultimo_ok": "2026-12-25T17:02Z"
   }
  }
 }
