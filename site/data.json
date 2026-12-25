@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T10:32Z",
+ "generated": "2026-12-25T11:02Z",
  "events": [
   {
    "date": "2026-12-24",
@@ -4319,6 +4319,17 @@
    "rid": "QXZlaXJvIENvbnN0cnVjdG9ycyBMaW1pdGVkQHRoZWdlbnRsZW1lbg",
    "g": "c1ad874c",
    "gd": "2026-07-10"
+  },
+  {
+   "date": "2026-07-09",
+   "kind": "noticia",
+   "title": "Mundial 2026 aumenta risco de ciberataques. Empresas portuguesas reforçam investimento em cibersegurança",
+   "source": "SAPO",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQzYyWU02dDlibXVtbVZUYTFERUJBWTdxZFpORGxmS0d1S0lscDUtLXZpejVNQU8zVHdKSEJXZzJTR2pETWt3dDJjX3NRMlhybTNtMENIMEJwZjY5dFBqdkhwOTdKdDY2X3JvNW9haTY3Nko2My1lSjdreVVoUjVhcWdnUE5jV0d4aDJtQTRtTEVEbURqUTA3ci1zVFB0SE93cmt0cWZPV1A4UWZ4eDdsRzRJNTNpdVdoSUZLdUZveUFHaUhvQ3oySWxVcjBlMWNYTEY1TW5zMW1hR2poZWliSGVfalpIUQ?oc=5",
+   "tp": "contexto",
+   "ent": "",
+   "g": "f8cfb35a",
+   "gd": "2026-07-07"
   },
   {
    "date": "2026-07-07",
@@ -24226,27 +24237,27 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-25T10:32Z"
+   "ultimo_ok": "2026-12-25T11:02Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-25T10:32Z"
+   "ultimo_ok": "2026-12-25T11:02Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-25T10:32Z"
+   "ultimo_ok": "2026-12-25T11:02Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-25T10:32Z"
+   "ultimo_ok": "2026-12-25T11:02Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-25T10:32Z"
+   "ultimo_ok": "2026-12-25T11:02Z"
   },
   "Jornal de Negócios": {
    "ok": false,
@@ -24261,47 +24272,47 @@
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-25T10:32Z"
+   "ultimo_ok": "2026-12-25T11:02Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-25T10:32Z"
+   "ultimo_ok": "2026-12-25T11:02Z"
   },
   "Diário de Notícias": {
    "ok": true,
-   "n": 136,
-   "ultimo_ok": "2026-12-25T10:32Z"
+   "n": 125,
+   "ultimo_ok": "2026-12-25T11:02Z"
   },
   "Jornal de Notícias": {
    "ok": true,
-   "n": 211,
-   "ultimo_ok": "2026-12-25T10:32Z"
+   "n": 206,
+   "ultimo_ok": "2026-12-25T11:02Z"
   },
   "TSF": {
    "ok": true,
-   "n": 71,
-   "ultimo_ok": "2026-12-25T10:32Z"
+   "n": 72,
+   "ultimo_ok": "2026-12-25T11:02Z"
   },
   "Expresso": {
    "ok": true,
    "n": 199,
-   "ultimo_ok": "2026-12-25T10:32Z"
+   "ultimo_ok": "2026-12-25T11:02Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-25T10:32Z"
+   "ultimo_ok": "2026-12-25T11:02Z"
   },
   "Público": {
    "ok": true,
-   "n": 132,
-   "ultimo_ok": "2026-12-25T10:32Z"
+   "n": 134,
+   "ultimo_ok": "2026-12-25T11:02Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 102,
-   "ultimo_ok": "2026-12-25T10:32Z"
+   "ultimo_ok": "2026-12-25T11:02Z"
   }
  }
 }
