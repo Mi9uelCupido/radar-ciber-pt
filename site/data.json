@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T17:02Z",
+ "generated": "2026-12-25T17:32Z",
  "events": [
   {
    "date": "2026-12-24",
@@ -24270,27 +24270,27 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-25T17:02Z"
+   "ultimo_ok": "2026-12-25T17:32Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-25T17:02Z"
+   "ultimo_ok": "2026-12-25T17:32Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-25T17:02Z"
+   "ultimo_ok": "2026-12-25T17:32Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-25T17:02Z"
+   "ultimo_ok": "2026-12-25T17:32Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-25T17:02Z"
+   "ultimo_ok": "2026-12-25T17:32Z"
   },
   "Jornal de Negócios": {
    "ok": false,
@@ -24305,47 +24305,47 @@
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-25T17:02Z"
+   "ultimo_ok": "2026-12-25T17:32Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-25T17:02Z"
+   "ultimo_ok": "2026-12-25T17:32Z"
   },
   "Diário de Notícias": {
    "ok": true,
-   "n": 118,
-   "ultimo_ok": "2026-12-25T17:02Z"
+   "n": 120,
+   "ultimo_ok": "2026-12-25T17:32Z"
   },
   "Jornal de Notícias": {
    "ok": true,
    "n": 173,
-   "ultimo_ok": "2026-12-25T17:02Z"
+   "ultimo_ok": "2026-12-25T17:32Z"
   },
   "TSF": {
    "ok": true,
-   "n": 64,
-   "ultimo_ok": "2026-12-25T17:02Z"
+   "n": 61,
+   "ultimo_ok": "2026-12-25T17:32Z"
   },
   "Expresso": {
    "ok": true,
    "n": 199,
-   "ultimo_ok": "2026-12-25T17:02Z"
+   "ultimo_ok": "2026-12-25T17:32Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-25T17:02Z"
+   "ultimo_ok": "2026-12-25T17:32Z"
   },
   "Público": {
    "ok": true,
-   "n": 129,
-   "ultimo_ok": "2026-12-25T17:02Z"
+   "n": 127,
+   "ultimo_ok": "2026-12-25T17:32Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 102,
-   "ultimo_ok": "2026-12-25T17:02Z"
+   "ultimo_ok": "2026-12-25T17:32Z"
   }
  }
 }
