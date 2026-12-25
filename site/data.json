@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T12:31Z",
+ "generated": "2026-12-25T13:00Z",
  "events": [
   {
    "date": "2026-12-24",
@@ -99,6 +99,17 @@
    "ent": "Fidelidade",
    "g": "b44ad733",
    "gd": "2026-12-24"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "noticia",
+   "title": "Dominios.pt alvo de ciberataque: dados dos clientes foram acedidos e extraídos",
+   "source": "Pplware",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMWNvWDZURTBVUjNrMFRhb1hZdjA2elVpelVZSy1lcjZEeUMtcjZUcnBpQnlNRmQxUW9QZENNYUJUMGxmLWZmUzFVUVVBcjhFQ0hTdl9TLWhZUmw5eEVkaWExMGJSeThOUV95Y0JQaGRoUXYxWjVYNjVSLTFHd0tKQVBOYV9XUkU1eWl2T1ZHNGI1RGk0ZGJOS0F6bGFsMkd4dDM0ZFhLV2pvS2FlVXdmeG5HSWd4bHdTN3BCbm9n0gHDAUFVX3lxTE1jbWtVdkI0ME9YMEtDLTdMblNmMkwxN0x5QVE5al9CVmdLanVrMnAzb3otUmt6UnZPeGpfY1Y1dG9oNUpvVjE2clU2YjA5S3lRQXBOOERIaE5ZSm5HMWkwQXI2OTNwWHZQaHEzWjM4SGFMLWZCZFY2Z0ZtODZBcG5pZURwTURzZ1RJM042ZXY0VHV6bFFvbW9ud1B5U3dQZ1YwdEhHOXc4QUZqREdzSUdNVWFEbnI4WVZmVGVUOWZ2RlhZYw?oc=5",
+   "tp": "incidente",
+   "ent": "Dominios.pt",
+   "g": "5b757e7c",
+   "gd": "2026-12-15"
   },
   {
    "date": "2026-12-24",
@@ -24237,52 +24248,52 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-25T12:31Z"
+   "ultimo_ok": "2026-12-25T13:00Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-25T12:31Z"
+   "ultimo_ok": "2026-12-25T13:00Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-25T12:31Z"
+   "ultimo_ok": "2026-12-25T13:00Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-25T12:31Z"
+   "ultimo_ok": "2026-12-25T13:00Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-25T12:31Z"
+   "ultimo_ok": "2026-12-25T13:00Z"
   },
   "Jornal de Negócios": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-25T12:31Z"
+   "ultimo_ok": "2026-12-25T13:00Z"
   },
   "SÁBADO": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-25T12:31Z"
+   "ultimo_ok": "2026-12-25T13:00Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-25T12:31Z"
+   "ultimo_ok": "2026-12-25T13:00Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-25T12:31Z"
+   "ultimo_ok": "2026-12-25T13:00Z"
   },
   "Diário de Notícias": {
    "ok": true,
-   "n": 122,
-   "ultimo_ok": "2026-12-25T12:31Z"
+   "n": 126,
+   "ultimo_ok": "2026-12-25T13:00Z"
   },
   "Jornal de Notícias": {
    "ok": false,
@@ -24297,22 +24308,22 @@
   "Expresso": {
    "ok": true,
    "n": 199,
-   "ultimo_ok": "2026-12-25T12:31Z"
+   "ultimo_ok": "2026-12-25T13:00Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-25T12:31Z"
+   "ultimo_ok": "2026-12-25T13:00Z"
   },
   "Público": {
    "ok": true,
-   "n": 138,
-   "ultimo_ok": "2026-12-25T12:31Z"
+   "n": 141,
+   "ultimo_ok": "2026-12-25T13:00Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 102,
-   "ultimo_ok": "2026-12-25T12:31Z"
+   "ultimo_ok": "2026-12-25T13:00Z"
   }
  }
 }
