@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T20:00Z",
+ "generated": "2026-12-26T20:30Z",
  "events": [
   {
    "date": "2026-12-26",
@@ -22586,6 +22586,12 @@
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOX0pURGh3WjdDUDlQZF9tVE1fdVZuOUVEZzFPMGhMLUhtOEJETUo0LTdiZTg1QVpYcXZyQS1GcGpSaHptSkRSdFJna3V4cl9mNmtQZlhWa29UNlJSU1REMU9BWmhwTXhjbUtfaVpQVmxfZlZuMEhGWHpsNWR1SUE2Nmowc0RkZG1HY29vZV9MMUduSnR5OUVzSEJ3S05Yd0syV29PYVFSa1V6U3hORlZNRFR3?oc=5"
   },
   {
+   "date": "2026-12-26",
+   "title": "Ciberataques: \"Quem defende tem de acertar sempre, quem ataca só tem de acertar uma vez\"",
+   "source": "CNN Portugal",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNLUpPU3lMSGhYdERCTE1YRG94UXpUdnpNSi1oQjdOaUpySWJmOHZNcDFLZEtfZFBMLXF3ZWl5UlpBR05SMUZyeDk5Z2FzTjc0Vktlc1N3VGY0bU9NaGhvRnkzZ3phU09PWXFnMjhtUFhJNzliTEY1YUtWYWxycllfQnR2V09lNDZPWktLazNlcjJ0VzloOUZFOHkzOU1XODBVd3JzaU80dnZrNG5WTnp0QVphZlcyeHhhZW1KR245dDVPblpYbW5rZlFJT21jejdyTk1DT3k4WVZBR0k?oc=5"
+  },
+  {
    "date": "2026-12-24",
    "title": "Revista de imprensa: Orçamento, ciberataques e a morte de Clint Eastwood marcam as capas dos jornais",
    "source": "Diário de Notícias",
@@ -24378,52 +24384,52 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-26T20:00Z"
+   "ultimo_ok": "2026-12-26T20:30Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-26T20:00Z"
+   "ultimo_ok": "2026-12-26T20:30Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-26T20:00Z"
+   "ultimo_ok": "2026-12-26T20:30Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-26T20:00Z"
+   "ultimo_ok": "2026-12-26T20:30Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-26T20:00Z"
+   "ultimo_ok": "2026-12-26T20:30Z"
   },
   "Jornal de Negócios": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-26T20:00Z"
+   "ultimo_ok": "2026-12-26T20:30Z"
   },
   "SÁBADO": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-26T20:00Z"
+   "ultimo_ok": "2026-12-26T20:30Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-26T20:00Z"
+   "ultimo_ok": "2026-12-26T20:30Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-26T20:00Z"
+   "ultimo_ok": "2026-12-26T20:30Z"
   },
   "Diário de Notícias": {
    "ok": true,
    "n": 60,
-   "ultimo_ok": "2026-12-26T20:00Z"
+   "ultimo_ok": "2026-12-26T20:30Z"
   },
   "Jornal de Notícias": {
    "ok": false,
@@ -24438,22 +24444,22 @@
   "Expresso": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-26T20:00Z"
+   "ultimo_ok": "2026-12-26T20:30Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-26T20:00Z"
+   "ultimo_ok": "2026-12-26T20:30Z"
   },
   "Público": {
    "ok": true,
-   "n": 112,
-   "ultimo_ok": "2026-12-26T20:00Z"
+   "n": 114,
+   "ultimo_ok": "2026-12-26T20:30Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 102,
-   "ultimo_ok": "2026-12-26T20:00Z"
+   "ultimo_ok": "2026-12-26T20:30Z"
   }
  }
 }
