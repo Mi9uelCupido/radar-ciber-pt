@@ -1,6 +1,17 @@
 {
- "generated": "2026-12-26T07:32Z",
+ "generated": "2026-12-26T08:01Z",
  "events": [
+  {
+   "date": "2026-12-26",
+   "kind": "noticia",
+   "title": "Houve um ciberataque por dia a bancos em Portugal em Dezembro",
+   "source": "Público",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBkQ2RpS1R6dXRWcFlvYzJpY05TM3R1Vm5LU1JVUDB6TnRLVTdvSVpNd0pkaGZQNUJVa2Y3Yjd4c09HSE9LQVJmMWNEdzdWd29IQXNhUVRoMmppUGNfUlVUSV9n?oc=5",
+   "tp": "contexto",
+   "ent": "",
+   "g": "a2823293",
+   "gd": "2026-12-24"
+  },
   {
    "date": "2026-12-24",
    "kind": "noticia",
@@ -24310,82 +24321,82 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-26T07:32Z"
+   "ultimo_ok": "2026-12-26T08:01Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-26T07:32Z"
+   "ultimo_ok": "2026-12-26T08:01Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-26T07:32Z"
+   "ultimo_ok": "2026-12-26T08:01Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-26T07:32Z"
+   "ultimo_ok": "2026-12-26T08:01Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-26T07:32Z"
+   "ultimo_ok": "2026-12-26T08:01Z"
   },
   "Jornal de Negócios": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": "2026-12-26T07:00Z"
+   "ok": true,
+   "n": 20,
+   "ultimo_ok": "2026-12-26T08:01Z"
   },
   "SÁBADO": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": "2026-12-26T07:00Z"
+   "ok": true,
+   "n": 20,
+   "ultimo_ok": "2026-12-26T08:01Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-26T07:32Z"
+   "ultimo_ok": "2026-12-26T08:01Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-26T07:32Z"
+   "ultimo_ok": "2026-12-26T08:01Z"
   },
   "Diário de Notícias": {
    "ok": true,
    "n": 112,
-   "ultimo_ok": "2026-12-26T07:32Z"
+   "ultimo_ok": "2026-12-26T08:01Z"
   },
   "Jornal de Notícias": {
-   "ok": true,
-   "n": 160,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2026-12-26T07:32Z"
   },
   "TSF": {
-   "ok": true,
-   "n": 45,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2026-12-26T07:32Z"
   },
   "Expresso": {
    "ok": true,
    "n": 199,
-   "ultimo_ok": "2026-12-26T07:32Z"
+   "ultimo_ok": "2026-12-26T08:01Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-26T07:32Z"
+   "ultimo_ok": "2026-12-26T08:01Z"
   },
   "Público": {
    "ok": true,
-   "n": 123,
-   "ultimo_ok": "2026-12-26T07:32Z"
+   "n": 122,
+   "ultimo_ok": "2026-12-26T08:01Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 102,
-   "ultimo_ok": "2026-12-26T07:32Z"
+   "ultimo_ok": "2026-12-26T08:01Z"
   }
  }
 }
