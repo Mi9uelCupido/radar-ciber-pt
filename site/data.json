@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T14:01Z",
+ "generated": "2026-12-26T14:31Z",
  "events": [
   {
    "date": "2026-12-26",
@@ -557,6 +557,17 @@
    "title": "CGD continua em baixo. Endesa, ginásios GoFit, IKEA e mais empresas não escapam à onda de ciberataques",
    "source": "Tek Notícias",
    "url": "https://tek.sapo.pt/noticias/computadores/artigos/cgd-continua-em-baixo-endesa-ginasios-gofit-ikea-e-mais-empresas-nao-escapam-a-onda-de-ciberataques/",
+   "tp": "incidente",
+   "ent": "CGD",
+   "g": "dbcce2fc",
+   "gd": "2026-12-20"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "noticia",
+   "title": "Ataque informático à CGD. Governo ativa gabinete de crise em modo alerta",
+   "source": "RTP",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTU1TTW9KaFhfSjdqNjJDZUFIWnh4bTlPQ0ZFd2ZCVURXYkVITHdIUVBRQTQxS1dvWWJPWHVESjJuSlFremhRMWNLNmZpUjZnRzJYWDVobFl1TGRwaEZhOU1Oc0prQTR2My1aSTR5UV9IYlZvRC1nMFc5azhvVHR6R2NyTGVKeFVFbDZER2VfSG5fS2Q2ZDJUelU4SmlmZW1uS283TW9tQlVrM2FscjZFNjJjaw?oc=5",
    "tp": "incidente",
    "ent": "CGD",
    "g": "dbcce2fc",
@@ -22558,6 +22569,12 @@
    "url": "https://cnnportugal.iol.pt/videos/ciberataques-quem-defende-tem-de-acertar-sempre-quem-ataca-so-tem-de-acertar-uma-vez/6b2fb7540cf29f111c0f8221"
   },
   {
+   "date": "2026-12-26",
+   "title": "Imobiliárias pedem apoios do Governo para reforçar segurança contra ciberataques",
+   "source": "Dinheiro Vivo",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOX0pURGh3WjdDUDlQZF9tVE1fdVZuOUVEZzFPMGhMLUhtOEJETUo0LTdiZTg1QVpYcXZyQS1GcGpSaHptSkRSdFJna3V4cl9mNmtQZlhWa29UNlJSU1REMU9BWmhwTXhjbUtfaVpQVmxfZlZuMEhGWHpsNWR1SUE2Nmowc0RkZG1HY29vZV9MMUduSnR5OUVzSEJ3S05Yd0syV29PYVFSa1V6U3hORlZNRFR3?oc=5"
+  },
+  {
    "date": "2026-12-24",
    "title": "Revista de imprensa: Orçamento, ciberataques e a morte de Clint Eastwood marcam as capas dos jornais",
    "source": "Diário de Notícias",
@@ -24350,52 +24367,52 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-26T14:01Z"
+   "ultimo_ok": "2026-12-26T14:31Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-26T14:01Z"
+   "ultimo_ok": "2026-12-26T14:31Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-26T14:01Z"
+   "ultimo_ok": "2026-12-26T14:31Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-26T14:01Z"
+   "ultimo_ok": "2026-12-26T14:31Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-26T14:01Z"
+   "ultimo_ok": "2026-12-26T14:31Z"
   },
   "Jornal de Negócios": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-26T14:01Z"
+   "ultimo_ok": "2026-12-26T14:31Z"
   },
   "SÁBADO": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-26T14:01Z"
+   "ultimo_ok": "2026-12-26T14:31Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-26T14:01Z"
+   "ultimo_ok": "2026-12-26T14:31Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-26T14:01Z"
+   "ultimo_ok": "2026-12-26T14:31Z"
   },
   "Diário de Notícias": {
    "ok": true,
-   "n": 59,
-   "ultimo_ok": "2026-12-26T14:01Z"
+   "n": 57,
+   "ultimo_ok": "2026-12-26T14:31Z"
   },
   "Jornal de Notícias": {
    "ok": false,
@@ -24410,22 +24427,22 @@
   "Expresso": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-26T14:01Z"
+   "ultimo_ok": "2026-12-26T14:31Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-26T14:01Z"
+   "ultimo_ok": "2026-12-26T14:31Z"
   },
   "Público": {
    "ok": true,
    "n": 117,
-   "ultimo_ok": "2026-12-26T14:01Z"
+   "ultimo_ok": "2026-12-26T14:31Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 102,
-   "ultimo_ok": "2026-12-26T14:01Z"
+   "ultimo_ok": "2026-12-26T14:31Z"
   }
  }
 }
