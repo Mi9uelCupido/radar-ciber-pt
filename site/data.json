@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T18:30Z",
+ "generated": "2026-12-26T19:00Z",
  "events": [
   {
    "date": "2026-12-26",
@@ -24378,52 +24378,52 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-26T18:30Z"
+   "ultimo_ok": "2026-12-26T19:00Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-26T18:30Z"
+   "ultimo_ok": "2026-12-26T19:00Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-26T18:30Z"
+   "ultimo_ok": "2026-12-26T19:00Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-26T18:30Z"
+   "ultimo_ok": "2026-12-26T19:00Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-26T18:30Z"
+   "ultimo_ok": "2026-12-26T19:00Z"
   },
   "Jornal de Negócios": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-26T18:30Z"
+   "ultimo_ok": "2026-12-26T19:00Z"
   },
   "SÁBADO": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-26T18:30Z"
+   "ultimo_ok": "2026-12-26T19:00Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-26T18:30Z"
+   "ultimo_ok": "2026-12-26T19:00Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-26T18:30Z"
+   "ultimo_ok": "2026-12-26T19:00Z"
   },
   "Diário de Notícias": {
    "ok": true,
-   "n": 60,
-   "ultimo_ok": "2026-12-26T18:30Z"
+   "n": 62,
+   "ultimo_ok": "2026-12-26T19:00Z"
   },
   "Jornal de Notícias": {
    "ok": false,
@@ -24438,22 +24438,22 @@
   "Expresso": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-26T18:30Z"
+   "ultimo_ok": "2026-12-26T19:00Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-26T18:30Z"
+   "ultimo_ok": "2026-12-26T19:00Z"
   },
   "Público": {
    "ok": true,
-   "n": 105,
-   "ultimo_ok": "2026-12-26T18:30Z"
+   "n": 107,
+   "ultimo_ok": "2026-12-26T19:00Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 102,
-   "ultimo_ok": "2026-12-26T18:30Z"
+   "ultimo_ok": "2026-12-26T19:00Z"
   }
  }
 }
