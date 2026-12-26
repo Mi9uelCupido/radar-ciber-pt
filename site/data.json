@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T07:00Z",
+ "generated": "2026-12-26T07:32Z",
  "events": [
   {
    "date": "2026-12-24",
@@ -22578,6 +22578,12 @@
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORzcxeWJndmlFeFZqcTVnRjVLY1lVOEpIcFIwZGFLZmxxTnNTSFpDZV8zdU8xR09oLTk5V2t2TzZ2X01JWlo3UFpYaC1xQXUtaXdRN2J2R000N2ZTbEMtVDhzX3FKSDJsOEZ4eFpLS0JIa3dYLUxwYnRPS1JrZmZtckpmS1BiSWh1cG8tRVktSjYyZzBXMTF0Q05za1lnNW1OZjN4Q1JfWVF4dGZ2VEsxSXhrQktMdGk4ODRYeWk2eVlUcFluRVdEMDR5SU1vNVdKQlg0?oc=5"
   },
   {
+   "date": "2026-12-22",
+   "title": "Um problema muito humano está a impulsionar os ciberataques com recurso à inteligência artificial",
+   "source": "CNN Portugal",
+   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOSE1wdEtVT0Z1Zmt0ZThMV29WbjVJaVkwYnVpUTN0aWszTVYtOUE1MXFraFR5SlVPelY2RlBlbDNIb3hLX2NMem5PV0kxNU5mUFYzUFA4S2JKMHVGeWN6N1JoWXUyLUQ5NnZKV2JWUVRBZ0xqR2FHRm5ndWFXUVFZTVZXZEhjY3hFbmJKb1liNFZkVTRTZ3NTZEt3aG9qbnhkaGs2bzVJVlQ3bGxsQWk1dzRtMVNLT3ZMQkFnSGJ3ZWxLeVdkMmxLcVZnajJZQXl4V2tNMi15clhnOFJqR3BSM2JyMWFNeWlOWGVHeWZYVXZ6VkVtOFo5SmNTbFd2bWNoRW5FNVhPdnN4Y0ZxRzltZU9ZNmxxektEb20zNGNhRG8?oc=5"
+  },
+  {
    "date": "2026-12-21",
    "title": "Todas as empresas alvo de ciberataque \"comunicam da mesma forma\": \"Não dizem a verdade, dizem 'o site está em manutenção'\"",
    "source": "CNN Portugal",
@@ -24304,82 +24310,82 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-26T07:00Z"
+   "ultimo_ok": "2026-12-26T07:32Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-26T07:00Z"
+   "ultimo_ok": "2026-12-26T07:32Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-26T07:00Z"
+   "ultimo_ok": "2026-12-26T07:32Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-26T07:00Z"
+   "ultimo_ok": "2026-12-26T07:32Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-26T07:00Z"
+   "ultimo_ok": "2026-12-26T07:32Z"
   },
   "Jornal de Negócios": {
-   "ok": true,
-   "n": 20,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2026-12-26T07:00Z"
   },
   "SÁBADO": {
-   "ok": true,
-   "n": 20,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2026-12-26T07:00Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-26T07:00Z"
+   "ultimo_ok": "2026-12-26T07:32Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-26T07:00Z"
+   "ultimo_ok": "2026-12-26T07:32Z"
   },
   "Diário de Notícias": {
    "ok": true,
    "n": 112,
-   "ultimo_ok": "2026-12-26T07:00Z"
+   "ultimo_ok": "2026-12-26T07:32Z"
   },
   "Jornal de Notícias": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": "2026-12-26T06:32Z"
+   "ok": true,
+   "n": 160,
+   "ultimo_ok": "2026-12-26T07:32Z"
   },
   "TSF": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": "2026-12-26T06:32Z"
+   "ok": true,
+   "n": 45,
+   "ultimo_ok": "2026-12-26T07:32Z"
   },
   "Expresso": {
    "ok": true,
    "n": 199,
-   "ultimo_ok": "2026-12-26T07:00Z"
+   "ultimo_ok": "2026-12-26T07:32Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-26T07:00Z"
+   "ultimo_ok": "2026-12-26T07:32Z"
   },
   "Público": {
    "ok": true,
-   "n": 124,
-   "ultimo_ok": "2026-12-26T07:00Z"
+   "n": 123,
+   "ultimo_ok": "2026-12-26T07:32Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 102,
-   "ultimo_ok": "2026-12-26T07:00Z"
+   "ultimo_ok": "2026-12-26T07:32Z"
   }
  }
 }
