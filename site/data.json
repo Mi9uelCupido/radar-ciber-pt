@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T23:30Z",
+ "generated": "2026-12-26T00:01Z",
  "events": [
   {
    "date": "2026-12-24",
@@ -2528,6 +2528,17 @@
    "ent": "Ministério da Justiça",
    "g": "75744b69",
    "gd": "2026-12-07"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "noticia",
+   "title": "Ciberataque à EPAL obriga a desativar site, mas abastecimento de água está assegurado",
+   "source": "Expresso",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZWM3eWZ0VXpsMXQwTG9CZEpNbndiOUw0T0hrX0Jxb05kYmNDRE1ZbGREYmxmRVJnemlZRmZRd3JKNXVDRXJQbGlrZ25HSHF6ZzNzcUxYWlduSjU2djRnUDN6RFllNW5JU2IwTHFtZFdsRjlZWF8waVZ5S1lMc2NKMGd6NG4tSUpoTWdfanVRN0pwbEthMUdBQlA2UFpFU3Y2TW41UWhRUzVLYjIxbTVON2VvT0lQQTExWGRRalZ5X3ZoVUsxMHAwS0ZpTFFqYlJjSTRSZ0ZRMFM0aFAxLXc?oc=5",
+   "tp": "incidente",
+   "ent": "EPAL",
+   "g": "c8b94fdf",
+   "gd": "2026-12-08"
   },
   {
    "date": "2026-12-08",
@@ -24270,52 +24281,52 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-25T23:30Z"
+   "ultimo_ok": "2026-12-26T00:01Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-25T23:30Z"
+   "ultimo_ok": "2026-12-26T00:01Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-25T23:30Z"
+   "ultimo_ok": "2026-12-26T00:01Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-25T23:30Z"
+   "ultimo_ok": "2026-12-26T00:01Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-25T23:30Z"
+   "ultimo_ok": "2026-12-26T00:01Z"
   },
   "Jornal de Negócios": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-25T23:30Z"
+   "ultimo_ok": "2026-12-26T00:01Z"
   },
   "SÁBADO": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-25T23:30Z"
+   "ultimo_ok": "2026-12-26T00:01Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-25T23:30Z"
+   "ultimo_ok": "2026-12-26T00:01Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-25T23:30Z"
+   "ultimo_ok": "2026-12-26T00:01Z"
   },
   "Diário de Notícias": {
    "ok": true,
    "n": 112,
-   "ultimo_ok": "2026-12-25T23:30Z"
+   "ultimo_ok": "2026-12-26T00:01Z"
   },
   "Jornal de Notícias": {
    "ok": false,
@@ -24330,22 +24341,22 @@
   "Expresso": {
    "ok": true,
    "n": 199,
-   "ultimo_ok": "2026-12-25T23:30Z"
+   "ultimo_ok": "2026-12-26T00:01Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-25T23:30Z"
+   "ultimo_ok": "2026-12-26T00:01Z"
   },
   "Público": {
    "ok": true,
    "n": 123,
-   "ultimo_ok": "2026-12-25T23:30Z"
+   "ultimo_ok": "2026-12-26T00:01Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 102,
-   "ultimo_ok": "2026-12-25T23:30Z"
+   "ultimo_ok": "2026-12-26T00:01Z"
   }
  }
 }
