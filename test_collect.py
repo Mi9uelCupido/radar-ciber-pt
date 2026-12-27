@@ -52,6 +52,25 @@ class EntityTests(unittest.TestCase):
         self.assertEqual(collect._norm(collect.clean_title("A &#39;B&#39;", "RTP")), "ab")
 
 
+class MarcaMultinacionalTests(unittest.TestCase):
+    def test_brand_abroad_is_not_a_portugal_signal(self):
+        for t in ("Vodafone do Reino Unido confirma ciberataque", "Vodafone alvo de ataque informático no Reino Unido"):
+            self.assertFalse(collect.has_pt(t), t)
+        self.assertTrue(collect.has_pt("Vodafone Portugal alvo de ciberataque como no Reino Unido"))
+        self.assertTrue(collect.has_pt("Vodafone alvo de ciberataque"))
+
+
+class RecolhaParalelaTests(unittest.TestCase):
+    def test_a_failing_source_does_not_stop_the_others_and_order_is_kept(self):
+        def fake(url, timeout=30):
+            if "b" in url:
+                raise OSError("x")
+            return url.encode()
+        with patch.object(collect, "get", fake):
+            self.assertEqual(collect.fetch_all([("A", "a"), ("B", "b"), ("C", "c")]),
+                             [("A", b"a"), ("B", None), ("C", b"c")])
+
+
 class HistoricoTests(unittest.TestCase):
     def run_merge(self, root, content):
         out = root / "site" / "data.json"

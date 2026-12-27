@@ -7,11 +7,15 @@ Produz site/data.json. Acumula: os RSS só mostram o passado recente. Só a cura
 """
 import hashlib
 import html
-import json, os, re, sys, time, urllib.error, urllib.request, urllib.parse
+import json, os, re, sys, time, unicodedata, urllib.error, urllib.request, urllib.parse
 import xml.etree.ElementTree as ET
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
+
+import classificar
+import oficial
 
 ROOT = Path(__file__).parent
 OUT = ROOT / "site" / "data.json"
@@ -57,9 +61,15 @@ _LABELS = (r"(?:portugal|país|pais|mundo|economia|tecnologia|internet|última h
 _SUF = re.compile(r"(?:\s+[-–—|]\s+" + _LABELS + r")+\s*$", re.I)
 
 
+_MULTI = re.compile(r"\bvodafone\b", re.I)
+
+
 def has_pt(title):
     """Sinal português no título, ignorando sufixos de site/secção."""
-    return bool(PT_STRONG.search(re.sub(r"porto rico", "", _SUF.sub("", title), flags=re.I).strip()))
+    t = re.sub(r"porto rico", "", _SUF.sub("", title), flags=re.I).strip()
+    if FOREIGN.search(t):   # marca multinacional não prova que o caso no estrangeiro é português
+        t = _MULTI.sub("", t)
+    return bool(PT_STRONG.search(t))
 # Só Portugal: um título que refira país/nacionalidade/região estrangeira só passa
 # se também tiver um sinal português forte.
 FOREIGN = re.compile(
@@ -97,6 +107,9 @@ ALLOW_SRC = re.compile(
     r"Tek Notícias|Pplware|IT Security|itsecurity\.pt|TugaTech)$", re.I)
 
 
+HARD_FOREIGN = re.compile(r"brasil|brasileir|angolan|moçambican|espanhol|espanhola", re.I)
+
+
 def keep_source(name):
     return bool(ALLOW_SRC.match((name or "").strip()))
 
@@ -105,14 +118,26 @@ def _norm(s):
     return re.sub(r"[\W_]+", "", (s or "").lower())
 
 
-def _load_excl():
+def _key(date, title):
+    return (date, _norm(html.unescape(title)))
+
+
+def _curadoria():
+    """curadoria.json; estragado = parar (sem as exclusões voltava a publicar o retirado à mão)."""
     f = ROOT / "curadoria.json"
-    if not f.exists():
-        return set(), set()
-    # estragado = parar: sem as exclusões, voltaria a publicar o que foi retirado à mão
-    j = json.loads(f.read_text())
-    return ({(d, _norm(html.unescape(t))) for d, t in j.get("excluir", [])},
-            {(d, _norm(html.unescape(t))) for d, t in j.get("aprovar", [])})
+    return json.loads(f.read_text()) if f.exists() else {}
+
+
+def _load_excl():
+    j = _curadoria()
+    return ({_key(d, t) for d, t in j.get("excluir", [])},
+            {_key(d, t) for d, t in j.get("aprovar", [])})
+
+
+def _load_tipos():
+    """"tipo": listas [data, título, tipo] que fixam o tipo à mão."""
+    return {_key(d, t): tp for d, t, tp in _curadoria().get("tipo", [])
+            if tp in ("incidente", "alerta", "contexto")}
 
 
 EXCL, APROV = _load_excl()  # curadoria manual: (data, título normalizado)
@@ -157,9 +182,6 @@ def keep_title(title, source=None):
     if HARD_FOREIGN.search(title) and not re.search(r"portug|lisboa|\.pt\b", title, re.I):
         return False
     return True
-
-
-HARD_FOREIGN = re.compile(r"brasil|brasileir|angolan|moçambican|espanhol|espanhola", re.I)
 
 
 def get(url, timeout=30):
@@ -254,9 +276,22 @@ FEEDS = [
 ]
 
 
-def feed_events(name, url, raw=None):
+def fetch_all(sources, timeout=30):
+    """Descarrega várias fontes em paralelo (um pedido por site); devolve (nome, bytes|None)
+    pela ordem dada, para o resultado não depender de quem responde primeiro."""
+    def um(src):
+        try:
+            return src[0], get(src[1], timeout=timeout)
+        except Exception as e:
+            print(f"aviso: {src[0]} falhou: {e}", file=sys.stderr)
+            return src[0], None
+    with ThreadPoolExecutor(len(sources)) as ex:
+        return list(ex.map(um, sources))
+
+
+def feed_events(name, raw):
     try:
-        root = _parse_xml(raw if raw is not None else get(url))
+        root = _parse_xml(raw)
     except Exception as e:
         print(f"aviso: feed {name} falhou: {e}", file=sys.stderr)
         _h(name, False)
@@ -289,9 +324,9 @@ _NS = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9",
        "n": "http://www.google.com/schemas/sitemap-news/0.9"}
 
 
-def sitemap_events(name, url, raw=None):
+def sitemap_events(name, raw):
     try:
-        root = _parse_xml(raw if raw is not None else get(url, timeout=40))
+        root = _parse_xml(raw)
     except Exception as e:
         print(f"aviso: sitemap {name} falhou: {e}", file=sys.stderr)
         _h(name, False)
@@ -312,20 +347,22 @@ def sitemap_events(name, url, raw=None):
     return out
 
 
-def from_sitemaps():
+def _from(sources, parse, timeout):
     events = []
-    for name, url in SITEMAPS:
-        events += sitemap_events(name, url) or []
-        time.sleep(1)
+    for name, raw in fetch_all(sources, timeout):
+        if raw is None:
+            _h(name, False)
+        else:
+            events += parse(name, raw) or []
     return events
 
 
 def from_feeds():
-    events = []
-    for name, url in FEEDS:
-        events += feed_events(name, url) or []
-        time.sleep(1)
-    return events
+    return _from(FEEDS, feed_events, 30)
+
+
+def from_sitemaps():
+    return _from(SITEMAPS, sitemap_events, 40)
 
 
 def from_news():
@@ -425,11 +462,6 @@ def from_ransomware():
     return events
 
 
-import unicodedata
-
-import classificar
-import oficial
-
 _STOP = set("""a o as os um uma uns umas de do da dos das em no na nos nas por para com sem sob
 sobre entre apos ate que se ao aos como mais menos muito ja nao sim foi ser sao esta estao ha
 tem teve vai vao pode podem diz dizem segundo apos ainda novo nova mesmo mesma outro outra""".split())
@@ -526,24 +558,10 @@ def assign_groups(events, window_days=3, gap_days=21):
     return events
 
 
-def _load_tipos():
-    """curadoria.json "tipo": listas [data, título, tipo] que fixam o tipo à mão."""
-    try:
-        j = json.loads((ROOT / "curadoria.json").read_text())
-        return {(d, _norm(html.unescape(t))): tp for d, t, tp in j.get("tipo", [])
-                if tp in ("incidente", "alerta", "contexto")}
-    except Exception:
-        return {}
-
-
 def juntar(events):
     """Casos que o agrupamento automático parte: curadoria.json "juntar" = listas de [data, título]."""
-    try:
-        listas = json.loads((ROOT / "curadoria.json").read_text()).get("juntar", [])
-    except Exception:
-        return events
-    for lista in listas:
-        chaves = {(d, _norm(t)) for d, t in lista}
+    for lista in _curadoria().get("juntar", []):
+        chaves = {_key(d, t) for d, t in lista}
         gs = {e["g"] for e in events if (e["date"], _norm(e["title"])) in chaves}
         if len(gs) < 2:
             continue
