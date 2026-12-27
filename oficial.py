@@ -81,9 +81,7 @@ def correr(get):
         return
     j, mudou = json.loads(CERT.read_text()), False
     lidos = j.setdefault("lidos", [])
-    for titulo, url, dia, fonte in _vistos[:5]:
-        if url in lidos:
-            continue
+    for titulo, url, dia, fonte in [v for v in _vistos if v[1] not in lidos][:5]:
         try:
             txt = texto(get(url).decode("utf-8", "replace"))
         except Exception as e:

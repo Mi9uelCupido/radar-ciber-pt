@@ -1,5 +1,9 @@
 import copy
+import json
+import tempfile
 import unittest
+from pathlib import Path
+from unittest.mock import patch
 
 import oficial
 
@@ -26,6 +30,16 @@ class OficialTests(unittest.TestCase):
         self.assertTrue(oficial.aceitar(j, 2025, 3870, "", None, "u", "x", "d"))
         self.assertTrue(oficial.aceitar(j, 2026, 6100, "", None, "u", "x", "d"))
         self.assertEqual((j["origem"]["2026"], j["parcial"]), ("relatorio", {}))
+
+    def test_artigos_ja_lidos_nao_tapam_os_novos(self):
+        with tempfile.TemporaryDirectory() as d:
+            cert = Path(d) / "cert-pt.json"
+            cert.write_text(json.dumps(dict(BASE, lidos=[f"https://x.pt/{i}" for i in range(5)])))
+            vistos = [("t", f"https://x.pt/{i}", "2026-10-01", "Lusa") for i in range(6)]
+            pedidos = []
+            with patch.object(oficial, "CERT", cert), patch.object(oficial, "_vistos", vistos):
+                oficial.correr(lambda u: pedidos.append(u) or b"")
+            self.assertEqual(pedidos, ["https://x.pt/5"])
 
     def test_recusa_valores_suspeitos(self):
         j = copy.deepcopy(BASE)

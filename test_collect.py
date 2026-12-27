@@ -52,6 +52,39 @@ class EntityTests(unittest.TestCase):
         self.assertEqual(collect._norm(collect.clean_title("A &#39;B&#39;", "RTP")), "ab")
 
 
+class HistoricoTests(unittest.TestCase):
+    def run_merge(self, root, content):
+        out = root / "site" / "data.json"
+        out.parent.mkdir()
+        out.write_text(content)
+        collect._quar_new.clear()
+        with patch.object(collect, "OUT", out), patch.object(collect, "QUARENTENA", root / "quarentena.json"):
+            collect.merge_save([])
+        return out
+
+    def test_corrupt_data_file_is_never_overwritten(self):
+        with tempfile.TemporaryDirectory() as d:
+            with self.assertRaises(Exception):
+                self.run_merge(Path(d), '{"events": [')
+            self.assertEqual((Path(d) / "site" / "data.json").read_text(), '{"events": [')
+
+    def test_filtered_old_news_goes_to_quarantine_and_approval_keeps_it(self):
+        ev = {"date": "2026-01-02", "kind": "noticia", "title": "Webinar sobre ciberataque em Portugal",
+              "source": "RTP", "url": "https://x.pt/a"}
+        with tempfile.TemporaryDirectory() as d:
+            j = json.loads(self.run_merge(Path(d), json.dumps({"events": [ev]})).read_text())
+            self.assertEqual([q["title"] for q in j["quarentena"]], [ev["title"]])
+        with tempfile.TemporaryDirectory() as d, patch.object(collect, "APROV", {(ev["date"], collect._norm(ev["title"]))}):
+            j = json.loads(self.run_merge(Path(d), json.dumps({"events": [ev]})).read_text())
+            self.assertEqual(len(j["events"]), 1)
+
+    def test_broken_curation_file_stops_the_run(self):
+        with tempfile.TemporaryDirectory() as d:
+            (Path(d) / "curadoria.json").write_text("{")
+            with patch.object(collect, "ROOT", Path(d)), self.assertRaises(ValueError):
+                collect._load_excl()
+
+
 class TipoManualTests(unittest.TestCase):
     def test_curadoria_fixes_the_type(self):
         t = "Ciberataque à EDP"

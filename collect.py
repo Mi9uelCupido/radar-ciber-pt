@@ -2,8 +2,8 @@
 """Recolhe incidentes de cibersegurança reportados publicamente em Portugal.
 
 Fontes: ransomware.live (país=PT) e Google Notícias RSS (títulos/ligações).
-Produz site/data.json. Acumula: nunca apaga eventos já recolhidos (os RSS só
-mostram o passado recente). Só stdlib.
+Produz site/data.json. Acumula: os RSS só mostram o passado recente. Só a curadoria
+(excluir) retira notícias; as que um filtro novo rejeitar vão para quarentena. Só stdlib.
 """
 import hashlib
 import html
@@ -106,12 +106,13 @@ def _norm(s):
 
 
 def _load_excl():
-    try:
-        j = json.loads((ROOT / "curadoria.json").read_text())
-        return ({(d, _norm(html.unescape(t))) for d, t in j.get("excluir", [])},
-                {(d, _norm(html.unescape(t))) for d, t in j.get("aprovar", [])})
-    except Exception:
+    f = ROOT / "curadoria.json"
+    if not f.exists():
         return set(), set()
+    # estragado = parar: sem as exclusões, voltaria a publicar o que foi retirado à mão
+    j = json.loads(f.read_text())
+    return ({(d, _norm(html.unescape(t))) for d, t in j.get("excluir", [])},
+            {(d, _norm(html.unescape(t))) for d, t in j.get("aprovar", [])})
 
 
 EXCL, APROV = _load_excl()  # curadoria manual: (data, título normalizado)
@@ -557,12 +558,10 @@ def juntar(events):
 def merge_save(new):
     old, prev_data_quar, prev_fontes = [], [], {}
     if OUT.exists():
-        try:
-            _j = json.loads(OUT.read_text())
-            old, prev_data_quar = _j.get("events", []), _j.get("quarentena", [])
-            prev_fontes = _j.get("fontes", {})
-        except Exception:
-            pass
+        # ilegível = parar: continuar com a lista vazia apagava o histórico
+        _j = json.loads(OUT.read_text())
+        old, prev_data_quar = _j["events"], _j.get("quarentena", [])
+        prev_fontes = _j.get("fontes", {})
     # A API devolve sempre a lista completa de Portugal: substituir as alegações antigas
     # evita duplicados quando a data muda (attackdate vs discovered). Salvaguarda: só se a
     # lista nova tiver pelo menos 80% das antigas.
@@ -579,10 +578,12 @@ def merge_save(new):
         if e.get("kind") != "noticia":
             kept_old.append(e)
             continue
-        if not (keep_title(e["title"], e.get("source")) and keep_source(e.get("source"))
-                and not excluded(e["date"], e["title"], e.get("source"))):
+        if excluded(e["date"], e["title"], e.get("source")):
             continue
-        if not (has_pt(e["title"]) or approved(e["date"], e["title"], e.get("source"))):
+        # o que um filtro novo rejeitar vai para quarentena (revisão), não desaparece
+        if not approved(e["date"], e["title"], e.get("source")) and not (
+                keep_title(e["title"], e.get("source")) and keep_source(e.get("source"))
+                and has_pt(e["title"])):
             _quar_new.append({k: e[k] for k in ("date", "title", "source", "url")})
             continue
         kept_old.append(e)
@@ -602,12 +603,14 @@ def merge_save(new):
     for nome, h in _health.items():
         ult = now if h["ok"] else (prev_fontes.get(nome, {}).get("ultimo_ok") or "")
         fontes[nome] = {"ok": h["ok"], "n": h["n"], "ultimo_ok": ult}
-    OUT.write_text(json.dumps({
+    tmp = OUT.with_suffix(".tmp")   # escrever à parte e trocar: nunca deixa o ficheiro a meio
+    tmp.write_text(json.dumps({
         "generated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
         "events": merged,
         "quarentena": quar,   # persiste entre execuções da Action (só data.json é publicado)
         "fontes": fontes,     # saúde de cada fonte na última recolha
     }, ensure_ascii=False, indent=1))
+    tmp.replace(OUT)
     n_groups = len({e["g"] for e in merged})
     print(f"{len(new)} recolhidos agora, {len(merged)} registos em {n_groups} ocorrências "
           f"-> {OUT} | quarentena: {len(_quar_new)} novos")

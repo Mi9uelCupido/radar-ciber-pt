@@ -6,6 +6,11 @@ from pathlib import Path
 
 
 class WorkflowTests(unittest.TestCase):
+    def test_tests_run_before_collecting(self):
+        workflow = Path('.github/workflows/update.yml').read_text()
+        self.assertIn('python3 -m unittest discover', workflow)
+        self.assertLess(workflow.index('unittest discover'), workflow.index('python3 collect.py'))
+
     def test_push_failure_stops_persistence_step(self):
         workflow = Path('.github/workflows/update.yml').read_text()
         part = workflow.split('      - name: Gravar dados (só se mudaram)', 1)[1]
