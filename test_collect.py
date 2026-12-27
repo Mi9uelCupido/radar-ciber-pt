@@ -52,6 +52,16 @@ class EntityTests(unittest.TestCase):
         self.assertEqual(collect._norm(collect.clean_title("A &#39;B&#39;", "RTP")), "ab")
 
 
+class TipoManualTests(unittest.TestCase):
+    def test_curadoria_fixes_the_type(self):
+        t = "Ciberataque à EDP"
+        ev = [{"date": "2026-01-02", "kind": "noticia", "title": t, "source": "RTP", "url": "https://x.pt/a"}]
+        with patch.object(collect, "_load_tipos", return_value={("2026-01-02", collect._norm(t)): "contexto"}):
+            collect.assign_groups(ev)
+        self.assertEqual(ev[0]["tp"], "contexto")
+        self.assertEqual(ev[0]["ent"], "")
+
+
 class NewsTests(unittest.TestCase):
     def test_invalid_date_skips_only_that_item(self):
         rss = b'''<rss><channel>

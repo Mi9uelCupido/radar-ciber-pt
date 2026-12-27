@@ -476,8 +476,9 @@ def assign_groups(events, window_days=3, gap_days=21):
     day = lambda s: datetime.strptime(s, "%Y-%m-%d").toordinal()
     news = sorted((e for e in events if e["kind"] == "noticia"), key=lambda e: (e["date"], e["title"]))
     grupos, abertos, soltos = [], {}, []
+    tipos = _load_tipos()
     for e in news:
-        e["tp"] = classificar.tipo(e["title"], e["date"])
+        e["tp"] = tipos.get((e["date"], _norm(e["title"]))) or classificar.tipo(e["title"], e["date"])
         e["ent"] = classificar.entidade(e["title"], e["date"]) if e["tp"] == "incidente" else ""
         o = day(e["date"])
         if e["ent"]:
@@ -514,6 +515,16 @@ def assign_groups(events, window_days=3, gap_days=21):
             e["g"] = hashlib.md5((e["date"] + e["title"] + e["kind"] + str(e.get("rid", ""))).encode()).hexdigest()[:8]
             e["gd"] = e["date"]
     return events
+
+
+def _load_tipos():
+    """curadoria.json "tipo": listas [data, título, tipo] que fixam o tipo à mão."""
+    try:
+        j = json.loads((ROOT / "curadoria.json").read_text())
+        return {(d, _norm(html.unescape(t))): tp for d, t, tp in j.get("tipo", [])
+                if tp in ("incidente", "alerta", "contexto")}
+    except Exception:
+        return {}
 
 
 def juntar(events):
