@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T13:01Z",
+ "generated": "2026-12-27T13:32Z",
  "events": [
   {
    "date": "2026-12-26",
@@ -16327,6 +16327,17 @@
   {
    "date": "2022-02-08",
    "kind": "noticia",
+   "title": "Vodafone Portugal foi alvo de ataque informático",
+   "source": "Jornal de Negócios",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbndnb3ptNTZkMjJ2eTlWTGZoajR1bVJnTjVLa2RfbElVZmxfQzRwUzVxMVMzR2EtZlhDdXBMNWlmSzd2VjF0VVNjRG5VVjRMOTg3cUhSdVF2bmlnSUlJQ3R4aHUxdjF6dEJVV29YYUt6X19RU2lEbkF6a0VEOXp3MUdpMDZTd2Q5YV9kWlpfRGRJQl8wX0x3MjBjXzZ2UdIBmAFBVV95cUxON0E2SXFLXzRpSE5XODNJQnhCSVRESi1VOXloSVRGbTRJZ1N6TXE1VlZEUG8tOUhJRDB5NnhEZUk2dHdPYzM0Z2VZSlNVY2JZam9sbUZ3TElzeXpkN1QzWi1jenJsZG9CZ0EwWTJJU24xaDlfbnZSLUp4a0xvZU9VSEdLYjExQjNjNmtoYjFkNndJQUVYemVTUA?oc=5",
+   "tp": "incidente",
+   "ent": "Vodafone",
+   "g": "76e81a63",
+   "gd": "2022-02-07"
+  },
+  {
+   "date": "2022-02-08",
+   "kind": "noticia",
    "title": "Vodafone Portugal confirma que foi alvo de ciberataque \"deliberado e malicioso\" - Computadores - SAPO Tek",
    "source": "Tek Notícias",
    "url": "https://arquivo.pt/wayback/20230503182444/https://tek.sapo.pt/noticias/computadores/artigos/vodafone-portugal-confirma-que-foi-alvo-de-ciberataque",
@@ -23736,87 +23747,94 @@
    "gd": "2016-02-22"
   }
  ],
- "quarentena": [],
+ "quarentena": [
+  {
+   "date": "2026-12-25",
+   "title": "Subtraíram \"vários milhões de yuan\": empresas de pagamento chinesas alvo de ciberataques apoiados pela IA",
+   "source": "CNN Portugal",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPOHg5NlV1QVNJdW01NGpTQjlUZDRiUFVHSm9nLUpOY0dpWlNjRUUxdWFNU0ZDVWxqaWVLREN5Tmc2eDRFLUxtcDgzQUZvLUxvQTRXel9mZm1PUmdHWHlOMXp0cnpmRm4zREwtRUdWM1ZUTlh3bjFoQm9hNW1LZGE2X0hEZkowZnVQWFBLZUZzSjNQMVJXa09Qb3NFZ1JEQzNGWmkyNzR0VEtyY1NILU10QnFmQnNnNEhYcUh2WXBXQWhCaVZ4LUg0N3hncUMxRXlLc3lfNmhvLUd6bUNySWs5bGVqTjNkY043cENsMm53LVNKU2l2MDVoczJIZzU4ZWc?oc=5"
+  }
+ ],
  "fontes": {
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-27T13:01Z"
+   "ultimo_ok": "2026-12-27T13:32Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-27T13:01Z"
+   "ultimo_ok": "2026-12-27T13:32Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-27T13:01Z"
+   "ultimo_ok": "2026-12-27T13:32Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-27T13:01Z"
+   "ultimo_ok": "2026-12-27T13:32Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-27T13:01Z"
+   "ultimo_ok": "2026-12-27T13:32Z"
   },
   "Jornal de Negócios": {
-   "ok": true,
-   "n": 20,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2026-12-27T13:01Z"
   },
   "SÁBADO": {
-   "ok": true,
-   "n": 20,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2026-12-27T13:01Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-27T13:01Z"
+   "ultimo_ok": "2026-12-27T13:32Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-27T13:01Z"
+   "ultimo_ok": "2026-12-27T13:32Z"
   },
   "Diário de Notícias": {
    "ok": true,
-   "n": 54,
-   "ultimo_ok": "2026-12-27T13:01Z"
+   "n": 55,
+   "ultimo_ok": "2026-12-27T13:32Z"
   },
   "Jornal de Notícias": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": "2026-12-27T09:02Z"
+   "ok": true,
+   "n": 152,
+   "ultimo_ok": "2026-12-27T13:32Z"
   },
   "TSF": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": "2026-12-27T09:02Z"
+   "ok": true,
+   "n": 47,
+   "ultimo_ok": "2026-12-27T13:32Z"
   },
   "Expresso": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-27T13:01Z"
+   "ultimo_ok": "2026-12-27T13:32Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-27T13:01Z"
+   "ultimo_ok": "2026-12-27T13:32Z"
   },
   "Público": {
    "ok": true,
-   "n": 128,
-   "ultimo_ok": "2026-12-27T13:01Z"
+   "n": 126,
+   "ultimo_ok": "2026-12-27T13:32Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 103,
-   "ultimo_ok": "2026-12-27T13:01Z"
+   "ultimo_ok": "2026-12-27T13:32Z"
   }
  }
 }
