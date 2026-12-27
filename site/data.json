@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T11:01Z",
+ "generated": "2026-12-27T11:07Z",
  "events": [
   {
    "date": "2026-12-26",
@@ -1111,6 +1111,16 @@
    "ent": "",
    "g": "326b9d28",
    "gd": "2026-12-22"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "ransomware",
+   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por thegentlemen",
+   "source": "ransomware.live",
+   "url": "https://www.ransomware.live/",
+   "rid": "aa2be927f935859e",
+   "g": "88b75514",
+   "gd": "2026-12-21"
   },
   {
    "date": "2026-12-21",
@@ -23434,21 +23444,9 @@
   },
   {
    "date": "2026-12-11",
-   "title": "Líderes mundiais, estrelas de Hollywood e membros da realeza entre as personalidades com dados expostos",
-   "source": "Diário de Notícias",
-   "url": "https://www.dn.pt/sociedade/lderes-mundiais-estrelas-de-hollywood-e-membros-da-realeza-entre-as-personalidades-com-dados-expostos"
-  },
-  {
-   "date": "2026-12-11",
    "title": "António Costa entre dirigentes internacionais vítimas de fuga de dados",
    "source": "ECO",
    "url": "https://eco.sapo.pt/2026/12/11/antonio-costa-entre-dirigentes-internacionais-vitimas-de-fuga-de-dados/"
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Nestlé alvo de ciberataque com acesso a dados de colaboradores e consumidores",
-   "source": "TSF",
-   "url": "https://www.tsf.pt/mundo/artigo/nestle-alvo-de-ciberataque-com-acesso-a-dados-de-colaboradores-e-consumidores/18157392"
   },
   {
    "date": "2026-12-04",
@@ -23493,28 +23491,10 @@
    "url": "https://www.jn.pt/justica/artigo/ciberataques-continuam-a-aumentar-e-assim-vao-continuar-alerta-especialista/18010317"
   },
   {
-   "date": "2025-10-15",
-   "title": "Mango sofre ciberataque e dados pessoais dos clientes ficam expostos",
-   "source": "ECO",
-   "url": "https://eco.sapo.pt/2025/10/15/mango-sofre-ciberataque-e-dados-pessoais-dos-clientes-ficam-expostos/"
-  },
-  {
-   "date": "2025-09-20",
-   "title": "Ciberataque obriga a cancelar dezenas de voos em Bruxelas, Londres e Berlim",
-   "source": "Público",
-   "url": "https://www.publico.pt/2025/09/20/mundo/noticia/ciberataque-causa-atrasos-cancelamentos-aeroportos-bruxelas-berlim-2147922"
-  },
-  {
    "date": "2025-07-02",
    "title": "Fui alvo de um ciberataque, e agora? Quatro passos para recuperar o controlo",
    "source": "Público",
    "url": "https://www.publico.pt/2025/07/02/enter/noticia/alvo-ciberataque-devo-cinco-passos-recuperar-controlo-2138647"
-  },
-  {
-   "date": "2025-06-20",
-   "title": "\"Tomar medidas proativas\" e \"atualizar passwords\". Conselhos para evitar a fuga de dados",
-   "source": "Jornal de Negócios",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/tomar-medidas-proativas-e-atualizar-passwords-conselhos-para-evitar-a-fuga-de-dados"
   },
   {
    "date": "2025-05-01",
@@ -23559,12 +23539,6 @@
    "url": "https://eco.sapo.pt/2024/10/02/proteja-a-sua-pme-de-ciberataques/"
   },
   {
-   "date": "2024-09-10",
-   "title": "Dona da Cortefiel e Women'secret sofre ataque informático. Autores exigem 800 mil euros",
-   "source": "Jornal de Negócios",
-   "url": "https://www.jornaldenegocios.pt/empresas/comercio/detalhe/dona-da-cortefiel-e-womensecret-sofre-ataque-informatico-autores-exigem-800-mil-euros"
-  },
-  {
    "date": "2023-12-22",
    "title": "Conflitos geopolíticos, gestão de multidões e ciberataques entre os principais riscos para a segurança durante as festas de Natal",
    "source": "ECO",
@@ -23587,12 +23561,6 @@
    "title": "Vai de férias? Especialistas dão conselhos para minimizar risco de ciberataques",
    "source": "TSF",
    "url": "https://www.tsf.pt/portugal/artigo/vai-de-ferias-especialistas-dao-conselhos-para-minimizar-risco-de-ciberataques/16793850"
-  },
-  {
-   "date": "2023-07-14",
-   "title": "Ciberataques tornaram-se “arma comunicacional” de Moscovo e Kiev, alertam especialistas",
-   "source": "Público",
-   "url": "https://www.publico.pt/2023/07/14/tecnologia/noticia/ciberataques-tornaramse-arma-comunicacional-moscovo-kiev-alertam-especialistas-2056050"
   },
   {
    "date": "2023-03-16",
@@ -23679,28 +23647,10 @@
    "url": "https://www.dn.pt/arquivo/diario-de-noticias/os-jovens-estao-aborrecidos-e-estao-a-hackear-o-que-veem-mas-o-pior-e-o-phishing-12050725.html"
   },
   {
-   "date": "2019-10-14",
-   "title": "Insurance Europe recusa seguro obrigatório para ciberataques",
-   "source": "ECO",
-   "url": "https://eco.sapo.pt/2019/10/14/insurance-europe-recusa-seguro-obrigatorio-para-ciberataques/"
-  },
-  {
-   "date": "2018-11-30",
-   "title": "Marriott alvo de ataque informático. Fuga afeta 500 milhões de clientes",
-   "source": "ECO",
-   "url": "https://eco.sapo.pt/2018/11/30/marriott-alvo-de-ataque-informatico-fuga-afeta-500-milhoes-de-clientes/"
-  },
-  {
    "date": "2018-03-13",
    "title": "Aprovada audição urgente de Santos Silva no parlamento sobre ciberataques",
    "source": "TSF",
    "url": "https://www.tsf.pt/politica/artigo/aprovada-audicao-urgente-de-santos-silva-no-parlamento-sobre-ciberataques/9184074"
-  },
-  {
-   "date": "2017-11-22",
-   "title": "Uber pagou 100.000 dólares para ‘hackers’ apagarem dados roubados",
-   "source": "ECO",
-   "url": "https://eco.sapo.pt/2017/11/22/uber-pagou-100-000-dolares-para-hackers-apagarem-dados-roubados/"
   },
   {
    "date": "2017-09-30",
@@ -23721,12 +23671,6 @@
    "url": "https://eco.sapo.pt/2017/06/27/pedro-veiga-ciberataques-podem-levar-empresas-a-falencia/"
   },
   {
-   "date": "2017-06-19",
-   "title": "Bancos da zona euro terão de comunicar ciberataques ao BCE",
-   "source": "Diário de Notícias",
-   "url": "https://www.dn.pt/arquivo/diario-de-noticias/bancos-da-zona-euro-terao-de-comunicar-ciberataques-ao-bce-8573906.html"
-  },
-  {
    "date": "2017-05-17",
    "title": "Ciberataque: Claranet diz que piratas informáticos aproveitaram descuidos humanos",
    "source": "Diário de Notícias",
@@ -23739,18 +23683,6 @@
    "url": "https://www.dn.pt/arquivo/diario-de-noticias/ciberataque-perito-informatico-alerta-para-a-possibiliadde-de-novos-ataques-8475081.html"
   },
   {
-   "date": "2017-05-13",
-   "title": "Ciberataque: Ministros do G7 debatem segurança informática",
-   "source": "Diário de Notícias",
-   "url": "https://www.dn.pt/arquivo/diario-de-noticias/ciberataque-ministros-do-g7-debatem-seguranca-informatica-8472927.html"
-  },
-  {
-   "date": "2017-05-13",
-   "title": "Renault admite ter sido afetada por ataque informático",
-   "source": "ECO",
-   "url": "https://eco.sapo.pt/2017/05/13/renault-admite-ter-sido-afetada-por-ataque-informatico/"
-  },
-  {
    "date": "2017-05-12",
    "title": "Ciberataque: Microsoft adiciona proteção complementar contra software malicioso",
    "source": "Diário de Notícias",
@@ -23761,52 +23693,52 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-27T11:01Z"
+   "ultimo_ok": "2026-12-27T11:07Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-27T11:01Z"
+   "ultimo_ok": "2026-12-27T11:07Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-27T11:01Z"
+   "ultimo_ok": "2026-12-27T11:07Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-27T11:01Z"
+   "ultimo_ok": "2026-12-27T11:07Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-27T11:01Z"
+   "ultimo_ok": "2026-12-27T11:07Z"
   },
   "Jornal de Negócios": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-27T11:01Z"
+   "ultimo_ok": "2026-12-27T11:07Z"
   },
   "SÁBADO": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-27T11:01Z"
+   "ultimo_ok": "2026-12-27T11:07Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-27T11:01Z"
+   "ultimo_ok": "2026-12-27T11:07Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-27T11:01Z"
+   "ultimo_ok": "2026-12-27T11:07Z"
   },
   "Diário de Notícias": {
    "ok": true,
    "n": 59,
-   "ultimo_ok": "2026-12-27T11:01Z"
+   "ultimo_ok": "2026-12-27T11:07Z"
   },
   "Jornal de Notícias": {
    "ok": false,
@@ -23821,22 +23753,22 @@
   "Expresso": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-27T11:01Z"
+   "ultimo_ok": "2026-12-27T11:07Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-27T11:01Z"
+   "ultimo_ok": "2026-12-27T11:07Z"
   },
   "Público": {
    "ok": true,
    "n": 139,
-   "ultimo_ok": "2026-12-27T11:01Z"
+   "ultimo_ok": "2026-12-27T11:07Z"
   },
   "ransomware.live": {
    "ok": true,
-   "n": 102,
-   "ultimo_ok": "2026-12-27T11:01Z"
+   "n": 103,
+   "ultimo_ok": "2026-12-27T11:07Z"
   }
  }
 }
