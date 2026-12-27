@@ -46,6 +46,12 @@ class PortugalSignalTests(unittest.TestCase):
             self.assertFalse(collect.has_pt(t), t)
 
 
+class EntityTests(unittest.TestCase):
+    def test_html_entities_are_decoded(self):
+        self.assertEqual(collect.clean_title("Ataque &quot;grave&quot; na EDP", "RTP"), 'Ataque "grave" na EDP')
+        self.assertEqual(collect._norm(collect.clean_title("A &#39;B&#39;", "RTP")), "ab")
+
+
 class NewsTests(unittest.TestCase):
     def test_invalid_date_skips_only_that_item(self):
         rss = b'''<rss><channel>

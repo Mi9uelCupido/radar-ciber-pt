@@ -5,6 +5,7 @@ Fontes: ransomware.live (país=PT) e Google Notícias RSS (títulos/ligações).
 Produz site/data.json. Acumula: nunca apaga eventos já recolhidos (os RSS só
 mostram o passado recente). Só stdlib.
 """
+import html
 import json, os, re, sys, time, urllib.error, urllib.request, urllib.parse
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
@@ -107,8 +108,8 @@ def _norm(s):
 def _load_excl():
     try:
         j = json.loads((ROOT / "curadoria.json").read_text())
-        return ({(d, _norm(t)) for d, t in j.get("excluir", [])},
-                {(d, _norm(t)) for d, t in j.get("aprovar", [])})
+        return ({(d, _norm(html.unescape(t))) for d, t in j.get("excluir", [])},
+                {(d, _norm(html.unescape(t))) for d, t in j.get("aprovar", [])})
     except Exception:
         return set(), set()
 
@@ -131,7 +132,7 @@ def clean_title(title, source):
     qualquer título parecer português. Retira o sufixo antes de filtrar.
     Títulos do Arquivo.pt trazem '<fonte> | ' à frente ou ' | <secção>' atrás:
     fica o segmento mais longo (o título real)."""
-    title = re.sub(r"</?(em|strong|b|i|span)\b[^>]*>", "", title or "")   # marcação que alguns jornais põem no título
+    title = re.sub(r"</?(em|strong|b|i|span)\b[^>]*>", "", html.unescape(title or ""))   # marcação que alguns jornais põem no título
     suf = " - " + (source or "").strip()
     if len(suf) > 3 and title.endswith(suf):
         title = title[: -len(suf)].rstrip()
