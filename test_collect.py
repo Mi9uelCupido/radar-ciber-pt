@@ -32,6 +32,20 @@ class QuarantineTests(unittest.TestCase):
             self.assertEqual({i["title"] for i in saved}, {"Persistido", "Duplicado", "Legado", "Novo"})
 
 
+class PortugalSignalTests(unittest.TestCase):
+    def test_portuguese_companies_count_as_signal(self):
+        for t in ("Ciberataque a plataforma do Credibom expõe clientes",
+                  "Fidelidade confirma ameaça de ciberataque",
+                  "Ciberataque à Fidelidade em investigação"):
+            self.assertTrue(collect.has_pt(t), t)
+
+    def test_loyalty_is_not_the_insurer(self):
+        for t in ("Phishing usa programa de fidelidade para roubar dados",
+                  "Fidelidade de clientes em risco após fuga de dados",
+                  "Cartões de Fidelidade alvo de malware"):
+            self.assertFalse(collect.has_pt(t), t)
+
+
 class NewsTests(unittest.TestCase):
     def test_invalid_date_skips_only_that_item(self):
         rss = b'''<rss><channel>

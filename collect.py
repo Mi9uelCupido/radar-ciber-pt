@@ -38,7 +38,10 @@ PT_STRONG = re.compile(
     r"jerónimo martins|\bgalp\b|\bepal\b|\btap\b|\bsns\b|polícia judiciária|\bpj\b|\bgnr\b|"
     r"\bpsp\b|segurança social|autoridade tributária|câmara municipal|junta de freguesia|"
     r"\.pt\b|\bsapo\b|açores|madeira|algarve|coimbra|braga|setúbal|faro\b|aveiro|"
-    r"hospital (de|do|da|garcia|amadora)|ministério (da|do|de) |governo português|bai europa", re.I)
+    r"hospital (de|do|da|garcia|amadora)|ministério (da|do|de) |governo português|bai europa|"
+    r"\bcredibom\b|"
+    # a seguradora: só com maiúscula, e não "programa/cartão de Fidelidade" nem "Fidelidade de clientes"
+    r"(?-i:(?<![Dd]e )\bFidelidade\b(?! (?:de|do|da|dos|das|ao|à)\b))", re.I)
 PT_HINT = PT_STRONG  # compatibilidade
 # Rótulos de site/secção que os títulos trazem no fim ("... - Internet - SAPO Tek", "... - Portugal"):
 # não são sinal de que o assunto é português, por isso saem antes de procurar o sinal.

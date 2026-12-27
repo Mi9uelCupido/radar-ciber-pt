@@ -52,7 +52,8 @@ button{font:inherit;color:inherit}
 .day{position:relative;min-height:118px;border-radius:10px;border:1px solid var(--line);background:var(--panel);padding:.55rem .65rem;text-align:left;overflow:hidden;cursor:default}
 .day .n{font-size:1.5rem;font-weight:500;color:var(--mut);line-height:1}
 .day.blank{visibility:hidden}
-.day.has{cursor:pointer}
+.day.has,.day.ctx{cursor:pointer}
+.day .ponto{position:absolute;right:.6rem;bottom:.6rem;width:.55rem;height:.55rem;border-radius:999px;background:#8a93a0}
 .day.l1{background:color-mix(in srgb,var(--c-ataque) 14%,var(--panel))}
 .day.l2{background:color-mix(in srgb,var(--c-ataque) 30%,var(--panel))}
 .day.l3{background:color-mix(in srgb,var(--c-ataque) 50%,var(--panel))}
@@ -195,6 +196,8 @@ function renderGrid(){
   const g=$('g');g.replaceChildren();
   ['seg','ter','qua','qui','sex','sáb','dom'].forEach(d=>g.append(el('div','dow',d)));
   const y=cur.getFullYear(),m=cur.getMonth(),lead=(new Date(y,m,1).getDay()+6)%7,n=new Date(y,m+1,0).getDate(),by=byDay(diario());
+  // em "Ocorrências", os dias que só têm contexto ou alertas levam um ponto (não contam)
+  const extra=tema==='todos'?byDay(all.filter(e=>FORA.has(e.t)).flatMap(g=>g.items.map(e=>({...e,inicio:g.date})))):{};
   for(let i=0;i<lead;i++)g.append(el('div','day blank'));
   for(let d=1;d<=n;d++){
     const k=y+'-'+pad(m+1)+'-'+pad(d),ev=by[k]||[];
@@ -209,6 +212,18 @@ function renderGrid(){
       b.addEventListener('click',()=>{
         if(sel===k){sel=null;$('det').hidden=true}   // segundo clique fecha
         else{sel=k;detail(k,ev)}
+        renderGrid();
+      });
+    }
+    else if(extra[k]){
+      const x=extra[k];
+      b.classList.add('ctx');
+      const t='dia '+d+', sem incidentes; '+x.length+(x.length>1?' artigos':' artigo')+' de contexto ou alerta';
+      b.setAttribute('aria-label',t);b.title=t;
+      b.append(el('span','ponto'));
+      b.addEventListener('click',()=>{
+        if(sel===k){sel=null;$('det').hidden=true}
+        else{sel=k;detail(k,x)}
         renderGrid();
       });
     }
@@ -301,7 +316,7 @@ async function atualizar(){
   $('gen').textContent='Atualizado '+j.generated.replace('T',' ').replace('Z',' UTC')+' · '+all.filter(e=>!FORA.has(e.t)).length+' ocorrências ('+events.length+' artigos e alegações)';
   render();
   versao=j.generated;
-  if(sel){const ev=byDay(diario())[sel]; if(ev)detail(sel,ev);else{sel=null;$('det').hidden=true}}
+  if(sel){const ev=byDay(diario())[sel]||(tema==='todos'?byDay(all.filter(e=>FORA.has(e.t)).flatMap(g=>g.items.map(e=>({...e,inicio:g.date}))))[sel]:null); if(ev)detail(sel,ev);else{sel=null;$('det').hidden=true}}
   }catch{if(versao===null)$('gen').textContent='Sem dados.'}finally{ocupado=false}
 }
 atualizar();
