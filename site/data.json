@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T16:30Z",
+ "generated": "2026-12-27T16:32Z",
  "events": [
   {
    "date": "2026-12-27",
@@ -1137,11 +1137,11 @@
   {
    "date": "2026-12-21",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por thegentlemen",
+   "title": "Alegada vítima de ransomware (setor: Saúde) reivindicada por thegentlemen",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "aa2be927f935859e",
-   "g": "88b75514",
+   "g": "8984d2cd",
    "gd": "2026-12-21"
   },
   {
@@ -2038,11 +2038,11 @@
   {
    "date": "2026-12-16",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por N0n",
+   "title": "Alegada vítima de ransomware (setor: Serviços financeiros) reivindicada por N0n",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "2368021d6043fd34",
-   "g": "ca5fb983",
+   "g": "585397d8",
    "gd": "2026-12-16"
   },
   {
@@ -2158,11 +2158,11 @@
   {
    "date": "2026-12-14",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por qilin",
+   "title": "Alegada vítima de ransomware (setor: Outro) reivindicada por qilin",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "8f5702ee3b52751c",
-   "g": "edb3735e",
+   "g": "d1da839f",
    "gd": "2026-12-14"
   },
   {
@@ -2920,7 +2920,7 @@
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "b4efbbaadb35433d",
-   "g": "cbc8cb25",
+   "g": "ea094797",
    "gd": "2026-12-04"
   },
   {
@@ -3249,17 +3249,17 @@
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "6b9c7225a89d66cd",
-   "g": "55ed5a37",
+   "g": "7e514921",
    "gd": "2026-11-17"
   },
   {
    "date": "2026-11-16",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por qilin",
+   "title": "Alegada vítima de ransomware (setor: Tecnologia) reivindicada por qilin",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "df3d44e1f3891111",
-   "g": "fcf2e4dc",
+   "g": "7d7e708e",
    "gd": "2026-11-16"
   },
   {
@@ -3573,11 +3573,11 @@
   {
    "date": "2026-11-07",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por qilin",
+   "title": "Alegada vítima de ransomware (setor: Outro) reivindicada por qilin",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "ecfe9201c0966acb",
-   "g": "bfef5184",
+   "g": "a025b49f",
    "gd": "2026-11-07"
   },
   {
@@ -4045,11 +4045,11 @@
   {
    "date": "2026-10-21",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por N0n",
+   "title": "Alegada vítima de ransomware (setor: Indústria) reivindicada por N0n",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "9da2ac837456511e",
-   "g": "786351c5",
+   "g": "6d260ef3",
    "gd": "2026-10-21"
   },
   {
@@ -4077,11 +4077,11 @@
   {
    "date": "2026-10-19",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por qilin",
+   "title": "Alegada vítima de ransomware (setor: Serviços financeiros) reivindicada por qilin",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "7323ea9441a44cb7",
-   "g": "715a9778",
+   "g": "558b9a25",
    "gd": "2026-10-19"
   },
   {
@@ -4219,41 +4219,41 @@
   {
    "date": "2026-09-29",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por thegentlemen",
+   "title": "Alegada vítima de ransomware (setor: Estado e defesa) reivindicada por thegentlemen",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "fcd631494edfcd67",
-   "g": "0d17a515",
+   "g": "bd78d0a5",
    "gd": "2026-09-29"
   },
   {
    "date": "2026-09-24",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por thegentlemen",
+   "title": "Alegada vítima de ransomware (setor: Outro) reivindicada por thegentlemen",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "12f9b31608da6601",
-   "g": "0fe9d30c",
+   "g": "babbabfb",
    "gd": "2026-09-24"
   },
   {
    "date": "2026-09-23",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por spacebears",
+   "title": "Alegada vítima de ransomware (setor: Indústria) reivindicada por spacebears",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "bc4f0851a64066e9",
-   "g": "0ec4d1d9",
+   "g": "6069e406",
    "gd": "2026-09-23"
   },
   {
    "date": "2026-09-21",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por thegentlemen",
+   "title": "Alegada vítima de ransomware (setor: Outro) reivindicada por thegentlemen",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "4066c08d3675cb73",
-   "g": "34d323a4",
+   "g": "306b7750",
    "gd": "2026-09-21"
   },
   {
@@ -4303,21 +4303,21 @@
   {
    "date": "2026-09-08",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por safepay",
+   "title": "Alegada vítima de ransomware (setor: Serviços profissionais) reivindicada por safepay",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "045fb5d1ef1170f8",
-   "g": "1fcaf86d",
+   "g": "1a616ca8",
    "gd": "2026-09-08"
   },
   {
    "date": "2026-09-07",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por thegentlemen",
+   "title": "Alegada vítima de ransomware (setor: Tecnologia) reivindicada por thegentlemen",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "d73340d16108b34e",
-   "g": "98ec4d0f",
+   "g": "1032920c",
    "gd": "2026-09-07"
   },
   {
@@ -4334,11 +4334,11 @@
   {
    "date": "2026-08-28",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por Panzer",
+   "title": "Alegada vítima de ransomware (setor: Estado e defesa) reivindicada por Panzer",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "affe690bee7447ce",
-   "g": "c091b7af",
+   "g": "418c45df",
    "gd": "2026-08-28"
   },
   {
@@ -4348,7 +4348,7 @@
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "9fa0fa3279507643",
-   "g": "333432c4",
+   "g": "cbd49f60",
    "gd": "2026-08-24"
   },
   {
@@ -4358,7 +4358,7 @@
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "988269a6236c4bf9",
-   "g": "15b1e329",
+   "g": "1a40ab02",
    "gd": "2026-08-22"
   },
   {
@@ -4551,11 +4551,11 @@
   {
    "date": "2026-07-26",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por m3rx",
+   "title": "Alegada vítima de ransomware (setor: Serviços profissionais) reivindicada por m3rx",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "18a046f544d9d83b",
-   "g": "d0ff3d29",
+   "g": "1099e4ea",
    "gd": "2026-07-26"
   },
   {
@@ -4616,21 +4616,21 @@
   {
    "date": "2026-07-23",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por thegentlemen",
+   "title": "Alegada vítima de ransomware (setor: Serviços financeiros) reivindicada por thegentlemen",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "6a33ac9e5e5fb613",
-   "g": "8671d004",
+   "g": "3ab380bf",
    "gd": "2026-07-23"
   },
   {
    "date": "2026-07-21",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por nova",
+   "title": "Alegada vítima de ransomware (setor: Hotelaria e restauração) reivindicada por nova",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "32e877fed3112e5e",
-   "g": "6c983b50",
+   "g": "e07af17d",
    "gd": "2026-07-21"
   },
   {
@@ -4640,7 +4640,7 @@
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "9e64ff4ace9c8697",
-   "g": "c6f68224",
+   "g": "de21775d",
    "gd": "2026-07-20"
   },
   {
@@ -4668,11 +4668,11 @@
   {
    "date": "2026-07-16",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por thegentlemen",
+   "title": "Alegada vítima de ransomware (setor: Transportes) reivindicada por thegentlemen",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "7b313acee8397969",
-   "g": "ff7c2f6b",
+   "g": "24a0e540",
    "gd": "2026-07-16"
   },
   {
@@ -4700,41 +4700,41 @@
   {
    "date": "2026-07-13",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por arcusmedia",
+   "title": "Alegada vítima de ransomware (setor: Serviços profissionais) reivindicada por arcusmedia",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "45899b64d878fd3f",
-   "g": "9aa5ff0e",
+   "g": "24052853",
    "gd": "2026-07-13"
   },
   {
    "date": "2026-07-13",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por qilin",
+   "title": "Alegada vítima de ransomware (setor: Educação) reivindicada por qilin",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "c0435a3dc73a33be",
-   "g": "03b9fb30",
+   "g": "75752219",
    "gd": "2026-07-13"
   },
   {
    "date": "2026-07-10",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por Deadlock",
+   "title": "Alegada vítima de ransomware (setor: Serviços financeiros) reivindicada por Deadlock",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "4fedfc27e528e218",
-   "g": "6fa67690",
+   "g": "5f0543e3",
    "gd": "2026-07-10"
   },
   {
    "date": "2026-07-10",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por thegentlemen",
+   "title": "Alegada vítima de ransomware (setor: Indústria) reivindicada por thegentlemen",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "c3a6458c1edfb6b2",
-   "g": "c1ad874c",
+   "g": "df85c734",
    "gd": "2026-07-10"
   },
   {
@@ -4762,41 +4762,41 @@
   {
    "date": "2026-07-06",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por Majinahanashi",
+   "title": "Alegada vítima de ransomware (setor: Agricultura e alimentação) reivindicada por Majinahanashi",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "eb234d39151b035a",
-   "g": "65dd7d3e",
+   "g": "0bde5e14",
    "gd": "2026-07-06"
   },
   {
    "date": "2026-07-03",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por qilin",
+   "title": "Alegada vítima de ransomware (setor: Tecnologia) reivindicada por qilin",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "561449208ed12ebd",
-   "g": "27758960",
+   "g": "f85d0487",
    "gd": "2026-07-03"
   },
   {
    "date": "2026-06-24",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por nova",
+   "title": "Alegada vítima de ransomware (setor: Serviços profissionais) reivindicada por nova",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "876f7431deb393b5",
-   "g": "b4b3fefd",
+   "g": "bfdc18ce",
    "gd": "2026-06-24"
   },
   {
    "date": "2026-06-16",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por qilin",
+   "title": "Alegada vítima de ransomware (setor: Saúde) reivindicada por qilin",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "4ca77de224c401a9",
-   "g": "e856248b",
+   "g": "640e8e3c",
    "gd": "2026-06-16"
   },
   {
@@ -4846,31 +4846,31 @@
   {
    "date": "2026-06-03",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por qilin",
+   "title": "Alegada vítima de ransomware (setor: Energia e serviços essenciais) reivindicada por qilin",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "3c59a4601b80898b",
-   "g": "1933051c",
+   "g": "22e538e5",
    "gd": "2026-06-03"
   },
   {
    "date": "2026-06-03",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por thegentlemen",
+   "title": "Alegada vítima de ransomware (setor: Agricultura e alimentação) reivindicada por thegentlemen",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "62c24481f21a2156",
-   "g": "f415bd79",
+   "g": "7bc10956",
    "gd": "2026-06-03"
   },
   {
    "date": "2026-06-02",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por settra",
+   "title": "Alegada vítima de ransomware (setor: Indústria) reivindicada por settra",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "e6be2a9628058772",
-   "g": "4ac37777",
+   "g": "9f93864c",
    "gd": "2026-06-02"
   },
   {
@@ -4898,11 +4898,11 @@
   {
    "date": "2026-06-01",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por thegentlemen",
+   "title": "Alegada vítima de ransomware (setor: Serviços profissionais) reivindicada por thegentlemen",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "f63488eb9bc54430",
-   "g": "862c0865",
+   "g": "6061a7c3",
    "gd": "2026-06-01"
   },
   {
@@ -5062,11 +5062,11 @@
   {
    "date": "2026-05-04",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por safepay",
+   "title": "Alegada vítima de ransomware (setor: Agricultura e alimentação) reivindicada por safepay",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "57c56d01997331a7",
-   "g": "37aaae92",
+   "g": "4ae135c3",
    "gd": "2026-05-04"
   },
   {
@@ -5237,51 +5237,51 @@
   {
    "date": "2026-03-26",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por qilin",
+   "title": "Alegada vítima de ransomware (setor: Indústria) reivindicada por qilin",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "7b786a537c14fb6f",
-   "g": "da2180ac",
+   "g": "f0bed7b1",
    "gd": "2026-03-26"
   },
   {
    "date": "2026-03-26",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por qilin",
+   "title": "Alegada vítima de ransomware (setor: Indústria) reivindicada por qilin",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "d142b89274fca237",
-   "g": "1c872dfc",
+   "g": "82d69a6b",
    "gd": "2026-03-26"
   },
   {
    "date": "2026-03-19",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por thegentlemen",
+   "title": "Alegada vítima de ransomware (setor: Tecnologia) reivindicada por thegentlemen",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "18aac4844a40cb53",
-   "g": "ed3779c9",
+   "g": "a9b1ed50",
    "gd": "2026-03-19"
   },
   {
    "date": "2026-03-17",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por safepay",
+   "title": "Alegada vítima de ransomware (setor: Indústria) reivindicada por safepay",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "0ab59cbe93af70d0",
-   "g": "1b359974",
+   "g": "b5464fb5",
    "gd": "2026-03-17"
   },
   {
    "date": "2026-03-11",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por lockbit5",
+   "title": "Alegada vítima de ransomware (setor: Indústria) reivindicada por lockbit5",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "aaf77abf486be325",
-   "g": "bd1fcf21",
+   "g": "abb1316e",
    "gd": "2026-03-11"
   },
   {
@@ -5353,11 +5353,11 @@
   {
    "date": "2026-02-10",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por thegentlemen",
+   "title": "Alegada vítima de ransomware (setor: Hotelaria e restauração) reivindicada por thegentlemen",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "66385571b3a35205",
-   "g": "dbbcaec9",
+   "g": "2921922a",
    "gd": "2026-02-10"
   },
   {
@@ -5385,31 +5385,31 @@
   {
    "date": "2025-12-19",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por nova",
+   "title": "Alegada vítima de ransomware (setor: Educação) reivindicada por nova",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "5cac5c6e3a4539a5",
-   "g": "55193822",
+   "g": "55e46151",
    "gd": "2025-12-19"
   },
   {
    "date": "2025-12-07",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por lockbit5",
+   "title": "Alegada vítima de ransomware (setor: Indústria) reivindicada por lockbit5",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "301a773778b23afc",
-   "g": "b2905a51",
+   "g": "8c8399c4",
    "gd": "2025-12-07"
   },
   {
    "date": "2025-12-04",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por qilin",
+   "title": "Alegada vítima de ransomware (setor: Comércio) reivindicada por qilin",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "9b0c686a195d64ca",
-   "g": "53dd4150",
+   "g": "3f9b3710",
    "gd": "2025-12-04"
   },
   {
@@ -5426,41 +5426,41 @@
   {
    "date": "2025-11-27",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por dragonforce",
+   "title": "Alegada vítima de ransomware (setor: Saúde) reivindicada por dragonforce",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "bbf155d71b3da4aa",
-   "g": "de1f701a",
+   "g": "1dce051e",
    "gd": "2025-11-27"
   },
   {
    "date": "2025-11-26",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por lockbit5",
+   "title": "Alegada vítima de ransomware (setor: Tecnologia) reivindicada por lockbit5",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "5838f4147d290792",
-   "g": "53da49eb",
+   "g": "6ecb6cdb",
    "gd": "2025-11-26"
   },
   {
    "date": "2025-11-20",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por qilin",
+   "title": "Alegada vítima de ransomware (setor: Serviços profissionais) reivindicada por ransomhouse",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "rid": "d27d2c47267078d1",
-   "g": "aa78560b",
+   "rid": "a8cfec349fa7a27b",
+   "g": "e48ca4b5",
    "gd": "2025-11-20"
   },
   {
    "date": "2025-11-20",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por ransomhouse",
+   "title": "Alegada vítima de ransomware (setor: Indústria) reivindicada por qilin",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
-   "rid": "a8cfec349fa7a27b",
-   "g": "f9639ba3",
+   "rid": "d27d2c47267078d1",
+   "g": "61dec3c3",
    "gd": "2025-11-20"
   },
   {
@@ -5543,41 +5543,41 @@
   {
    "date": "2025-10-13",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por obscura",
+   "title": "Alegada vítima de ransomware (setor: Tecnologia) reivindicada por obscura",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "e38553c3647535e4",
-   "g": "dd6c63fd",
+   "g": "3c731593",
    "gd": "2025-10-13"
   },
   {
    "date": "2025-10-05",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por direwolf",
+   "title": "Alegada vítima de ransomware (setor: Serviços profissionais) reivindicada por direwolf",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "0c1a1927fbb33944",
-   "g": "2703791b",
+   "g": "6797f101",
    "gd": "2025-10-05"
   },
   {
    "date": "2025-10-01",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por devman",
+   "title": "Alegada vítima de ransomware (setor: Tecnologia) reivindicada por devman",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "dc5e95c923984667",
-   "g": "b0a4f85e",
+   "g": "46fdda3c",
    "gd": "2025-10-01"
   },
   {
    "date": "2025-09-24",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por ciphbit",
+   "title": "Alegada vítima de ransomware (setor: Serviços profissionais) reivindicada por ciphbit",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "25836a351cdc12ca",
-   "g": "f8a9dadd",
+   "g": "f14149f9",
    "gd": "2025-09-24"
   },
   {
@@ -5616,11 +5616,11 @@
   {
    "date": "2025-09-19",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por obscura",
+   "title": "Alegada vítima de ransomware (setor: Tecnologia) reivindicada por obscura",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "e1cbd715cc0c2cb1",
-   "g": "cff97ee0",
+   "g": "86ba1227",
    "gd": "2025-09-19"
   },
   {
@@ -5714,11 +5714,11 @@
   {
    "date": "2025-08-21",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por dragonforce",
+   "title": "Alegada vítima de ransomware (setor: Serviços profissionais) reivindicada por dragonforce",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "83ab131f4e83372e",
-   "g": "941542ff",
+   "g": "07ebdcfb",
    "gd": "2025-08-21"
   },
   {
@@ -5768,21 +5768,21 @@
   {
    "date": "2025-07-20",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por devman",
+   "title": "Alegada vítima de ransomware (setor: Serviços profissionais) reivindicada por devman",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "6d7a28d341ff8f35",
-   "g": "393648b1",
+   "g": "5190b7a2",
    "gd": "2025-07-20"
   },
   {
    "date": "2025-07-02",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por qilin",
+   "title": "Alegada vítima de ransomware (setor: Hotelaria e restauração) reivindicada por qilin",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "bcd32fd339a027a2",
-   "g": "498bed55",
+   "g": "121b3362",
    "gd": "2025-07-02"
   },
   {
@@ -5898,11 +5898,11 @@
   {
    "date": "2025-05-23",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por nightspire",
+   "title": "Alegada vítima de ransomware (setor: Agricultura e alimentação) reivindicada por nightspire",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "6b2209333f5f51cb",
-   "g": "d97ed411",
+   "g": "927ff0da",
    "gd": "2025-05-23"
   },
   {
@@ -5919,11 +5919,11 @@
   {
    "date": "2025-05-08",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por akira",
+   "title": "Alegada vítima de ransomware (setor: Indústria) reivindicada por akira",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "263281ab18f15fe6",
-   "g": "4a30a0b6",
+   "g": "34a16a14",
    "gd": "2025-05-08"
   },
   {
@@ -5940,11 +5940,11 @@
   {
    "date": "2025-05-05",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por BrainCipher",
+   "title": "Alegada vítima de ransomware (setor: Hotelaria e restauração) reivindicada por BrainCipher",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "22f9cfdce1ec67bb",
-   "g": "1894059e",
+   "g": "00649558",
    "gd": "2025-05-05"
   },
   {
@@ -5983,31 +5983,31 @@
   {
    "date": "2025-04-25",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por nitrogen",
+   "title": "Alegada vítima de ransomware (setor: Hotelaria e restauração) reivindicada por nitrogen",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "e7a366edb17aa661",
-   "g": "3e44e2c6",
+   "g": "2ed5c01e",
    "gd": "2025-04-25"
   },
   {
    "date": "2025-04-22",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por akira",
+   "title": "Alegada vítima de ransomware (setor: Indústria) reivindicada por akira",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "a0b512aaef34ebbd",
-   "g": "9601f2b4",
+   "g": "9f493eed",
    "gd": "2025-04-22"
   },
   {
    "date": "2025-04-18",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por nitrogen",
+   "title": "Alegada vítima de ransomware (setor: Tecnologia) reivindicada por nitrogen",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "2561183287c62437",
-   "g": "103766f2",
+   "g": "12af85b3",
    "gd": "2025-04-18"
   },
   {
@@ -6024,11 +6024,11 @@
   {
    "date": "2025-04-15",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por nova",
+   "title": "Alegada vítima de ransomware (setor: Hotelaria e restauração) reivindicada por nova",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "c22764067b2930c0",
-   "g": "bca802ec",
+   "g": "8c59d68a",
    "gd": "2025-04-15"
   },
   {
@@ -6045,21 +6045,21 @@
   {
    "date": "2025-04-14",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por akira",
+   "title": "Alegada vítima de ransomware (setor: Agricultura e alimentação) reivindicada por akira",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "dc5d39c490384762",
-   "g": "ffdfb616",
+   "g": "8f946c02",
    "gd": "2025-04-14"
   },
   {
    "date": "2025-04-04",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por warlock",
+   "title": "Alegada vítima de ransomware (setor: Energia e serviços essenciais) reivindicada por warlock",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "2e75782114546062",
-   "g": "79947d5d",
+   "g": "7acf386e",
    "gd": "2025-04-04"
   },
   {
@@ -6087,11 +6087,11 @@
   {
    "date": "2025-04-02",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por akira",
+   "title": "Alegada vítima de ransomware (setor: Transportes) reivindicada por akira",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "3cc775127b393a43",
-   "g": "22da01a7",
+   "g": "25fc5c0c",
    "gd": "2025-04-02"
   },
   {
@@ -6229,11 +6229,11 @@
   {
    "date": "2025-03-05",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por lynx",
+   "title": "Alegada vítima de ransomware (setor: Indústria) reivindicada por lynx",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "a3851d4eeee847f4",
-   "g": "f6187f68",
+   "g": "77d525d0",
    "gd": "2025-03-05"
   },
   {
@@ -6294,11 +6294,11 @@
   {
    "date": "2025-01-31",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por akira",
+   "title": "Alegada vítima de ransomware (setor: Tecnologia) reivindicada por akira",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "a645ef8e46aac216",
-   "g": "f771bfa0",
+   "g": "e555b383",
    "gd": "2025-01-31"
   },
   {
@@ -6326,21 +6326,21 @@
   {
    "date": "2025-01-01",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por ciphbit",
+   "title": "Alegada vítima de ransomware (setor: Indústria) reivindicada por ciphbit",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "0c5b9383710d5dab",
-   "g": "79d1f94a",
+   "g": "746049a1",
    "gd": "2025-01-01"
   },
   {
    "date": "2024-12-13",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por ciphbit",
+   "title": "Alegada vítima de ransomware (setor: Serviços financeiros) reivindicada por ciphbit",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "1c025c670227c44d",
-   "g": "f8086fde",
+   "g": "6e4c76d9",
    "gd": "2024-12-13"
   },
   {
@@ -6401,11 +6401,11 @@
   {
    "date": "2024-12-01",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por 8base",
+   "title": "Alegada vítima de ransomware (setor: Indústria) reivindicada por 8base",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "9f1bad5e5e043682",
-   "g": "f60164e9",
+   "g": "c63c6b55",
    "gd": "2024-12-01"
   },
   {
@@ -6554,11 +6554,11 @@
   {
    "date": "2024-11-13",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por qilin",
+   "title": "Alegada vítima de ransomware (setor: Estado e defesa) reivindicada por qilin",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "391ed40ee829f37b",
-   "g": "b4cee202",
+   "g": "f3da83f8",
    "gd": "2024-11-13"
   },
   {
@@ -7455,11 +7455,11 @@
   {
    "date": "2024-06-19",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por akira",
+   "title": "Alegada vítima de ransomware (setor: Serviços profissionais) reivindicada por akira",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "373b66dc3b9ae5f5",
-   "g": "5f085ffd",
+   "g": "9ee7e35b",
    "gd": "2024-06-19"
   },
   {
@@ -7509,11 +7509,11 @@
   {
    "date": "2024-05-31",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por incransom",
+   "title": "Alegada vítima de ransomware (setor: Hotelaria e restauração) reivindicada por incransom",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "dc8f9d48a416c674",
-   "g": "70d11219",
+   "g": "6303b16b",
    "gd": "2024-05-31"
   },
   {
@@ -7541,11 +7541,11 @@
   {
    "date": "2024-05-17",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por spacebears",
+   "title": "Alegada vítima de ransomware (setor: Serviços profissionais) reivindicada por spacebears",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "76703704546236d6",
-   "g": "0f97209d",
+   "g": "6fccf372",
    "gd": "2024-05-17"
   },
   {
@@ -7562,11 +7562,11 @@
   {
    "date": "2024-05-04",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por blackbasta",
+   "title": "Alegada vítima de ransomware (setor: Serviços profissionais) reivindicada por blackbasta",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "253fe853a19b6837",
-   "g": "da972a00",
+   "g": "83342597",
    "gd": "2024-05-04"
   },
   {
@@ -7616,21 +7616,21 @@
   {
    "date": "2024-03-27",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por qilin",
+   "title": "Alegada vítima de ransomware (setor: Tecnologia) reivindicada por qilin",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "919ccb5417931bd3",
-   "g": "b6dc350b",
+   "g": "27559ea7",
    "gd": "2024-03-27"
   },
   {
    "date": "2024-03-16",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por trigona",
+   "title": "Alegada vítima de ransomware (setor: Saúde) reivindicada por trigona",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "731302bf07c92c8d",
-   "g": "2807e845",
+   "g": "603243bb",
    "gd": "2024-03-16"
   },
   {
@@ -7735,11 +7735,11 @@
   {
    "date": "2024-02-05",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por lockbit3",
+   "title": "Alegada vítima de ransomware (setor: Transportes) reivindicada por lockbit3",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "21489ed736032326",
-   "g": "e24e0b68",
+   "g": "7dbfbcff",
    "gd": "2024-02-05"
   },
   {
@@ -7822,11 +7822,11 @@
   {
    "date": "2023-12-21",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por ranstreet",
+   "title": "Alegada vítima de ransomware (setor: Tecnologia) reivindicada por ranstreet",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "5a2575b5abae9e9c",
-   "g": "dd42de61",
+   "g": "eb418026",
    "gd": "2023-12-21"
   },
   {
@@ -7942,11 +7942,11 @@
   {
    "date": "2023-11-07",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por lockbit3",
+   "title": "Alegada vítima de ransomware (setor: Estado e defesa) reivindicada por lockbit3",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "4693e29efe6845f6",
-   "g": "4b9c8747",
+   "g": "7b6419ea",
    "gd": "2023-11-07"
   },
   {
@@ -8062,11 +8062,11 @@
   {
    "date": "2023-10-06",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por rhysida",
+   "title": "Alegada vítima de ransomware (setor: Estado e defesa) reivindicada por rhysida",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "8c79fe553686c870",
-   "g": "d54e9e62",
+   "g": "a6c6a564",
    "gd": "2023-10-06"
   },
   {
@@ -8149,21 +8149,21 @@
   {
    "date": "2023-09-01",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por lockbit3",
+   "title": "Alegada vítima de ransomware (setor: Serviços profissionais) reivindicada por lockbit3",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "5bc07abd68ee3cdf",
-   "g": "98a9c813",
+   "g": "62e19ec6",
    "gd": "2023-09-01"
   },
   {
    "date": "2023-08-29",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por everest",
+   "title": "Alegada vítima de ransomware (setor: Agricultura e alimentação) reivindicada por everest",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "5437465ed52d8b7e",
-   "g": "827ceaa6",
+   "g": "a5bd9cae",
    "gd": "2023-08-29"
   },
   {
@@ -8180,11 +8180,11 @@
   {
    "date": "2023-08-14",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por everest",
+   "title": "Alegada vítima de ransomware (setor: Agricultura e alimentação) reivindicada por everest",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "9dfd012c6db0e373",
-   "g": "ec4811ec",
+   "g": "2e3448d5",
    "gd": "2023-08-14"
   },
   {
@@ -8476,11 +8476,11 @@
   {
    "date": "2023-08-01",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por play",
+   "title": "Alegada vítima de ransomware (setor: Agricultura e alimentação) reivindicada por play",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "6d6f711abcf2e08e",
-   "g": "ec4029ac",
+   "g": "e8553961",
    "gd": "2023-08-01"
   },
   {
@@ -8497,11 +8497,11 @@
   {
    "date": "2023-07-03",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por medusa",
+   "title": "Alegada vítima de ransomware (setor: Hotelaria e restauração) reivindicada por medusa",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "fb2ab7cac8385695",
-   "g": "a766224e",
+   "g": "50a9b0db",
    "gd": "2023-07-03"
   },
   {
@@ -8529,11 +8529,11 @@
   {
    "date": "2023-06-21",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por play",
+   "title": "Alegada vítima de ransomware (setor: Transportes) reivindicada por play",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "a244c88eb58cef38",
-   "g": "fa53389a",
+   "g": "8253a4fa",
    "gd": "2023-06-21"
   },
   {
@@ -8572,11 +8572,11 @@
   {
    "date": "2023-05-30",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por darkrace",
+   "title": "Alegada vítima de ransomware (setor: Indústria) reivindicada por darkrace",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "0b167fd371ec6289",
-   "g": "69bd52b8",
+   "g": "2570ba43",
    "gd": "2023-05-30"
   },
   {
@@ -9165,11 +9165,11 @@
   {
    "date": "2023-02-18",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por lockbit3",
+   "title": "Alegada vítima de ransomware (setor: Energia e serviços essenciais) reivindicada por lockbit3",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "943e0f8a8bbf1573",
-   "g": "cc765593",
+   "g": "7157dbe4",
    "gd": "2023-02-18"
   },
   {
@@ -9307,11 +9307,11 @@
   {
    "date": "2023-01-30",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por lockbit3",
+   "title": "Alegada vítima de ransomware (setor: Estado e defesa) reivindicada por lockbit3",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "e4baea593b2f2cff",
-   "g": "12f44e70",
+   "g": "e992f898",
    "gd": "2023-01-30"
   },
   {
@@ -9680,11 +9680,11 @@
   {
    "date": "2023-01-25",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por mallox",
+   "title": "Alegada vítima de ransomware (setor: Agricultura e alimentação) reivindicada por mallox",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "4bc93818d68a24ad",
-   "g": "a75df6d8",
+   "g": "762d809c",
    "gd": "2023-01-25"
   },
   {
@@ -9756,11 +9756,11 @@
   {
    "date": "2023-01-16",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por royal",
+   "title": "Alegada vítima de ransomware (setor: Comércio) reivindicada por royal",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "090606715ea98889",
-   "g": "ca336bd3",
+   "g": "70a9167e",
    "gd": "2023-01-16"
   },
   {
@@ -9920,11 +9920,11 @@
   {
    "date": "2022-12-29",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por lockbit3",
+   "title": "Alegada vítima de ransomware (setor: Transportes) reivindicada por lockbit3",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "33d768c9168b6f60",
-   "g": "1355fa32",
+   "g": "6fe43b12",
    "gd": "2022-12-29"
   },
   {
@@ -9941,11 +9941,11 @@
   {
    "date": "2022-12-27",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por royal",
+   "title": "Alegada vítima de ransomware (setor: Tecnologia) reivindicada por royal",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "f48c93534912300c",
-   "g": "b0d30595",
+   "g": "8ec0aee0",
    "gd": "2022-12-27"
   },
   {
@@ -12459,11 +12459,11 @@
   {
    "date": "2022-09-05",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por lockbit3",
+   "title": "Alegada vítima de ransomware (setor: Tecnologia) reivindicada por lockbit3",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "cac138df8ff2a249",
-   "g": "7c3400f5",
+   "g": "9f9b1a1b",
    "gd": "2022-09-05"
   },
   {
@@ -13382,11 +13382,11 @@
   {
    "date": "2022-05-22",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por lockbit2",
+   "title": "Alegada vítima de ransomware (setor: Comércio) reivindicada por lockbit2",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "b8a1e18c79a24972",
-   "g": "c9ce6271",
+   "g": "10c5ebc5",
    "gd": "2022-05-22"
   },
   {
@@ -13865,11 +13865,11 @@
   {
    "date": "2022-05-01",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por lockbit2",
+   "title": "Alegada vítima de ransomware (setor: Transportes) reivindicada por lockbit2",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "e02bdbe3e8501340",
-   "g": "8b1a2c05",
+   "g": "57d11b8a",
    "gd": "2022-05-01"
   },
   {
@@ -15173,11 +15173,11 @@
   {
    "date": "2022-02-14",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por lockbit2",
+   "title": "Alegada vítima de ransomware (setor: Comércio) reivindicada por lockbit2",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "ebc96f4a7c4c8fdd",
-   "g": "a1585e16",
+   "g": "b97a4659",
    "gd": "2022-02-14"
   },
   {
@@ -17933,11 +17933,11 @@
   {
    "date": "2022-01-01",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por lapsus$",
+   "title": "Alegada vítima de ransomware (setor: Serviços profissionais) reivindicada por lapsus$",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "2c38c1d151fb7bfb",
-   "g": "6e2e7947",
+   "g": "1548eb15",
    "gd": "2022-01-01"
   },
   {
@@ -20352,11 +20352,11 @@
   {
    "date": "2020-04-01",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por ragnarlocker",
+   "title": "Alegada vítima de ransomware (setor: Energia e serviços essenciais) reivindicada por ragnarlocker",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "192a187321306490",
-   "g": "6689dbef",
+   "g": "6fed19c4",
    "gd": "2020-04-01"
   },
   {
@@ -22925,11 +22925,11 @@
   {
    "date": "2017-05-12",
    "kind": "ransomware",
-   "title": "Alegada vítima de ransomware (setor n/d) reivindicada por wannacry",
+   "title": "Alegada vítima de ransomware (setor: Tecnologia) reivindicada por wannacry",
    "source": "ransomware.live",
    "url": "https://www.ransomware.live/",
    "rid": "2e1f8a00a7e73704",
-   "g": "fb122a09",
+   "g": "fb26e22c",
    "gd": "2017-05-12"
   },
   {
@@ -23845,7 +23845,7 @@
   "ransomware.live": {
    "ok": true,
    "n": 103,
-   "ultimo_ok": "2026-12-27T16:30Z"
+   "ultimo_ok": "2026-12-27T16:32Z"
   }
  }
 }
