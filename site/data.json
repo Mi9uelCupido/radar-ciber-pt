@@ -1,6 +1,17 @@
 {
- "generated": "2026-12-27T15:31Z",
+ "generated": "2026-12-27T16:01Z",
  "events": [
+  {
+   "date": "2026-12-27",
+   "kind": "noticia",
+   "title": "Vodafone do Reino Unido confirma ciberataque a serviços digitais",
+   "source": "Jornal de Negócios",
+   "url": "https://www.jornaldenegocios.pt/empresas/telecomunicacoes/detalhe/vodafone-do-reino-unido-confirma-ciberataque-a-servicos-digitais",
+   "tp": "incidente",
+   "ent": "Vodafone",
+   "g": "a64894e4",
+   "gd": "2026-12-27"
+  },
   {
    "date": "2026-12-26",
    "kind": "noticia",
@@ -23759,52 +23770,52 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-27T15:31Z"
+   "ultimo_ok": "2026-12-27T16:01Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-27T15:31Z"
+   "ultimo_ok": "2026-12-27T16:01Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-27T15:31Z"
+   "ultimo_ok": "2026-12-27T16:01Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-27T15:31Z"
+   "ultimo_ok": "2026-12-27T16:01Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-27T15:31Z"
+   "ultimo_ok": "2026-12-27T16:01Z"
   },
   "Jornal de Negócios": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-27T15:31Z"
+   "ultimo_ok": "2026-12-27T16:01Z"
   },
   "SÁBADO": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-27T15:31Z"
+   "ultimo_ok": "2026-12-27T16:01Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-27T15:31Z"
+   "ultimo_ok": "2026-12-27T16:01Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-27T15:31Z"
+   "ultimo_ok": "2026-12-27T16:01Z"
   },
   "Diário de Notícias": {
    "ok": true,
-   "n": 56,
-   "ultimo_ok": "2026-12-27T15:31Z"
+   "n": 57,
+   "ultimo_ok": "2026-12-27T16:01Z"
   },
   "Jornal de Notícias": {
    "ok": false,
@@ -23819,22 +23830,22 @@
   "Expresso": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-27T15:31Z"
+   "ultimo_ok": "2026-12-27T16:01Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-27T15:31Z"
+   "ultimo_ok": "2026-12-27T16:01Z"
   },
   "Público": {
    "ok": true,
-   "n": 129,
-   "ultimo_ok": "2026-12-27T15:31Z"
+   "n": 131,
+   "ultimo_ok": "2026-12-27T16:01Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 103,
-   "ultimo_ok": "2026-12-27T15:31Z"
+   "ultimo_ok": "2026-12-27T16:01Z"
   }
  }
 }
