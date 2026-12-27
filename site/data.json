@@ -1,39 +1,6 @@
 {
- "generated": "2026-12-27T17:14Z",
+ "generated": "2026-12-27T17:25Z",
  "events": [
-  {
-   "date": "2026-12-27",
-   "kind": "noticia",
-   "title": "Vodafone sofre ciberataque! Dados de clientes podem ter sido expostos",
-   "source": "Pplware",
-   "url": "https://pplware.sapo.pt/informacao/vodafone-sofre-ciberataque-dados-de-clientes-podem-ter-sido-expostos/",
-   "tp": "incidente",
-   "ent": "Vodafone",
-   "g": "09c49be0",
-   "gd": "2026-12-27"
-  },
-  {
-   "date": "2026-12-27",
-   "kind": "noticia",
-   "title": "Vodafone do Reino Unido confirma ciberataque a serviços digitais",
-   "source": "Jornal de Negócios",
-   "url": "https://www.jornaldenegocios.pt/empresas/telecomunicacoes/detalhe/vodafone-do-reino-unido-confirma-ciberataque-a-servicos-digitais",
-   "tp": "incidente",
-   "ent": "Vodafone",
-   "g": "09c49be0",
-   "gd": "2026-12-27"
-  },
-  {
-   "date": "2026-12-27",
-   "kind": "noticia",
-   "title": "Vodafone alvo de ataque informático no Reino Unido",
-   "source": "Observador",
-   "url": "https://observador.pt/2026/12/27/vodafone-alvo-de-ataque-informatico-no-reino-unido-dados-de-25-mil-clientes-britanicos-terao-sido-expostos/",
-   "tp": "incidente",
-   "ent": "Vodafone",
-   "g": "09c49be0",
-   "gd": "2026-12-27"
-  },
   {
    "date": "2026-12-26",
    "kind": "noticia",
@@ -2030,8 +1997,8 @@
    "title": "Ciberataques: Deco em contacto com Banco de Portugal para criar \"medidas para consumidores\"",
    "source": "TSF",
    "url": "https://www.tsf.pt/sociedade/artigo/ciberataques-deco-em-contacto-com-banco-de-portugal-para-criar-medidas-para-consumidores/18159886",
-   "tp": "incidente",
-   "ent": "Banco de Portugal",
+   "tp": "contexto",
+   "ent": "",
    "g": "e69751b3",
    "gd": "2026-12-17"
   },
@@ -2492,8 +2459,8 @@
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQWFDUVc5RWJ1WEdMaHZ4LVMwU1JsQk9yd2JvdVVfNVV3dlM1a2haLVgxRlNzWWxEb194ZUREOWwtNjBaX1pMeVJ2RXVlT2lzY1ZnNE1sWloxQnZxLXdaOWlfNWIzX1BLVF83NGl2UHBIQmR2SThFYl9jNzRCZUlpSU1UeEIyQW5YY1p2YjIxcm51aVhJaUNDNF9vVkNLeHlVWUNIYWZaUQ?oc=5",
    "tp": "incidente",
    "ent": "Águas de Portugal",
-   "g": "6ad60d75",
-   "gd": "2026-12-09"
+   "g": "c8b94fdf",
+   "gd": "2026-12-08"
   },
   {
    "date": "2026-12-09",
@@ -5110,7 +5077,7 @@
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNc2prcFRxSy0ybVhTRkhuakpxOGw3c2dvRWdhZEltRHpEd2NWcjFsQy1nRkYyYU81VjdvWENGWDdUcEJQVWpGM09uSmFaTWVHaVotS2NKVDc0eEg1N0JLSTVpMmV0RUFxX3FweVNqWGdrejN0c0pnYU9hMFptWm45NHFveEVmUzUyYy1aeHN3WDhpbG42ejhMVElsV0RzdzZPVF8wMzRkYTFBQ1ZLQ1lHMmZNZnlablJRMHlsdHhaSTItNnZGX3NvRmxFQk9RUVJBQndMcXhJUm9TbnFtNG9NaNIB5wFBVV95cUxNcDNqNlNERl9hNWpZU2UwZHMyTW9GaTU2TGVEWkU0UzJMaUNtWldYSFIza0lxanYxRHhOUWpFU24yeHhiY3BLY0dsRW1kNzFISFMtMUNvOTkydXpWaHBTdWRlbi1qbnR4MjhId3hPaFR0SUtDdGxqRU81VkxhZkhmam8xRHI4M0ZrSmtKU3NSS3llVGJSUzNjY3BYVnBpWTN2ZjhQZkY5YzVGWWF2dlh4R2lKRHVXTVhUYjFEbzFOM0xDNy1qLVlmaXF5ZXpRTmd5cW9yaFdWRzlETzkwMnhfQVZEZFdhMEU?oc=5",
    "tp": "incidente",
    "ent": "CTT",
-   "g": "a7c75f8d",
+   "g": "8b6471ad",
    "gd": "2026-04-27"
   },
   {
@@ -5121,7 +5088,7 @@
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNS0tHUE56SzB1R3hicHYtMmdQTENjRV93c1E2TjFJczZfV1NDVE16ZmhTd2tqT2Z0aUtoSm5xOGQzczc2dEo0RFVvT29STWVTRWNPN0F4Z0cxRFhGZ2c5U2l6eHBlSEVYa21oWnhRRjJCNlFaYXdfSHpJbGo1VWt6RFFCN1J4eFBBNmV4bWw3WExlNnVlT0J0MGxNeC1EaE44dUJHUXZvYlFoZzlNeV9xbl9SeUZ2OV9xUVhCc0p3WjVMakZTMTFr?oc=5",
    "tp": "incidente",
    "ent": "CTT",
-   "g": "a7c75f8d",
+   "g": "8b6471ad",
    "gd": "2026-04-27"
   },
   {
@@ -5132,7 +5099,7 @@
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZ1NTNk1SX1ZsV185YlFoY1FPRkMtRW9zWktMMDg2ZmJ5Q2JYc0EwRW81MTI5RG1jR2VWTmhfeExSaDNYREN4NWI3aFhTRlhWcWV6ckRDWVB1YzVaRDFIbTdEWlRNZGhPVEVXTWg2ZmdGZ25pNklNdmVsdVM0YzJFY0NMT3owajlVTmFFTno0N1dQTG42a0xDX1FaWER2VGg1NEZndUFYT2hKdGJ6dF9sYXB1cHd6OGhEWGplM2x5VmVoeGFsd2ZVbFJmekl4TXVyS0V5R1N5Szdwb2ozcEU4Rg?oc=5",
    "tp": "incidente",
    "ent": "CTT",
-   "g": "a7c75f8d",
+   "g": "8b6471ad",
    "gd": "2026-04-27"
   },
   {
@@ -5154,7 +5121,7 @@
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdTJlQUpWX21DdWZWdE0za2dobVhKSkNIQ3A0TUNUZ3FwZm5QcHZaLTlHc0EwM2ZmRU9kQkU0SmhyV2t6V1IyanZfRW1GLVl4djIyVEd2TllhVGZZTFZFZjdtcVdIeEZLTnhwbE1UOVpuUVhOU2xNWnV4c1Q5ay15dm1zYTNuY1c0VVVDLW1lXzZnVFHSAZgBQVVfeXFMUEVtNVU1M1l3MTg2NTBrRFB6VWh3LW92OTFQMEFtTmQzdHJJNENFVllvSTM1UUVwamo0UnNVQmt4WVZ6TnUyMXp6TWgzY1JZcG1iOUlZVjZmTjJlSU5hc0QxNHR0WVBMOHJwRFRWejgwcVBIQVNPb2paTnVoSlJoamt6QlRUSXp6cFlqLU1fMmNBcU90dGtGQ0k?oc=5",
    "tp": "incidente",
    "ent": "CTT",
-   "g": "a7c75f8d",
+   "g": "8b6471ad",
    "gd": "2026-04-27"
   },
   {
@@ -5312,8 +5279,8 @@
    "title": "Secretas portuguesas alertam para ciberataques ao WhatsApp e Signal",
    "source": "Pplware",
    "url": "https://pplware.sapo.pt/internet/secretas-portuguesas-alertam-para-ciberataques-ao-whatsapp-e-de-signal/",
-   "tp": "incidente",
-   "ent": "WhatsApp",
+   "tp": "alerta",
+   "ent": "",
    "g": "37e8d109",
    "gd": "2026-03-11"
   },
@@ -5323,8 +5290,8 @@
    "title": "Secretas portuguesas alertam para ciberataques a WhatsApp e Signal de governantes",
    "source": "ECO",
    "url": "https://eco.sapo.pt/2026/03/11/secretas-portuguesas-alertam-para-ciberataques-a-whatsapp-e-signal-de-governantes/",
-   "tp": "incidente",
-   "ent": "WhatsApp",
+   "tp": "alerta",
+   "ent": "",
    "g": "37e8d109",
    "gd": "2026-03-11"
   },
@@ -23792,52 +23759,52 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-27T17:14Z"
+   "ultimo_ok": "2026-12-27T17:25Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-27T17:14Z"
+   "ultimo_ok": "2026-12-27T17:25Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-27T17:14Z"
+   "ultimo_ok": "2026-12-27T17:25Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-27T17:14Z"
+   "ultimo_ok": "2026-12-27T17:25Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-27T17:14Z"
+   "ultimo_ok": "2026-12-27T17:25Z"
   },
   "Jornal de Negócios": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-27T17:14Z"
+   "ultimo_ok": "2026-12-27T17:25Z"
   },
   "SÁBADO": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-27T17:14Z"
+   "ultimo_ok": "2026-12-27T17:25Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-27T17:14Z"
+   "ultimo_ok": "2026-12-27T17:25Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-27T17:14Z"
+   "ultimo_ok": "2026-12-27T17:25Z"
   },
   "Diário de Notícias": {
    "ok": true,
-   "n": 58,
-   "ultimo_ok": "2026-12-27T17:14Z"
+   "n": 59,
+   "ultimo_ok": "2026-12-27T17:25Z"
   },
   "Jornal de Notícias": {
    "ok": false,
@@ -23852,22 +23819,22 @@
   "Expresso": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-27T17:14Z"
+   "ultimo_ok": "2026-12-27T17:25Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-27T17:14Z"
+   "ultimo_ok": "2026-12-27T17:25Z"
   },
   "Público": {
    "ok": true,
-   "n": 128,
-   "ultimo_ok": "2026-12-27T17:14Z"
+   "n": 129,
+   "ultimo_ok": "2026-12-27T17:25Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 103,
-   "ultimo_ok": "2026-12-27T17:14Z"
+   "ultimo_ok": "2026-12-27T17:25Z"
   }
  }
 }
