@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-26T21:00Z",
+ "checked": "2026-12-27T09:02Z",
  "ok": false,
- "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+ "error": "HTTPError: HTTP Error 513: "
 }

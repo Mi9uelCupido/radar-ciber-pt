@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T08:31Z",
+ "generated": "2026-12-27T09:02Z",
  "events": [
   {
    "date": "2026-12-26",
@@ -3787,17 +3787,6 @@
    "ent": "Câmara de Ovar",
    "g": "767503d7",
    "gd": "2026-10-18"
-  },
-  {
-   "date": "2026-10-12",
-   "kind": "noticia",
-   "title": "Nem Portugal escapou: o que se passou no dia em que os supermercados europeus foram alvo de um ciberataque em \"grande escala\" - CNN Portugal",
-   "source": "CNN Portugal",
-   "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQQWVjMGxQVWdRNlpJbGh4T3ZBd21MSE1vczV3RGl2UEhhNmg4c3hTR05YRHZ1czBIbXh0bXV3RlhZWGlCLS01eEtVeWNZUDkzSEhsWGZsOGVBMUVRdUdwMXB4TW1zVkZFd0VLUE5jb0VzWUlxekQ3ZU52VmthWWh3bWtGdnZ2ZVNkd0dzcXN1U2lIRGdpa1ZOM1RRc2lkX1lTM3hVX3NRLUFvVzkxa1FIc1ZhYXBmRjVac0RJS2FKSXdZcnRMbERUSnIzd01kYnFJa1dnQUpGcDZqZXlNR0lSUkUzRG5uQ2Rha1NDYnBRWjdiUGwtbDVtTy1LTWI2M050NWlFNEhtZWJxRkRZUklXLWZJdnZpdHlvcVVHQnN4X1dfTjNNZDNhNWNmelRqQQ?oc=5",
-   "tp": "incidente",
-   "ent": "",
-   "g": "f8f19f0f",
-   "gd": "2026-10-12"
   },
   {
    "date": "2026-10-12",
@@ -22562,6 +22551,12 @@
  ],
  "quarentena": [
   {
+   "date": "2026-12-27",
+   "title": "Subtraíram &quot;vários milhões de yuan&quot;: empresas de pagamento chinesas alvo de ciberataques apoiados pela IA",
+   "source": "CNN Portugal",
+   "url": "https://cnnportugal.iol.pt/ciberataques-com-ia/empresas-de-pagamento/empresas-de-pagamento-chinesas-sofrem-ciberataques-apoiados-pela-ia/20271227/6b30cdf70cf22114c912c6ab"
+  },
+  {
    "date": "2026-12-26",
    "title": "Imobiliárias atentas a ciberataques mas pedem apoios do Governo",
    "source": "Jornal de Negócios",
@@ -24390,82 +24385,82 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-27T08:31Z"
+   "ultimo_ok": "2026-12-27T09:02Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-27T08:31Z"
+   "ultimo_ok": "2026-12-27T09:02Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-27T08:31Z"
+   "ultimo_ok": "2026-12-27T09:02Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-27T08:31Z"
+   "ultimo_ok": "2026-12-27T09:02Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-27T08:31Z"
+   "ultimo_ok": "2026-12-27T09:02Z"
   },
   "Jornal de Negócios": {
-   "ok": true,
-   "n": 20,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2026-12-27T08:31Z"
   },
   "SÁBADO": {
-   "ok": true,
-   "n": 20,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2026-12-27T08:31Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-27T08:31Z"
+   "ultimo_ok": "2026-12-27T09:02Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-27T08:31Z"
+   "ultimo_ok": "2026-12-27T09:02Z"
   },
   "Diário de Notícias": {
    "ok": true,
    "n": 56,
-   "ultimo_ok": "2026-12-27T08:31Z"
+   "ultimo_ok": "2026-12-27T09:02Z"
   },
   "Jornal de Notícias": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": "2026-12-27T06:02Z"
+   "ok": true,
+   "n": 154,
+   "ultimo_ok": "2026-12-27T09:02Z"
   },
   "TSF": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": "2026-12-27T06:02Z"
+   "ok": true,
+   "n": 38,
+   "ultimo_ok": "2026-12-27T09:02Z"
   },
   "Expresso": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-27T08:31Z"
+   "ultimo_ok": "2026-12-27T09:02Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-27T08:31Z"
+   "ultimo_ok": "2026-12-27T09:02Z"
   },
   "Público": {
    "ok": true,
    "n": 142,
-   "ultimo_ok": "2026-12-27T08:31Z"
+   "ultimo_ok": "2026-12-27T09:02Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 102,
-   "ultimo_ok": "2026-12-27T08:31Z"
+   "ultimo_ok": "2026-12-27T09:02Z"
   }
  }
 }
