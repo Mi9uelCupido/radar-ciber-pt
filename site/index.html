@@ -78,6 +78,7 @@ button{font:inherit;color:inherit}
 #det a{color:var(--fg)}
 .tag{display:inline-block;font-size:.68rem;font-weight:700;color:#fff;background:var(--tc);border-radius:4px;padding:0 .4rem;margin-right:.4rem}
 .src{color:var(--mut);font-size:.78rem}
+#velho{border:1px solid var(--c-dados);border-radius:8px;padding:.5rem .8rem;margin:0 0 1rem;font-size:.85rem}
 .note{color:var(--mut);font-size:.78rem;margin-top:1.6rem;max-width:80ch}
 @media (max-width:640px){.years{grid-auto-flow:column;grid-auto-columns:116px;grid-template-columns:none;overflow-x:auto;padding-bottom:.3rem}.day{min-height:54px}.day .n{font-size:.9rem}.day .cnt{min-width:1.3rem;height:1.3rem;font-size:.68rem;right:.25rem;bottom:.25rem}.day .dots{display:none}.mo:not(.cur) small{display:none}.mo:first-child,.mo:last-child{display:none}.ribbon{flex-wrap:wrap;justify-content:center}.months{order:-1;flex-basis:100%}.mo{padding:.2rem .1rem}.mo b{font-size:.85rem}.mo.cur b{font-size:1.4rem}}
 </style>
@@ -86,6 +87,7 @@ button{font:inherit;color:inherit}
 <header>
   <h1>Ciber<span>Radar</span></h1>
 </header>
+<p id="velho" role="alert" hidden></p>
 <section class="yrsec"><h2>Registos por ano em Portugal</h2>
 <div class="years" id="years"></div>
 <details class="ynotes"><summary>Como ler estes números</summary>
@@ -287,6 +289,10 @@ async function atualizar(){
   try {
   const r=await fetch('data.json',{cache:'no-cache'}); if(!r.ok)throw Error();
   const j=await r.json(); if(!Array.isArray(j.events))throw Error();
+  // recolha parada: avisar mesmo que os dados não tenham mudado desde a última leitura
+  const horas=Math.floor((Date.now()-Date.parse(j.generated))/36e5);
+  const av=$('velho');av.hidden=!(horas>=3);
+  if(horas>=3)av.textContent='Atenção: a recolha está parada há '+horas+' horas. Os dados podem estar desatualizados.';
   if(versao!==null && j.generated===versao)return;
   const events=(j.events||[]).filter(e=>/^\d{4}-\d{2}-\d{2}$/.test(e.date));
   // uma ocorrência = grupo de artigos do mesmo incidente (g); data = a do primeiro artigo (gd)

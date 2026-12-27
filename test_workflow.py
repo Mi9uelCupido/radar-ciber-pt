@@ -6,6 +6,11 @@ from pathlib import Path
 
 
 class WorkflowTests(unittest.TestCase):
+    def test_page_warns_when_collection_stops(self):
+        page = Path('site/index.html').read_text()
+        self.assertIn('id="velho"', page)
+        self.assertIn("$('velho')", page)
+
     def test_tests_run_before_collecting(self):
         workflow = Path('.github/workflows/update.yml').read_text()
         self.assertIn('python3 -m unittest discover', workflow)
