@@ -62,6 +62,20 @@ class TipoManualTests(unittest.TestCase):
         self.assertEqual(ev[0]["ent"], "")
 
 
+class RansomwareSemNomeTests(unittest.TestCase):
+    def test_victim_never_reaches_the_event(self):
+        v = {"attackdate": "2026-01-02", "group": "qilin", "activity": "Technology",
+             "description": "acme.pt Acme Lda (NIF 500000000), +351 210000000",
+             "victim": "Acme Lda", "id": "YWNtZUBxaWxpbg=="}
+        with patch.object(collect, "_rw_fetch", return_value=[v, dict(v, activity="acme.pt", id="eA==")]):
+            a, b = collect.from_ransomware()
+        for ev in (a, b):
+            self.assertNotRegex(ev["title"] + ev["rid"], r"(?i)acme|NIF|351|YWNtZUBxaWxpbg")
+        self.assertIn("setor: Tecnologia", a["title"])
+        self.assertIn("setor n/d", b["title"])
+        self.assertNotEqual(a["rid"], b["rid"])
+
+
 class NewsTests(unittest.TestCase):
     def test_invalid_date_skips_only_that_item(self):
         rss = b'''<rss><channel>

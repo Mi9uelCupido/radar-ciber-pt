@@ -5,6 +5,7 @@ Fontes: ransomware.live (país=PT) e Google Notícias RSS (títulos/ligações).
 Produz site/data.json. Acumula: nunca apaga eventos já recolhidos (os RSS só
 mostram o passado recente). Só stdlib.
 """
+import hashlib
 import html
 import json, os, re, sys, time, urllib.error, urllib.request, urllib.parse
 import xml.etree.ElementTree as ET
@@ -386,6 +387,17 @@ def _rw_fetch():
     return data
 
 
+_SETORES = {
+    "Manufacturing": "Indústria", "Technology": "Tecnologia",
+    "Professional Services": "Serviços profissionais",
+    "Agriculture and Food Production": "Agricultura e alimentação",
+    "Hospitality": "Hotelaria e restauração", "Government & Defense": "Estado e defesa",
+    "Transportation": "Transportes", "Financial Services": "Serviços financeiros",
+    "Healthcare": "Saúde", "Energy & Utilities": "Energia e serviços essenciais",
+    "Retail & E-Commerce": "Comércio", "Education": "Educação", "Other": "Outro",
+}
+
+
 def from_ransomware():
     data = _rw_fetch()
     _h("ransomware.live", data is not None, len(data or []))
@@ -397,17 +409,18 @@ def from_ransomware():
         d = (v.get("attackdate") or v.get("discovered") or "")[:10]
         if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", d) or d < "2016-01-01":
             continue
-        sector = (v.get("description") or "").split("|")[0].strip()
-        sector = re.sub(r"\s*[·•].*$", "", sector)[:60] or "setor n/d"
+        # só a categoria de uma lista fechada: a descrição traz nomes, NIF e contactos da vítima
+        sector = _SETORES.get(v.get("activity"), "setor n/d")
         grupo = str(v.get("group") or v.get("group_name") or "?")[:40]
         events.append({
             "date": d,
             "kind": "ransomware",
             # sem nome da vítima: alegação de criminosos, por verificar
-            "title": f"Alegada vítima de ransomware (setor: {sector}) reivindicada por {grupo}",
+            "title": f"Alegada vítima de ransomware ({'setor: ' + sector if sector != 'setor n/d' else sector}) reivindicada por {grupo}",
             "source": "ransomware.live",
             "url": "https://www.ransomware.live/",
-            "rid": str(v.get("id") or ""),   # distingue vítimas do mesmo grupo/setor/dia
+            # o id da API é o nome da vítima em base64: guardar só um resumo, para distinguir registos
+            "rid": hashlib.sha256(str(v.get("id") or "").encode()).hexdigest()[:16],
         })
     return events
 
