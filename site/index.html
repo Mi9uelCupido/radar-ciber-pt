@@ -98,8 +98,6 @@ button{font:inherit;color:inherit}
 
 <p class="yrnote"><b class="k1">Incidentes</b>: tratados pelo CERT.PT, série do relatório Riscos &amp; Conflitos 2025 do CNCS (2016–2024), sem fontes automáticas. Em 2024, contando-as, foram 11.163, mas o CNCS atribui esse salto a melhor deteção e não a mais ataques. <span id="extra"></span> <b>Quebra de série em 2020:</b> desde então as vulnerabilidades contam como incidentes, por isso 2016–2019 não comparam diretamente com os anos seguintes. <b class="k2">Ocorrências</b>: incidentes noticiados (vários artigos sobre o mesmo incidente contam como um, na data do primeiro; o agrupamento é automático, feito pela entidade referida no título, e pode errar) e alegações de ransomware (sem nome da vítima). Alertas de phishing, estatísticas, opinião e detenções têm filtro próprio e não contam como ocorrências. Recolha automática: Google Notícias, feeds diretos dos jornais e ransomware.live; o histórico até 2025 foi completado com o Arquivo.pt (só Público, Observador, ECO e Expresso, os que trazem a data no endereço), por isso os anos antigos estão sub-representados. * Ano incompleto: os valores antigos <b>não</b> comparam com o ano atual. Incidentes (CERT.PT) e ocorrências são medidas diferentes, não se somam.</p>
 
-<p class="yrnote" id="cncsnote" hidden></p>
-
 </details>
 </section>
 
@@ -282,15 +280,6 @@ $('next').onclick=()=>{cur=new Date(cur.getFullYear(),cur.getMonth()+1,1);render
 $('todayb').onclick=()=>{cur=new Date(now.getFullYear(),now.getMonth(),1);render()};
 const sc=$('sc');[14,30,50,72].forEach(p=>{const i=el('i');i.style.background='color-mix(in srgb,var(--c-ataque) '+p+'%,var(--panel))';sc.append(i)});
 
-fetch('cncs-status.json',{cache:'no-store'}).then(r=>r.json()).then(s=>{
-  const n=$('cncsnote');
-  if(s.ok){
-    n.textContent='Fonte oficial (CNCS) verificada em '+s.checked.replace('T',' ').replace('Z',' UTC')+
-      ': último relatório publicado, edição de '+s.ultimo_relatorio+'.'+
-      (s.novo_relatorio?' Saiu um relatório novo: os números de incidentes estão por atualizar.':'');
-    n.hidden=false;
-  }
-}).catch(()=>{});
 fetch('cert-pt.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{cert=j.serie||{};origem=j.origem||{};outras=j.outras||{};parcial=j.parcial||{};renderExtra(j.fontes_extra||{});renderYears();renderOutras()}).catch(()=>{});
 let versao=null, ocupado=false;
 async function atualizar(){

@@ -44,7 +44,6 @@ PT_STRONG = re.compile(
     r"\bcredibom\b|"
     # a seguradora: só com maiúscula, e não "programa/cartão de Fidelidade" nem "Fidelidade de clientes"
     r"(?-i:(?<![Dd]e )\bFidelidade\b(?! (?:de|do|da|dos|das|ao|à)\b))", re.I)
-PT_HINT = PT_STRONG  # compatibilidade
 # Rótulos de site/secção que os títulos trazem no fim ("... - Internet - SAPO Tek", "... - Portugal"):
 # não são sinal de que o assunto é português, por isso saem antes de procurar o sinal.
 _LABELS = (r"(?:portugal|país|pais|mundo|economia|tecnologia|internet|última hora|empresas|"
@@ -425,7 +424,7 @@ def from_ransomware():
     return events
 
 
-import hashlib, unicodedata
+import unicodedata
 
 import classificar
 import oficial
@@ -448,10 +447,6 @@ _ALIAS = {"caixa": "cgd", "millennium": "bcp", "protecção": "protecao", "prote
 
 def _strip(s):
     return "".join(c for c in unicodedata.normalize("NFD", s) if unicodedata.category(c) != "Mn")
-
-
-def _words(title):
-    return re.findall(r"[A-Za-zÀ-ÿ]{3,}", title)
 
 
 def _sig(title):
@@ -647,11 +642,6 @@ def main():
         oficial.correr(get)
     except Exception as e:
         print("aviso: números oficiais falharam:", e, file=sys.stderr)
-    try:  # verificação leve (1x/dia) do site oficial do CNCS; nunca parte a recolha
-        import cncs
-        cncs.run()
-    except Exception as e:
-        print("aviso: verificação do CNCS falhou:", e, file=sys.stderr)
 
 
 if __name__ == "__main__":
