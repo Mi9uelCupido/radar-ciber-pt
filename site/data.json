@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T09:30Z",
+ "generated": "2026-12-27T09:52Z",
  "events": [
   {
    "date": "2026-12-26",
@@ -130,8 +130,8 @@
    "url": "https://expresso.pt/ciberseguranca/2026-12-24-credibom-sofreu-ciberataque-e-dados-de-clientes-foram-expostos-7fe15c56",
    "tp": "incidente",
    "ent": "Credibom",
-   "g": "176f1b8e",
-   "gd": "2026-12-24"
+   "g": "78652ee5",
+   "gd": "2026-12-23"
   },
   {
    "date": "2026-12-24",
@@ -141,8 +141,8 @@
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPR0lCa0RuSnJwVFdkSDlRTGwyeHFLWTZKRndzeGxRUnplckJ4NnVRTk1NU083bDJHdTg4emlnX2dZYjJ5UGdiZ2pwSDNvVnltT2ZTc1luSnQyNkVtMUJGZnhoeFpES3pySzZGSGxsRk5DQXhnLUdQdU4zMVZYT3ZjV2NnaFdIRFpTN1puZFJqaUxhZm1RRGZrSS0wdkRLaUNTb0d0a2phOV92Sy1odTZ5aGRteGdqaGE3T01jQVlOS2paV3V6MDFV?oc=5",
    "tp": "incidente",
    "ent": "",
-   "g": "176f1b8e",
-   "gd": "2026-12-24"
+   "g": "78652ee5",
+   "gd": "2026-12-23"
   },
   {
    "date": "2026-12-24",
@@ -185,8 +185,8 @@
    "url": "https://www.jn.pt/nacional/artigo/ciberataque-ao-banco-credibom-expoe-informacao-de-clientes/18162460",
    "tp": "incidente",
    "ent": "Banco Credibom",
-   "g": "176f1b8e",
-   "gd": "2026-12-24"
+   "g": "78652ee5",
+   "gd": "2026-12-23"
   },
   {
    "date": "2026-12-24",
@@ -196,8 +196,8 @@
    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNakF4ZzhPSDJuakpxVHBRdXBlM0VRS2ZzMTB6eTY2bDRrRll5cTZNR1BpU2hkZ2FmMmNxNmxfV05NMlpDR1ozQmI3OUdYck1GeWpZVnk2RXBDNWxXMHYxdVJENWVJNmdSUjZVbjBrbV9SVmE4ajdVXzBYN1RyUjI4bWNGUFBwa1NOeXBkZndVSHZYNXctYUJxYkVUMVdVMC1Pc2hLQUZwWU1OTm44OURQWnlIaUlmdjNDZEFsTzlBdldKVTV3em9ELWJmVmRtUlN2UzRZX1BySVpicHhveUFRUl9GRHhmdTdGMTZPelBFSENzd2swcG9B?oc=5",
    "tp": "incidente",
    "ent": "",
-   "g": "176f1b8e",
-   "gd": "2026-12-24"
+   "g": "78652ee5",
+   "gd": "2026-12-23"
   },
   {
    "date": "2026-12-24",
@@ -207,8 +207,8 @@
    "url": "https://eco.sapo.pt/2026/12/24/ciberataque-a-plataforma-externa-do-credibom-expoe-informacao-de-clientes/",
    "tp": "incidente",
    "ent": "",
-   "g": "176f1b8e",
-   "gd": "2026-12-24"
+   "g": "78652ee5",
+   "gd": "2026-12-23"
   },
   {
    "date": "2026-12-24",
@@ -218,8 +218,8 @@
    "url": "https://observador.pt/2026/12/24/ciberataque-a-plataforma-externa-do-credibom-expoe-informacao-de-clientes/",
    "tp": "incidente",
    "ent": "",
-   "g": "176f1b8e",
-   "gd": "2026-12-24"
+   "g": "78652ee5",
+   "gd": "2026-12-23"
   },
   {
    "date": "2026-12-24",
@@ -306,8 +306,8 @@
    "url": "https://www.rtp.pt/noticias/noticiario-antena1/14h-ciberataque-ao-banco-credibom-expoe-dados-de-clientes_a1_1787637",
    "tp": "incidente",
    "ent": "Banco Credibom",
-   "g": "176f1b8e",
-   "gd": "2026-12-24"
+   "g": "78652ee5",
+   "gd": "2026-12-23"
   },
   {
    "date": "2026-12-24",
@@ -538,6 +538,17 @@
    "tp": "incidente",
    "ent": "IKEA",
    "g": "dbef1128",
+   "gd": "2026-12-23"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "noticia",
+   "title": "Ciberataque a plataforma externa do Credibom expõe informação de clientes",
+   "source": "CNN Portugal",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNakF4ZzhPSDJuakpxVHBRdXBlM0VRS2ZzMTB6eTY2bDRrRll5cTZNR1BpU2hkZ2FmMmNxNmxfV05NMlpDR1ozQmI3OUdYck1GeWpZVnk2RXBDNWxXMHYxdVJENWVJNmdSUjZVbjBrbV9SVmE4ajdVXzBYN1RyUjI4bWNGUFBwa1NOeXBkZndVSHZYNXctYUJxYkVUMVdVMC1Pc2hLQUZwWU1OTm44OURQWnlIaUlmdjNDZEFsTzlBdldKVTV3em9ELWJmVmRtUlN2UzRZX1BySVpicHhveUFRUl9GRHhmdTdGMTZPelBFSENzd2swcG9B?oc=5",
+   "tp": "incidente",
+   "ent": "",
+   "g": "78652ee5",
    "gd": "2026-12-23"
   },
   {
@@ -22557,6 +22568,12 @@
    "url": "https://cnnportugal.iol.pt/ciberataques-com-ia/empresas-de-pagamento/empresas-de-pagamento-chinesas-sofrem-ciberataques-apoiados-pela-ia/20271227/6b30cdf70cf22114c912c6ab"
   },
   {
+   "date": "2026-12-27",
+   "title": "Subtraíram \"vários milhões de yuan\": empresas de pagamento chinesas alvo de ciberataques apoiados pela IA",
+   "source": "CNN Portugal",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPOHg5NlV1QVNJdW01NGpTQjlUZDRiUFVHSm9nLUpOY0dpWlNjRUUxdWFNU0ZDVWxqaWVLREN5Tmc2eDRFLUxtcDgzQUZvLUxvQTRXel9mZm1PUmdHWHlOMXp0cnpmRm4zREwtRUdWM1ZUTlh3bjFoQm9hNW1LZGE2X0hEZkowZnVQWFBLZUZzSjNQMVJXa09Qb3NFZ1JEQzNGWmkyNzR0VEtyY1NILU10QnFmQnNnNEhYcUh2WXBXQWhCaVZ4LUg0N3hncUMxRXlLc3lfNmhvLUd6bUNySWs5bGVqTjNkY043cENsMm53LVNKU2l2MDVoczJIZzU4ZWc?oc=5"
+  },
+  {
    "date": "2026-12-26",
    "title": "Imobiliárias atentas a ciberataques mas pedem apoios do Governo",
    "source": "Jornal de Negócios",
@@ -24385,52 +24402,52 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-27T09:30Z"
+   "ultimo_ok": "2026-12-27T09:52Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-27T09:30Z"
+   "ultimo_ok": "2026-12-27T09:52Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-27T09:30Z"
+   "ultimo_ok": "2026-12-27T09:52Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-27T09:30Z"
+   "ultimo_ok": "2026-12-27T09:52Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-27T09:30Z"
+   "ultimo_ok": "2026-12-27T09:52Z"
   },
   "Jornal de Negócios": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-27T09:30Z"
+   "ultimo_ok": "2026-12-27T09:52Z"
   },
   "SÁBADO": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-27T09:30Z"
+   "ultimo_ok": "2026-12-27T09:52Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-27T09:30Z"
+   "ultimo_ok": "2026-12-27T09:52Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-27T09:30Z"
+   "ultimo_ok": "2026-12-27T09:52Z"
   },
   "Diário de Notícias": {
    "ok": true,
    "n": 56,
-   "ultimo_ok": "2026-12-27T09:30Z"
+   "ultimo_ok": "2026-12-27T09:52Z"
   },
   "Jornal de Notícias": {
    "ok": false,
@@ -24445,22 +24462,22 @@
   "Expresso": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-27T09:30Z"
+   "ultimo_ok": "2026-12-27T09:52Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-27T09:30Z"
+   "ultimo_ok": "2026-12-27T09:52Z"
   },
   "Público": {
    "ok": true,
-   "n": 144,
-   "ultimo_ok": "2026-12-27T09:30Z"
+   "n": 142,
+   "ultimo_ok": "2026-12-27T09:52Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 102,
-   "ultimo_ok": "2026-12-27T09:30Z"
+   "ultimo_ok": "2026-12-27T09:52Z"
   }
  }
 }
