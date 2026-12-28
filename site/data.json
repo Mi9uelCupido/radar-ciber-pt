@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T17:00Z",
+ "generated": "2026-12-28T17:30Z",
  "events": [
   {
    "date": "2026-12-28",
@@ -110,6 +110,17 @@
    "ent": "SIRP/Secretas",
    "g": "5de10022",
    "gd": "2026-12-26"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "noticia",
+   "title": "Site do Serviço de Proteção Civil dos Açores foi alvo de ataque informático",
+   "source": "RTP",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVW1NYXUxb29CdUt4UTVILVl5T2lVT1hVak1HSFpYWHZiZVNIbGprZXpVYmw4RlRjSWV4LVBMeHJibzJZT0pGNWtYb2h0dDctMjFwVFV1bmRMZlYwVU1wbEdJdks2UnRqVDRRLUdBR2RTLVcwb2lIeno3cy04Tjduc2N1NTl3UUNJZTNpbGpOZWFjOVV2RnQxaWhFZ3lpX05oU1JTV3BOb25jM0FXcWhIQUo5WDJ1MktxNnB3ZzdR?oc=5",
+   "tp": "incidente",
+   "ent": "Proteção Civil dos Açores",
+   "g": "a4ba1764",
+   "gd": "2026-12-20"
   },
   {
    "date": "2026-12-25",
@@ -23866,6 +23877,12 @@
    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPOHg5NlV1QVNJdW01NGpTQjlUZDRiUFVHSm9nLUpOY0dpWlNjRUUxdWFNU0ZDVWxqaWVLREN5Tmc2eDRFLUxtcDgzQUZvLUxvQTRXel9mZm1PUmdHWHlOMXp0cnpmRm4zREwtRUdWM1ZUTlh3bjFoQm9hNW1LZGE2X0hEZkowZnVQWFBLZUZzSjNQMVJXa09Qb3NFZ1JEQzNGWmkyNzR0VEtyY1NILU10QnFmQnNnNEhYcUh2WXBXQWhCaVZ4LUg0N3hncUMxRXlLc3lfNmhvLUd6bUNySWs5bGVqTjNkY043cENsMm53LVNKU2l2MDVoczJIZzU4ZWc?oc=5"
   },
   {
+   "date": "2026-12-21",
+   "title": "Eurostar alvo de ciberataque. Empresa ferroviária alerta passageiros para risco de exposição de dados pessoais",
+   "source": "Observador",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPandhY1pnY0hiLTRRVG5Ma1Ziejl1QkVrYXk0cUJZMDl6WmhCZkdtdGdlelprRjZUN25NVG14LTRET2xZYXF3WGxXdFQ1Rm11NFMyM3RNTGhrQjdBUHRoU3J5cVBLU3VBMDFPRy1WU3lwLVhuUzk2elFIbkdoMUcxZmN6dFl0aGl4RjVhMjRKemNqTG1KSHREZ0xvbW0wLUhTZ3dkY2RCLXZDNzdKcVFjeUJRXzVZVU1uaUlZQ0xxZXlGaGdQY0RVZEQ1eG5icC0yNWJTMWtkUGg2Y1k?oc=5"
+  },
+  {
    "date": "2026-12-09",
    "title": "Ria Júdice diz que ataque informático à plataforma da Justiça não afetou tribunais nem processos",
    "source": "SÁBADO",
@@ -23876,52 +23893,52 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-28T17:00Z"
+   "ultimo_ok": "2026-12-28T17:30Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-28T17:00Z"
+   "ultimo_ok": "2026-12-28T17:30Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-28T17:00Z"
+   "ultimo_ok": "2026-12-28T17:30Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-28T17:00Z"
+   "ultimo_ok": "2026-12-28T17:30Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-28T17:00Z"
+   "ultimo_ok": "2026-12-28T17:30Z"
   },
   "Jornal de Negócios": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-28T17:00Z"
+   "ultimo_ok": "2026-12-28T17:30Z"
   },
   "SÁBADO": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-28T17:00Z"
+   "ultimo_ok": "2026-12-28T17:30Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-28T17:00Z"
+   "ultimo_ok": "2026-12-28T17:30Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-28T17:00Z"
+   "ultimo_ok": "2026-12-28T17:30Z"
   },
   "Diário de Notícias": {
    "ok": true,
-   "n": 99,
-   "ultimo_ok": "2026-12-28T17:00Z"
+   "n": 100,
+   "ultimo_ok": "2026-12-28T17:30Z"
   },
   "Jornal de Notícias": {
    "ok": false,
@@ -23936,22 +23953,22 @@
   "Expresso": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-28T17:00Z"
+   "ultimo_ok": "2026-12-28T17:30Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 199,
-   "ultimo_ok": "2026-12-28T17:00Z"
+   "ultimo_ok": "2026-12-28T17:30Z"
   },
   "Público": {
    "ok": true,
-   "n": 138,
-   "ultimo_ok": "2026-12-28T17:00Z"
+   "n": 143,
+   "ultimo_ok": "2026-12-28T17:30Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 103,
-   "ultimo_ok": "2026-12-28T17:00Z"
+   "ultimo_ok": "2026-12-28T17:30Z"
   }
  }
 }
