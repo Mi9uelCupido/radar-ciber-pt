@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T19:00Z",
+ "generated": "2026-12-28T19:30Z",
  "events": [
   {
    "date": "2026-12-28",
@@ -22,6 +22,17 @@
    "ent": "",
    "g": "485c0366",
    "gd": "2026-12-28"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "noticia",
+   "title": "Ciberataque não trouxe “perdas financeiras” directas à Caixa Geral de Depósitos",
+   "source": "Público",
+   "url": "https://www.publico.pt/2026/12/28/economia/noticia/ciberataque-nao-trouxe-perdas-financeiras-caixa-geral-depositos-2199646",
+   "tp": "incidente",
+   "ent": "CGD",
+   "g": "dbcce2fc",
+   "gd": "2026-12-20"
   },
   {
    "date": "2026-12-27",
@@ -23899,52 +23910,52 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-28T19:00Z"
+   "ultimo_ok": "2026-12-28T19:30Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-28T19:00Z"
+   "ultimo_ok": "2026-12-28T19:30Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-28T19:00Z"
+   "ultimo_ok": "2026-12-28T19:30Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-28T19:00Z"
+   "ultimo_ok": "2026-12-28T19:30Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-28T19:00Z"
+   "ultimo_ok": "2026-12-28T19:30Z"
   },
   "Jornal de Negócios": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-28T19:00Z"
+   "ultimo_ok": "2026-12-28T19:30Z"
   },
   "SÁBADO": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-28T19:00Z"
+   "ultimo_ok": "2026-12-28T19:30Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-28T19:00Z"
+   "ultimo_ok": "2026-12-28T19:30Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-28T19:00Z"
+   "ultimo_ok": "2026-12-28T19:30Z"
   },
   "Diário de Notícias": {
    "ok": true,
    "n": 100,
-   "ultimo_ok": "2026-12-28T19:00Z"
+   "ultimo_ok": "2026-12-28T19:30Z"
   },
   "Jornal de Notícias": {
    "ok": false,
@@ -23959,22 +23970,22 @@
   "Expresso": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-28T19:00Z"
+   "ultimo_ok": "2026-12-28T19:30Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 199,
-   "ultimo_ok": "2026-12-28T19:00Z"
+   "ultimo_ok": "2026-12-28T19:30Z"
   },
   "Público": {
    "ok": true,
-   "n": 143,
-   "ultimo_ok": "2026-12-28T19:00Z"
+   "n": 146,
+   "ultimo_ok": "2026-12-28T19:30Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 103,
-   "ultimo_ok": "2026-12-28T19:00Z"
+   "ultimo_ok": "2026-12-28T19:30Z"
   }
  }
 }
