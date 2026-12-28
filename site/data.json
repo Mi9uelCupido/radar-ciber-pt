@@ -1,6 +1,17 @@
 {
- "generated": "2026-12-28T11:30Z",
+ "generated": "2026-12-28T12:00Z",
  "events": [
+  {
+   "date": "2026-12-28",
+   "kind": "noticia",
+   "title": "Dois especialistas lançam arquivo público dos ciberataques a Portugal. Este já soma 192 casos desde 2012",
+   "source": "Tek Notícias",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPTVlvamZqYmo5Zl9QTHRiRWpjX2dUTF9TX2IyeC14eUh6a3MzUGZXdVRiUktLY3dydlV2dzI5dFI0TTVNZjlNdmxqSndHZk1mTDNxcDV5MVJwMzhielBibEhMd3M4RDZhcmdjTElyQjVNYnN3Y0luUnRSSjd2MWZkM2g3dWMwTUVrQWNYS1BtX29wRUYxUTJwVXluaWFKWjV0ZjNnYkVGWTZnWE1ybjdoUFNseU9ETVY4OHBrZzdyTENUa3FpOHQ5U3ozWGVQTnJyTV92c0lRYi1NRnd6RU9UbjVUZlQ?oc=5",
+   "tp": "contexto",
+   "ent": "",
+   "g": "485c0366",
+   "gd": "2026-12-28"
+  },
   {
    "date": "2026-12-27",
    "kind": "noticia",
@@ -23848,52 +23859,52 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-28T11:30Z"
+   "ultimo_ok": "2026-12-28T12:00Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-28T11:30Z"
+   "ultimo_ok": "2026-12-28T12:00Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-28T11:30Z"
+   "ultimo_ok": "2026-12-28T12:00Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-28T11:30Z"
+   "ultimo_ok": "2026-12-28T12:00Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-28T11:30Z"
+   "ultimo_ok": "2026-12-28T12:00Z"
   },
   "Jornal de Negócios": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-28T11:30Z"
+   "ultimo_ok": "2026-12-28T12:00Z"
   },
   "SÁBADO": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-28T11:30Z"
+   "ultimo_ok": "2026-12-28T12:00Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-28T11:30Z"
+   "ultimo_ok": "2026-12-28T12:00Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-28T11:30Z"
+   "ultimo_ok": "2026-12-28T12:00Z"
   },
   "Diário de Notícias": {
    "ok": true,
    "n": 92,
-   "ultimo_ok": "2026-12-28T11:30Z"
+   "ultimo_ok": "2026-12-28T12:00Z"
   },
   "Jornal de Notícias": {
    "ok": false,
@@ -23908,22 +23919,22 @@
   "Expresso": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-28T11:30Z"
+   "ultimo_ok": "2026-12-28T12:00Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 199,
-   "ultimo_ok": "2026-12-28T11:30Z"
+   "ultimo_ok": "2026-12-28T12:00Z"
   },
   "Público": {
    "ok": true,
-   "n": 132,
-   "ultimo_ok": "2026-12-28T11:30Z"
+   "n": 131,
+   "ultimo_ok": "2026-12-28T12:00Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 103,
-   "ultimo_ok": "2026-12-28T11:30Z"
+   "ultimo_ok": "2026-12-28T12:00Z"
   }
  }
 }
