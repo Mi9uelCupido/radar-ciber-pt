@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T09:30Z",
+ "generated": "2026-12-28T10:00Z",
  "events": [
   {
    "date": "2026-12-27",
@@ -66,6 +66,17 @@
    "ent": "",
    "g": "5c38f647",
    "gd": "2026-12-26"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "noticia",
+   "title": "Ciberataque. CGD garante que património de clientes \"não foi afetado\" e fisco dilata prazo para empresas",
+   "source": "RTP",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMjVpMjFHNV9lNlpJMUxtek93ai1ZZ3RqY1FMWG9peVl3N2syb3QxREdxSWUzUUtwdldraHdDY1J0dTlBZ2lCVUxMclg2Y1lZZDBvaHpFTzRUS09PWWw2eXVRMTVJTmdacGpFTkNYUW9FckZQQ2R0ZHJGU2w4T0JDclhhTVNXaVhkQWFpeGpiT3VWcVgySXZRNlRfcTNqUVl3WnpiLTM5Q3hoYnNMMWNGdjVfd28xQ2hKQ25WcFEwc3IyVEEwNHJISnV0RW45QTJZcTlGVzg2UXUxSWMwTkE5bw?oc=5",
+   "tp": "incidente",
+   "ent": "CGD",
+   "g": "dbcce2fc",
+   "gd": "2026-12-20"
   },
   {
    "date": "2026-12-26",
@@ -23798,52 +23809,52 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-28T09:30Z"
+   "ultimo_ok": "2026-12-28T10:00Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-28T09:30Z"
+   "ultimo_ok": "2026-12-28T10:00Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-28T09:30Z"
+   "ultimo_ok": "2026-12-28T10:00Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-28T09:30Z"
+   "ultimo_ok": "2026-12-28T10:00Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-28T09:30Z"
+   "ultimo_ok": "2026-12-28T10:00Z"
   },
   "Jornal de Negócios": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-28T09:30Z"
+   "ultimo_ok": "2026-12-28T10:00Z"
   },
   "SÁBADO": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-28T09:30Z"
+   "ultimo_ok": "2026-12-28T10:00Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-28T09:30Z"
+   "ultimo_ok": "2026-12-28T10:00Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-28T09:30Z"
+   "ultimo_ok": "2026-12-28T10:00Z"
   },
   "Diário de Notícias": {
    "ok": true,
-   "n": 89,
-   "ultimo_ok": "2026-12-28T09:30Z"
+   "n": 90,
+   "ultimo_ok": "2026-12-28T10:00Z"
   },
   "Jornal de Notícias": {
    "ok": false,
@@ -23858,22 +23869,22 @@
   "Expresso": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-28T09:30Z"
+   "ultimo_ok": "2026-12-28T10:00Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-28T09:30Z"
+   "ultimo_ok": "2026-12-28T10:00Z"
   },
   "Público": {
    "ok": true,
-   "n": 132,
-   "ultimo_ok": "2026-12-28T09:30Z"
+   "n": 133,
+   "ultimo_ok": "2026-12-28T10:00Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 103,
-   "ultimo_ok": "2026-12-28T09:30Z"
+   "ultimo_ok": "2026-12-28T10:00Z"
   }
  }
 }
