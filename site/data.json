@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T11:00Z",
+ "generated": "2026-12-28T11:30Z",
  "events": [
   {
    "date": "2026-12-27",
@@ -4821,6 +4821,17 @@
    "rid": "876f7431deb393b5",
    "g": "bfdc18ce",
    "gd": "2026-06-24"
+  },
+  {
+   "date": "2026-06-18",
+   "kind": "noticia",
+   "title": "Portugal acima da média global em ciberataques semanais",
+   "source": "itsecurity.pt",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSC1yUFVFc1VEazNTR3pZREdNVnY4endCY0FhTUxXMGtzekN4LUhhOXRSV1pianBlYnNNNTRyLV84eURXWEZfSWQ0TUtXc0dqWjNuZ0w2Z3JneW52SW9PTmEybEdKRmxMUVV2dGdKT2dRQU1WaDFudzEtMjJEY3c5cTZiV1BRUms2Y2Y4WDY2NUtzV0NyRlV6a25VNzZ4a2xxajVGbw?oc=5",
+   "tp": "contexto",
+   "ent": "",
+   "g": "b22867ba",
+   "gd": "2026-06-18"
   },
   {
    "date": "2026-06-16",
@@ -15017,6 +15028,17 @@
    "gd": "2022-02-23"
   },
   {
+   "date": "2022-02-19",
+   "kind": "noticia",
+   "title": "Portugal entre os países mais afetados por Ransomware",
+   "source": "IT Security",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa2hQTmVkVG1PMEZHVmtLYV8xM0pkRl9vVl9wbm9TZnhscDJ1WlB5dG1jaXBjbE9hMzJHOXlya0Qxd1RncEd1a2ZqSXdVWXdSSU1WSHFxa0MyS3RIcnBBZWtaVEEtQzIyVXgtQW1lcG9nckFBcjRsUl85V3VCUEdKcnIzVWdRb3dHTXpCT2xXU2s2UGc?oc=5",
+   "tp": "contexto",
+   "ent": "",
+   "g": "6fb8c134",
+   "gd": "2022-02-19"
+  },
+  {
    "date": "2022-02-18",
    "kind": "noticia",
    "title": "″Desligaram a vida de milhões.″ Vodafone diz que talvez nunca venha a saber a razão do ciberataque",
@@ -23826,52 +23848,52 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-28T11:00Z"
+   "ultimo_ok": "2026-12-28T11:30Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-28T11:00Z"
+   "ultimo_ok": "2026-12-28T11:30Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-28T11:00Z"
+   "ultimo_ok": "2026-12-28T11:30Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-28T11:00Z"
+   "ultimo_ok": "2026-12-28T11:30Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-28T11:00Z"
+   "ultimo_ok": "2026-12-28T11:30Z"
   },
   "Jornal de Negócios": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-28T11:00Z"
+   "ultimo_ok": "2026-12-28T11:30Z"
   },
   "SÁBADO": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-28T11:00Z"
+   "ultimo_ok": "2026-12-28T11:30Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-28T11:00Z"
+   "ultimo_ok": "2026-12-28T11:30Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-28T11:00Z"
+   "ultimo_ok": "2026-12-28T11:30Z"
   },
   "Diário de Notícias": {
    "ok": true,
-   "n": 94,
-   "ultimo_ok": "2026-12-28T11:00Z"
+   "n": 92,
+   "ultimo_ok": "2026-12-28T11:30Z"
   },
   "Jornal de Notícias": {
    "ok": false,
@@ -23886,22 +23908,22 @@
   "Expresso": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-28T11:00Z"
+   "ultimo_ok": "2026-12-28T11:30Z"
   },
   "SIC Notícias": {
    "ok": true,
-   "n": 200,
-   "ultimo_ok": "2026-12-28T11:00Z"
+   "n": 199,
+   "ultimo_ok": "2026-12-28T11:30Z"
   },
   "Público": {
    "ok": true,
    "n": 132,
-   "ultimo_ok": "2026-12-28T11:00Z"
+   "ultimo_ok": "2026-12-28T11:30Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 103,
-   "ultimo_ok": "2026-12-28T11:00Z"
+   "ultimo_ok": "2026-12-28T11:30Z"
   }
  }
 }
