@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T18:00Z",
+ "generated": "2026-12-28T18:30Z",
  "events": [
   {
    "date": "2026-12-28",
@@ -23871,6 +23871,12 @@
    "url": "https://www.publico.pt/2026/12/28/ciencia/noticia/ciberataque-deixa-maiores-editoras-cientificas-inacessivel-ha-quatro-dias-2199586"
   },
   {
+   "date": "2026-12-28",
+   "title": "Plataforma de Registo Automóvel Online terá sido alvo de ataque informático",
+   "source": "Renascença",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaW9fQTVCOTZJVVZsM3E2ZFhxbk1rSmF6SS1NUzlfRW5URlpNM0wxN1ZyZTB6YWZ0U3dmejlWTWc4Y3dfcnNoS2dLZXhpV283cEJJYl9paUVsZDZfdEpsUWljTHNLUE5LVm4wWmZwNnFDcjdJT2llM2pZSjZKTzdZV0VkMVhZS3R5bEpLTTZWUEdIdnBJaGpQOTdfbXRNSGJ5WkVxLWcxbG0xb2JvRHRFNEdCNVdhZ1NpdWEyVW5B?oc=5"
+  },
+  {
    "date": "2026-12-25",
    "title": "Subtraíram \"vários milhões de yuan\": empresas de pagamento chinesas alvo de ciberataques apoiados pela IA",
    "source": "CNN Portugal",
@@ -23893,52 +23899,52 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-28T18:00Z"
+   "ultimo_ok": "2026-12-28T18:30Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-28T18:00Z"
+   "ultimo_ok": "2026-12-28T18:30Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-28T18:00Z"
+   "ultimo_ok": "2026-12-28T18:30Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-28T18:00Z"
+   "ultimo_ok": "2026-12-28T18:30Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-28T18:00Z"
+   "ultimo_ok": "2026-12-28T18:30Z"
   },
   "Jornal de Negócios": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-28T18:00Z"
+   "ultimo_ok": "2026-12-28T18:30Z"
   },
   "SÁBADO": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-28T18:00Z"
+   "ultimo_ok": "2026-12-28T18:30Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-28T18:00Z"
+   "ultimo_ok": "2026-12-28T18:30Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-28T18:00Z"
+   "ultimo_ok": "2026-12-28T18:30Z"
   },
   "Diário de Notícias": {
    "ok": true,
-   "n": 101,
-   "ultimo_ok": "2026-12-28T18:00Z"
+   "n": 99,
+   "ultimo_ok": "2026-12-28T18:30Z"
   },
   "Jornal de Notícias": {
    "ok": false,
@@ -23953,22 +23959,22 @@
   "Expresso": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-28T18:00Z"
+   "ultimo_ok": "2026-12-28T18:30Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 199,
-   "ultimo_ok": "2026-12-28T18:00Z"
+   "ultimo_ok": "2026-12-28T18:30Z"
   },
   "Público": {
    "ok": true,
-   "n": 143,
-   "ultimo_ok": "2026-12-28T18:00Z"
+   "n": 145,
+   "ultimo_ok": "2026-12-28T18:30Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 103,
-   "ultimo_ok": "2026-12-28T18:00Z"
+   "ultimo_ok": "2026-12-28T18:30Z"
   }
  }
 }
