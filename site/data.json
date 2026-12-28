@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T10:31Z",
+ "generated": "2026-12-28T11:00Z",
  "events": [
   {
    "date": "2026-12-27",
@@ -18414,6 +18414,17 @@
    "gd": "2021-06-02"
   },
   {
+   "date": "2021-05-25",
+   "kind": "noticia",
+   "title": "Novo malware bancário já afetou sete bancos em Portugal",
+   "source": "itsecurity.pt",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQkwzQUM5VmFya1pCQUtzeF9jVnZ4TkhOQVp3Um43eWRyQlJsRF94TENlOXhlNjJIazVhSE1Kck10OEN4eks3MmQxNEd1RVVsN1dBdk5sUUd5NUROU1NDWkdicGVKeVIzUGl1VUNyUWNNSGtRRXNaaFZWOFlEVm5hdGRmcXNNNE45MGtuX2xrZEowTmNRLVdyamVB?oc=5",
+   "tp": "alerta",
+   "ent": "",
+   "g": "8993c723",
+   "gd": "2021-05-25"
+  },
+  {
    "date": "2021-05-18",
    "kind": "noticia",
    "title": "″Bizarro″ é o novo malware que já afetou sete bancos em Portugal",
@@ -23815,82 +23826,82 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-28T10:31Z"
+   "ultimo_ok": "2026-12-28T11:00Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-28T10:31Z"
+   "ultimo_ok": "2026-12-28T11:00Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-28T10:31Z"
+   "ultimo_ok": "2026-12-28T11:00Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-28T10:31Z"
+   "ultimo_ok": "2026-12-28T11:00Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-28T10:31Z"
+   "ultimo_ok": "2026-12-28T11:00Z"
   },
   "Jornal de Negócios": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": "2026-12-28T10:00Z"
+   "ok": true,
+   "n": 20,
+   "ultimo_ok": "2026-12-28T11:00Z"
   },
   "SÁBADO": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": "2026-12-28T10:00Z"
+   "ok": true,
+   "n": 20,
+   "ultimo_ok": "2026-12-28T11:00Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-28T10:31Z"
+   "ultimo_ok": "2026-12-28T11:00Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-28T10:31Z"
+   "ultimo_ok": "2026-12-28T11:00Z"
   },
   "Diário de Notícias": {
    "ok": true,
-   "n": 92,
-   "ultimo_ok": "2026-12-28T10:31Z"
+   "n": 94,
+   "ultimo_ok": "2026-12-28T11:00Z"
   },
   "Jornal de Notícias": {
-   "ok": true,
-   "n": 177,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2026-12-28T10:31Z"
   },
   "TSF": {
-   "ok": true,
-   "n": 59,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2026-12-28T10:31Z"
   },
   "Expresso": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-28T10:31Z"
+   "ultimo_ok": "2026-12-28T11:00Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-28T10:31Z"
+   "ultimo_ok": "2026-12-28T11:00Z"
   },
   "Público": {
    "ok": true,
-   "n": 131,
-   "ultimo_ok": "2026-12-28T10:31Z"
+   "n": 132,
+   "ultimo_ok": "2026-12-28T11:00Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 103,
-   "ultimo_ok": "2026-12-28T10:31Z"
+   "ultimo_ok": "2026-12-28T11:00Z"
   }
  }
 }
