@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T00:00Z",
+ "generated": "2026-12-29T00:30Z",
  "events": [
   {
    "date": "2026-12-28",
@@ -2670,6 +2670,17 @@
    "ent": "EPAL",
    "g": "c8b94fdf",
    "gd": "2026-12-08"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "noticia",
+   "title": "\"Portugal é muito apetecível do ponto de vista da geopolítica\". Especialistas alertam para ciberataques e não excluem novo apagão",
+   "source": "RTP",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQVDBRU2ZDY1pJdGxlVWhyRVRiMUQzU2ZMOFpTQ0VCU3hKRDN2Qnp4RVJKYTU0TVhGbTB0QjRJMlFKQnJiVGVkRXhCMDVlakQxVXdFcHZSMjhCZE1GdjBESG11NTZKWkN1VEdHdXk3LUtjYl82eGRNUmlNZFo1amVOX1pNdFNfMkthOFZ2NFZDMFBMdGpqYlhPdHJPTWVRQTVwUHhhMlBYY2V0OUtSektvNWt5MXF1U0RscU1CbEpjblc3TnFCT0dBcnBBYmpORDhpTmdOTkVQaDVmenQyTDBjR05MZEZBNnJsUW9UeWo5WjFZd2JmU3ByaXBjUzc?oc=5",
+   "tp": "contexto",
+   "ent": "",
+   "g": "2d3d8871",
+   "gd": "2026-12-09"
   },
   {
    "date": "2026-12-08",
@@ -23881,6 +23892,12 @@
  ],
  "quarentena": [
   {
+   "date": "2026-12-29",
+   "title": "Aviação. Sem ciberataques em 2026, mas há alertas para o ano",
+   "source": "Observador",
+   "url": "https://observador.pt/2026/12/29/anac-sem-incidentes-de-ciberseguranca-reportados-em-2026-mas-aponta-ia-como-desafio-para-2027/"
+  },
+  {
    "date": "2026-12-28",
    "title": "Governo belga da região francófona afectado por grave incidente de cibersegurança",
    "source": "Público",
@@ -23933,52 +23950,52 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-29T00:00Z"
+   "ultimo_ok": "2026-12-29T00:30Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-29T00:00Z"
+   "ultimo_ok": "2026-12-29T00:30Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-29T00:00Z"
+   "ultimo_ok": "2026-12-29T00:30Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-29T00:00Z"
+   "ultimo_ok": "2026-12-29T00:30Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-29T00:00Z"
+   "ultimo_ok": "2026-12-29T00:30Z"
   },
   "Jornal de Negócios": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-29T00:00Z"
+   "ultimo_ok": "2026-12-29T00:30Z"
   },
   "SÁBADO": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-29T00:00Z"
+   "ultimo_ok": "2026-12-29T00:30Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-29T00:00Z"
+   "ultimo_ok": "2026-12-29T00:30Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-29T00:00Z"
+   "ultimo_ok": "2026-12-29T00:30Z"
   },
   "Diário de Notícias": {
    "ok": true,
-   "n": 112,
-   "ultimo_ok": "2026-12-29T00:00Z"
+   "n": 117,
+   "ultimo_ok": "2026-12-29T00:30Z"
   },
   "Jornal de Notícias": {
    "ok": false,
@@ -23993,22 +24010,22 @@
   "Expresso": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-29T00:00Z"
+   "ultimo_ok": "2026-12-29T00:30Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 199,
-   "ultimo_ok": "2026-12-29T00:00Z"
+   "ultimo_ok": "2026-12-29T00:30Z"
   },
   "Público": {
    "ok": true,
-   "n": 146,
-   "ultimo_ok": "2026-12-29T00:00Z"
+   "n": 145,
+   "ultimo_ok": "2026-12-29T00:30Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 103,
-   "ultimo_ok": "2026-12-29T00:00Z"
+   "ultimo_ok": "2026-12-29T00:30Z"
   }
  }
 }
