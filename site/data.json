@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T11:01Z",
+ "generated": "2026-12-29T11:30Z",
  "events": [
   {
    "date": "2026-12-29",
@@ -30,7 +30,18 @@
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUXdGWldaTjBMTW1KVXhuc0RUTENnZjR6VlBLRTVZeGozNHB1QldNeUtGaTlQTjBxcE94X0QzMG9yTkxyR2tlS2ZGRGljUWxpY1dQTkpEbTBoZnpCeXp0Q24wV29USDZ0aXdyZFRfTzhlXzM0UThoMlhmM1RoVXZGbzNSajFFZENnMVViME14OG1jTnFNQlN3WkRoN0REMXJsa2RqTjY4SU5oSFl2MklJ?oc=5",
    "tp": "incidente",
    "ent": "",
-   "g": "d061aead",
+   "g": "29436ff0",
+   "gd": "2026-12-29"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "noticia",
+   "title": "Banco português de capital chinês foi alvo de ciberataque em Dezembro",
+   "source": "Público",
+   "url": "https://www.publico.pt/2026/12/29/economia/noticia/banco-portugues-capital-chines-alvo-ciberataque-mes-2199619",
+   "tp": "incidente",
+   "ent": "",
+   "g": "29436ff0",
    "gd": "2026-12-29"
   },
   {
@@ -24027,82 +24038,82 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-29T11:01Z"
+   "ultimo_ok": "2026-12-29T11:30Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-29T11:01Z"
+   "ultimo_ok": "2026-12-29T11:30Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-29T11:01Z"
+   "ultimo_ok": "2026-12-29T11:30Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-29T11:01Z"
+   "ultimo_ok": "2026-12-29T11:30Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-29T11:01Z"
+   "ultimo_ok": "2026-12-29T11:30Z"
   },
   "Jornal de Negócios": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": "2026-12-29T10:30Z"
+   "ok": true,
+   "n": 20,
+   "ultimo_ok": "2026-12-29T11:30Z"
   },
   "SÁBADO": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": "2026-12-29T10:30Z"
+   "ok": true,
+   "n": 20,
+   "ultimo_ok": "2026-12-29T11:30Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-29T11:01Z"
+   "ultimo_ok": "2026-12-29T11:30Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-29T11:01Z"
+   "ultimo_ok": "2026-12-29T11:30Z"
   },
   "Diário de Notícias": {
    "ok": true,
-   "n": 140,
-   "ultimo_ok": "2026-12-29T11:01Z"
+   "n": 142,
+   "ultimo_ok": "2026-12-29T11:30Z"
   },
   "Jornal de Notícias": {
-   "ok": true,
-   "n": 212,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2026-12-29T11:01Z"
   },
   "TSF": {
-   "ok": true,
-   "n": 100,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2026-12-29T11:01Z"
   },
   "Expresso": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-29T11:01Z"
+   "ultimo_ok": "2026-12-29T11:30Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 199,
-   "ultimo_ok": "2026-12-29T11:01Z"
+   "ultimo_ok": "2026-12-29T11:30Z"
   },
   "Público": {
    "ok": true,
-   "n": 142,
-   "ultimo_ok": "2026-12-29T11:01Z"
+   "n": 143,
+   "ultimo_ok": "2026-12-29T11:30Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 104,
-   "ultimo_ok": "2026-12-29T11:01Z"
+   "ultimo_ok": "2026-12-29T11:30Z"
   }
  }
 }
