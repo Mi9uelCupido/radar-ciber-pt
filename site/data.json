@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T04:30Z",
+ "generated": "2026-12-29T05:00Z",
  "events": [
   {
    "date": "2026-12-28",
@@ -23955,58 +23955,64 @@
    "title": "Ria Júdice diz que ataque informático à plataforma da Justiça não afetou tribunais nem processos",
    "source": "SÁBADO",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWXhLTUpFM2w0dWJJU2doSkpzdGtWU0JGTkduT3pUMExVVWFJNlJCNTl0eUJZOUVGMU1icnprNWMxNjlQYVRTWTk2LVdJX1RYM2J3LVpJTHJjb3BUXzlfQ1VuZ0NQcWl4WkltUWI0R3pJNXNvQ0NuNmxpSjFMNng1N2xKYkw1TGFDeDFSc2tIU3lRUlRlTFV1a0JKVWpxVGVIYWdNRDNvT3o1cWdHb1NyQWRlcVgtWlptX1c2RmZrcXlRdHg1Q3JxQmFORXJGbzQ10gHLAUFVX3lxTE51SWtIVldoSVpKNmFNRXVRakhDNS1BUlNpbEczNmxZZGRZMGVxV0FNTnhOUnE1MDUwOGNyTW5Dd09EcjBadWdlRnVLR3h2Z18xNlA2R0Q5cXo0M0staVF3SFluZU40a3ZQdDVBYkNXYnJ2VG5qWUc0OUtBWnBSaHNSRm5IN0JFOU1HQlBsR2JtUzlNUkxFLW8xYWtYQVNqQ0s5QmhtUWlSVTJpS0pSZW5rQUg0aFN6VDhsNDVOR05NX1IwX1M0WGd4ejlZ?oc=5"
+  },
+  {
+   "date": "2026-05-04",
+   "title": "Fisco alerta para e-mails e SMS falsos que estão a ser enviados para os contribuintes para roubo de dados pessoais e bancários",
+   "source": "CNN Portugal",
+   "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQeEp4SUNDdGkzbGtUR0M3OHlVZ2NucEw1dDl6bUxwcmQ1b1pkYnVHMHo4X1dtMlFPSV9IcDdENXpFZEZXa2llYkNwd0lOTVBYNk1UWU5ZVVlqSUhSNnhiMXRGMTdXSFZNcDFHMEhKSFpjVXpqbkpGbE5yT21CRkFRb0tkY0VibzlNTW1yXzNKU2hFRjFobm9OT3gwS0NBckpPRGNuSTdraEVHMkhXblYxNHNXM1JaQTJDS05ON1lTRlNKb1JYY043eDJGeHUyNEFfYVlwM3ZNRUo2Ulk0bnBfM3FfTHBRay1VRm12RWJoRXJucGVfMGRqVVRHbXNBb2toU3RoTTd6Tk5fenBVN1JxQWJxWW8xU0pKSXpJcTVZSjhaRFhUUGltXzZ6ZWEtMnRMX2FUNkdZS0NCS3liNU93?oc=5"
   }
  ],
  "fontes": {
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-29T04:30Z"
+   "ultimo_ok": "2026-12-29T05:00Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-29T04:30Z"
+   "ultimo_ok": "2026-12-29T05:00Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-29T04:30Z"
+   "ultimo_ok": "2026-12-29T05:00Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-29T04:30Z"
+   "ultimo_ok": "2026-12-29T05:00Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-29T04:30Z"
+   "ultimo_ok": "2026-12-29T05:00Z"
   },
   "Jornal de Negócios": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-29T04:30Z"
+   "ultimo_ok": "2026-12-29T05:00Z"
   },
   "SÁBADO": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-29T04:30Z"
+   "ultimo_ok": "2026-12-29T05:00Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-29T04:30Z"
+   "ultimo_ok": "2026-12-29T05:00Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-29T04:30Z"
+   "ultimo_ok": "2026-12-29T05:00Z"
   },
   "Diário de Notícias": {
    "ok": true,
    "n": 126,
-   "ultimo_ok": "2026-12-29T04:30Z"
+   "ultimo_ok": "2026-12-29T05:00Z"
   },
   "Jornal de Notícias": {
    "ok": false,
@@ -24021,22 +24027,22 @@
   "Expresso": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-29T04:30Z"
+   "ultimo_ok": "2026-12-29T05:00Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 199,
-   "ultimo_ok": "2026-12-29T04:30Z"
+   "ultimo_ok": "2026-12-29T05:00Z"
   },
   "Público": {
    "ok": true,
    "n": 145,
-   "ultimo_ok": "2026-12-29T04:30Z"
+   "ultimo_ok": "2026-12-29T05:00Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 103,
-   "ultimo_ok": "2026-12-29T04:30Z"
+   "ultimo_ok": "2026-12-29T05:00Z"
   }
  }
 }
