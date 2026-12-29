@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T07:00Z",
+ "generated": "2026-12-29T08:00Z",
  "events": [
   {
    "date": "2026-12-29",
@@ -23972,6 +23972,12 @@
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPandhY1pnY0hiLTRRVG5Ma1Ziejl1QkVrYXk0cUJZMDl6WmhCZkdtdGdlelprRjZUN25NVG14LTRET2xZYXF3WGxXdFQ1Rm11NFMyM3RNTGhrQjdBUHRoU3J5cVBLU3VBMDFPRy1WU3lwLVhuUzk2elFIbkdoMUcxZmN6dFl0aGl4RjVhMjRKemNqTG1KSHREZ0xvbW0wLUhTZ3dkY2RCLXZDNzdKcVFjeUJRXzVZVU1uaUlZQ0xxZXlGaGdQY0RVZEQ1eG5icC0yNWJTMWtkUGg2Y1k?oc=5"
   },
   {
+   "date": "2026-12-11",
+   "title": "Santa Casa confirma ciberataque ao site e à app de jogos",
+   "source": "CNN Portugal",
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNMmF4eGg2THcwQ0pjdXF4YnBMSF9BNTI4UnZMQmtzU1RQOWZaRGtnUk83a09EUzkwUXBra0RMMERSNzEwSmY0eUZEZGQ1LVRLSXlyRUVDdFNDMUo0X3dGMVlBWmhnOHlucmNvd0t4UW1vaVpPSk5Jc0ZHWF9DbVZwZ3FlSE1zSE43amI4YTR6S0pVaTY5SjU3VGpVaVBVb19MRDl6eFRHU3BiYi1ZdU1ncVRLRTYxWnFrZlBicHdjeWVsTGdZaXR4U2RGRExvX1NXalhndWxHZ21abExENVNPNEMyUzZiVUhOM09vQ2tLcy14SDBoZ1poVzN0T21GcERObmxHOGxhbEZCbWpU?oc=5"
+  },
+  {
    "date": "2026-12-09",
    "title": "Ria Júdice diz que ataque informático à plataforma da Justiça não afetou tribunais nem processos",
    "source": "SÁBADO",
@@ -23988,52 +23994,52 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-29T07:00Z"
+   "ultimo_ok": "2026-12-29T08:00Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-29T07:00Z"
+   "ultimo_ok": "2026-12-29T08:00Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-29T07:00Z"
+   "ultimo_ok": "2026-12-29T08:00Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-29T07:00Z"
+   "ultimo_ok": "2026-12-29T08:00Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-29T07:00Z"
+   "ultimo_ok": "2026-12-29T08:00Z"
   },
   "Jornal de Negócios": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-29T07:00Z"
+   "ultimo_ok": "2026-12-29T08:00Z"
   },
   "SÁBADO": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-29T07:00Z"
+   "ultimo_ok": "2026-12-29T08:00Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-29T07:00Z"
+   "ultimo_ok": "2026-12-29T08:00Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-29T07:00Z"
+   "ultimo_ok": "2026-12-29T08:00Z"
   },
   "Diário de Notícias": {
    "ok": true,
-   "n": 126,
-   "ultimo_ok": "2026-12-29T07:00Z"
+   "n": 127,
+   "ultimo_ok": "2026-12-29T08:00Z"
   },
   "Jornal de Notícias": {
    "ok": false,
@@ -24048,22 +24054,22 @@
   "Expresso": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-29T07:00Z"
+   "ultimo_ok": "2026-12-29T08:00Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 199,
-   "ultimo_ok": "2026-12-29T07:00Z"
+   "ultimo_ok": "2026-12-29T08:00Z"
   },
   "Público": {
    "ok": true,
-   "n": 143,
-   "ultimo_ok": "2026-12-29T07:00Z"
+   "n": 136,
+   "ultimo_ok": "2026-12-29T08:00Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 104,
-   "ultimo_ok": "2026-12-29T07:00Z"
+   "ultimo_ok": "2026-12-29T08:00Z"
   }
  }
 }
