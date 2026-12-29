@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T13:30Z",
+ "generated": "2026-12-29T14:00Z",
  "events": [
   {
    "date": "2026-12-29",
@@ -9,6 +9,17 @@
    "url": "https://www.ransomware.live/",
    "rid": "acd094d532e59f55",
    "g": "7280df2c",
+   "gd": "2026-12-29"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "noticia",
+   "title": "Vaga de ciberataques continua, PJ alerta que ainda há \"empresas do Estado que usam Windows 2003\"",
+   "source": "SIC Notícias",
+   "url": "https://sicnoticias.pt/mundo/2026-12-29-video-vaga-de-ciberataques-continua-pj-alerta-que-ainda-ha-empresas-do-estado-que-usam-windows-2003-84956b5b",
+   "tp": "contexto",
+   "ent": "",
+   "g": "74c46d92",
    "gd": "2026-12-29"
   },
   {
@@ -24038,52 +24049,52 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-29T13:30Z"
+   "ultimo_ok": "2026-12-29T14:00Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-29T13:30Z"
+   "ultimo_ok": "2026-12-29T14:00Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-29T13:30Z"
+   "ultimo_ok": "2026-12-29T14:00Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-29T13:30Z"
+   "ultimo_ok": "2026-12-29T14:00Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-29T13:30Z"
+   "ultimo_ok": "2026-12-29T14:00Z"
   },
   "Jornal de Negócios": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-29T13:30Z"
+   "ultimo_ok": "2026-12-29T14:00Z"
   },
   "SÁBADO": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-29T13:30Z"
+   "ultimo_ok": "2026-12-29T14:00Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-29T13:30Z"
+   "ultimo_ok": "2026-12-29T14:00Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-29T13:30Z"
+   "ultimo_ok": "2026-12-29T14:00Z"
   },
   "Diário de Notícias": {
    "ok": true,
-   "n": 146,
-   "ultimo_ok": "2026-12-29T13:30Z"
+   "n": 148,
+   "ultimo_ok": "2026-12-29T14:00Z"
   },
   "Jornal de Notícias": {
    "ok": false,
@@ -24098,22 +24109,22 @@
   "Expresso": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-29T13:30Z"
+   "ultimo_ok": "2026-12-29T14:00Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 199,
-   "ultimo_ok": "2026-12-29T13:30Z"
+   "ultimo_ok": "2026-12-29T14:00Z"
   },
   "Público": {
    "ok": true,
-   "n": 154,
-   "ultimo_ok": "2026-12-29T13:30Z"
+   "n": 156,
+   "ultimo_ok": "2026-12-29T14:00Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 104,
-   "ultimo_ok": "2026-12-29T13:30Z"
+   "ultimo_ok": "2026-12-29T14:00Z"
   }
  }
 }
