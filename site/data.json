@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T18:00Z",
+ "generated": "2026-12-29T18:30Z",
  "events": [
   {
    "date": "2026-12-29",
@@ -24030,6 +24030,18 @@
    "url": "https://www.dn.pt/economia/bce-alerta-para-risco-de-fraude-por-email-depois-de-ciberataque-ao-seu-servio-de-newsletters"
   },
   {
+   "date": "2026-12-29",
+   "title": "Rede de clínicas dentárias alvo de ciberataque",
+   "source": "Observador",
+   "url": "https://observador.pt/2026/12/29/rede-de-clinicas-dentarias-alvo-de-ciberataque-dados-dos-utentes-nao-foram-afetados/"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Ciberataques: o que podemos fazer como utilizadores?",
+   "source": "Observador",
+   "url": "https://observador.pt/programas/boa-moeda-ma-moeda/ciberataques-o-que-podemos-fazer-como-utilizadores/"
+  },
+  {
    "date": "2026-12-28",
    "title": "Governo belga da região francófona afectado por grave incidente de cibersegurança",
    "source": "Público",
@@ -24094,52 +24106,52 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-29T18:00Z"
+   "ultimo_ok": "2026-12-29T18:30Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-29T18:00Z"
+   "ultimo_ok": "2026-12-29T18:30Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-29T18:00Z"
+   "ultimo_ok": "2026-12-29T18:30Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-29T18:00Z"
+   "ultimo_ok": "2026-12-29T18:30Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-29T18:00Z"
+   "ultimo_ok": "2026-12-29T18:30Z"
   },
   "Jornal de Negócios": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-29T18:00Z"
+   "ultimo_ok": "2026-12-29T18:30Z"
   },
   "SÁBADO": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-29T18:00Z"
+   "ultimo_ok": "2026-12-29T18:30Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-29T18:00Z"
+   "ultimo_ok": "2026-12-29T18:30Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-29T18:00Z"
+   "ultimo_ok": "2026-12-29T18:30Z"
   },
   "Diário de Notícias": {
    "ok": true,
-   "n": 156,
-   "ultimo_ok": "2026-12-29T18:00Z"
+   "n": 158,
+   "ultimo_ok": "2026-12-29T18:30Z"
   },
   "Jornal de Notícias": {
    "ok": false,
@@ -24154,22 +24166,22 @@
   "Expresso": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-29T18:00Z"
+   "ultimo_ok": "2026-12-29T18:30Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 199,
-   "ultimo_ok": "2026-12-29T18:00Z"
+   "ultimo_ok": "2026-12-29T18:30Z"
   },
   "Público": {
    "ok": true,
-   "n": 161,
-   "ultimo_ok": "2026-12-29T18:00Z"
+   "n": 162,
+   "ultimo_ok": "2026-12-29T18:30Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 104,
-   "ultimo_ok": "2026-12-29T18:00Z"
+   "ultimo_ok": "2026-12-29T18:30Z"
   }
  }
 }
