@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T21:30Z",
+ "generated": "2026-12-29T22:01Z",
  "events": [
   {
    "date": "2026-12-29",
@@ -24088,6 +24088,24 @@
    "url": "https://www.dn.pt/economia/google-sofre-ciberataque-no-natal-e-confirma-que-foram-copiados-cdigos-de-dois-modelos-gemini"
   },
   {
+   "date": "2026-12-29",
+   "title": "Rede de clínicas dentárias alvo de ciberataque. Dados dos utentes não foram afetados",
+   "source": "Observador",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUTVyZXIxQUxVcjR5bGJoT1ByNFZzaEFXN2FRNk10aFhjLXRDbEd0OF9RSGNuYmcyNmZlVGJ1YkprTDZqdVVVd0xNNGF4UGkwR21hMlpzNGMtaFU3YThHV2dvYnQwZV9wZGJMZGxuZEVqR29VLVhSSjV4Ml9aMXhXXzBOV2ZTWVRZN0h4bmdFY0I1YXBJZ3ZIU2sySEozOTVZc1FhMlIzV0RXMFlXQnQxLVJiX2Q4aU9p?oc=5"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Ciberataque no Natal rouba código de modelos de IA à Google",
+   "source": "Jornal de Notícias",
+   "url": "https://www.jn.pt/mundo/artigo/ciberataque-no-natal-rouba-codigo-de-modelos-de-ia-a-google/18163825"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Google sofreu ciberataque no Natal, mas equipas conseguiram bloquear atacante",
+   "source": "TSF",
+   "url": "https://www.tsf.pt/economia/artigo/google-sofreu-ciberataque-no-natal-mas-equipas-conseguiram-bloquear-atacante/18163865"
+  },
+  {
    "date": "2026-12-28",
    "title": "Governo belga da região francófona afectado por grave incidente de cibersegurança",
    "source": "Público",
@@ -24152,82 +24170,82 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-29T21:30Z"
+   "ultimo_ok": "2026-12-29T22:01Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-29T21:30Z"
+   "ultimo_ok": "2026-12-29T22:01Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-29T21:30Z"
+   "ultimo_ok": "2026-12-29T22:01Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-29T21:30Z"
+   "ultimo_ok": "2026-12-29T22:01Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-29T21:30Z"
+   "ultimo_ok": "2026-12-29T22:01Z"
   },
   "Jornal de Negócios": {
-   "ok": true,
-   "n": 20,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2026-12-29T21:30Z"
   },
   "SÁBADO": {
-   "ok": true,
-   "n": 20,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2026-12-29T21:30Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-29T21:30Z"
+   "ultimo_ok": "2026-12-29T22:01Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-29T21:30Z"
+   "ultimo_ok": "2026-12-29T22:01Z"
   },
   "Diário de Notícias": {
    "ok": true,
-   "n": 157,
-   "ultimo_ok": "2026-12-29T21:30Z"
+   "n": 159,
+   "ultimo_ok": "2026-12-29T22:01Z"
   },
   "Jornal de Notícias": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": "2026-12-29T11:01Z"
+   "ok": true,
+   "n": 235,
+   "ultimo_ok": "2026-12-29T22:01Z"
   },
   "TSF": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": "2026-12-29T11:01Z"
+   "ok": true,
+   "n": 120,
+   "ultimo_ok": "2026-12-29T22:01Z"
   },
   "Expresso": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-29T21:30Z"
+   "ultimo_ok": "2026-12-29T22:01Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 199,
-   "ultimo_ok": "2026-12-29T21:30Z"
+   "ultimo_ok": "2026-12-29T22:01Z"
   },
   "Público": {
    "ok": true,
-   "n": 159,
-   "ultimo_ok": "2026-12-29T21:30Z"
+   "n": 161,
+   "ultimo_ok": "2026-12-29T22:01Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 104,
-   "ultimo_ok": "2026-12-29T21:30Z"
+   "ultimo_ok": "2026-12-29T22:01Z"
   }
  }
 }
