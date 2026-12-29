@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T15:00Z",
+ "generated": "2026-12-29T15:30Z",
  "events": [
   {
    "date": "2026-12-29",
@@ -31,6 +31,17 @@
    "tp": "contexto",
    "ent": "",
    "g": "2ae2d3d7",
+   "gd": "2026-12-29"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "noticia",
+   "title": "Ciberataques em Portugal: PJ alerta para instituições que ainda utilizam Windows 2003",
+   "source": "Pplware",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdTZpOE1iTVo2N3AxNm1fMmJDelJURlVlUzBJNW54TGxLNUowaVhydmFJLVBPSUNZaDBZdU9FS1k1WXdxcU5EaHF5blBtdW9IclpCeXVxVHR2TWpiUFlRdTBhVFFoSzBPbjJ0Y2l3cmtfSEZWSU5rMnFRRXFfbk9lSWNUTnp5MkY1XzN2THRJelRTOV9Gek93dGw3T3hLaFlUR0JLb1FNNlplNUM4VEdBdUxMWkEtX2lzQ0g3RUI4NlpyQmQ1bkVV0gHMAUFVX3lxTE90U1BlTHR5Z2NtMkN6STNJbDk3c2hENGNqZWx6bVhxRjhqd2YtQzl0SFlGcDZ5eTZaZmM4aGRYRy1Ya0FQRVV1RS1ydkZrUU05ek1ucUVkUHFtZWMyWk1kRzNMYnJtZ1RrQ0F0V05qRmF1ZGZvbW9WVmRmTktVUXA4cEYxd2tvT2tuYUFWYmZSXzhUM3hXaWQtcU1jRjB0WEY2c09nRzFQMUdKcmF6dzZMR1FqblZ4RFplYm5SWWdabkpCS2dOREw4RXhEVg?oc=5",
+   "tp": "contexto",
+   "ent": "",
+   "g": "e197bd6e",
    "gd": "2026-12-29"
   },
   {
@@ -24060,52 +24071,52 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-29T15:00Z"
+   "ultimo_ok": "2026-12-29T15:30Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-29T15:00Z"
+   "ultimo_ok": "2026-12-29T15:30Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-29T15:00Z"
+   "ultimo_ok": "2026-12-29T15:30Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-29T15:00Z"
+   "ultimo_ok": "2026-12-29T15:30Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-29T15:00Z"
+   "ultimo_ok": "2026-12-29T15:30Z"
   },
   "Jornal de Negócios": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-29T15:00Z"
+   "ultimo_ok": "2026-12-29T15:30Z"
   },
   "SÁBADO": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-29T15:00Z"
+   "ultimo_ok": "2026-12-29T15:30Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-29T15:00Z"
+   "ultimo_ok": "2026-12-29T15:30Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-29T15:00Z"
+   "ultimo_ok": "2026-12-29T15:30Z"
   },
   "Diário de Notícias": {
    "ok": true,
-   "n": 150,
-   "ultimo_ok": "2026-12-29T15:00Z"
+   "n": 148,
+   "ultimo_ok": "2026-12-29T15:30Z"
   },
   "Jornal de Notícias": {
    "ok": false,
@@ -24120,22 +24131,22 @@
   "Expresso": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-29T15:00Z"
+   "ultimo_ok": "2026-12-29T15:30Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 199,
-   "ultimo_ok": "2026-12-29T15:00Z"
+   "ultimo_ok": "2026-12-29T15:30Z"
   },
   "Público": {
    "ok": true,
-   "n": 158,
-   "ultimo_ok": "2026-12-29T15:00Z"
+   "n": 155,
+   "ultimo_ok": "2026-12-29T15:30Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 104,
-   "ultimo_ok": "2026-12-29T15:00Z"
+   "ultimo_ok": "2026-12-29T15:30Z"
   }
  }
 }
