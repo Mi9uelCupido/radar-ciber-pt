@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T10:00Z",
+ "generated": "2026-12-29T10:30Z",
  "events": [
   {
    "date": "2026-12-29",
@@ -20,6 +20,17 @@
    "tp": "contexto",
    "ent": "",
    "g": "2ae2d3d7",
+   "gd": "2026-12-29"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "noticia",
+   "title": "10h. PJ alerta que sistemas antigos e IA agravam ciberataque",
+   "source": "Observador",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-10h-2570/",
+   "tp": "contexto",
+   "ent": "",
+   "g": "a34bcc18",
    "gd": "2026-12-29"
   },
   {
@@ -24004,53 +24015,53 @@
  "fontes": {
   "Google Notícias": {
    "ok": true,
-   "n": 4,
-   "ultimo_ok": "2026-12-29T10:00Z"
+   "n": 6,
+   "ultimo_ok": "2026-12-29T10:30Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-29T10:00Z"
+   "ultimo_ok": "2026-12-29T10:30Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-29T10:00Z"
+   "ultimo_ok": "2026-12-29T10:30Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-29T10:00Z"
+   "ultimo_ok": "2026-12-29T10:30Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-29T10:00Z"
+   "ultimo_ok": "2026-12-29T10:30Z"
   },
   "Jornal de Negócios": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-29T10:00Z"
+   "ultimo_ok": "2026-12-29T10:30Z"
   },
   "SÁBADO": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-29T10:00Z"
+   "ultimo_ok": "2026-12-29T10:30Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-29T10:00Z"
+   "ultimo_ok": "2026-12-29T10:30Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-29T10:00Z"
+   "ultimo_ok": "2026-12-29T10:30Z"
   },
   "Diário de Notícias": {
    "ok": true,
-   "n": 135,
-   "ultimo_ok": "2026-12-29T10:00Z"
+   "n": 138,
+   "ultimo_ok": "2026-12-29T10:30Z"
   },
   "Jornal de Notícias": {
    "ok": false,
@@ -24065,22 +24076,22 @@
   "Expresso": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-29T10:00Z"
+   "ultimo_ok": "2026-12-29T10:30Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 199,
-   "ultimo_ok": "2026-12-29T10:00Z"
+   "ultimo_ok": "2026-12-29T10:30Z"
   },
   "Público": {
    "ok": true,
-   "n": 138,
-   "ultimo_ok": "2026-12-29T10:00Z"
+   "n": 140,
+   "ultimo_ok": "2026-12-29T10:30Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 104,
-   "ultimo_ok": "2026-12-29T10:00Z"
+   "ultimo_ok": "2026-12-29T10:30Z"
   }
  }
 }
