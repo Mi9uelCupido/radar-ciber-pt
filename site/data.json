@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T00:30Z",
+ "generated": "2026-12-29T00:57Z",
  "events": [
   {
    "date": "2026-12-28",
@@ -44,6 +44,17 @@
    "ent": "CGD",
    "g": "dbcce2fc",
    "gd": "2026-12-20"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "noticia",
+   "title": "Ataque informático à Repsol compromete dados de clientes em Portugal",
+   "source": "Renascença",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdTN6OTJBZ09hY3ZlcUdGZGZTM0s4bFljaE5pdjlVaGdGVURCWldmdjJtb1FxaloyWnZXeExqRzMwQ1dJdjhTOHJuejZTNnMyclVTYXk5ZWpWSERZeWMyNWdWLVRqd1VxcXJUSjFjaFhXRnlrVlVMdDZGbjg2MGxoT2VJUGY2eHplaF9JU1F3OTEyR2M3WDhLZ2tOMzd4ajRmSUdkaDBUbE55UFQzLXpLd29CcUtoZ9IBuwFBVV95cUxPOU9jSV9ZbnBKb1FMcmFVS21rMTZjdl9VZDFreFZ1SVA1SmllZGNyZXA4dEJVQjZuQzIzZDRMaEVkRG5zcG9vcDg2V193N28tMUFOemYxc1RZYnZEd2x0cFVFYURpMHktNkxQckVtUk8tSmFhcVJfQmdheV9RdVZjUnVRYmVrd3Y2RjBuVUVkR0RBZVlzb0hFTWk0R3VyTnoxS19Vell4WldGTlJVSjNQNmI5Ymx5SXd6dC13?oc=5",
+   "tp": "incidente",
+   "ent": "Repsol",
+   "g": "b9daaa48",
+   "gd": "2026-12-28"
   },
   {
    "date": "2026-12-27",
@@ -23950,52 +23961,52 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-29T00:30Z"
+   "ultimo_ok": "2026-12-29T00:57Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-29T00:30Z"
+   "ultimo_ok": "2026-12-29T00:57Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-29T00:30Z"
+   "ultimo_ok": "2026-12-29T00:57Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-29T00:30Z"
+   "ultimo_ok": "2026-12-29T00:57Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-29T00:30Z"
+   "ultimo_ok": "2026-12-29T00:57Z"
   },
   "Jornal de Negócios": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-29T00:30Z"
+   "ultimo_ok": "2026-12-29T00:57Z"
   },
   "SÁBADO": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-29T00:30Z"
+   "ultimo_ok": "2026-12-29T00:57Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-29T00:30Z"
+   "ultimo_ok": "2026-12-29T00:57Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-29T00:30Z"
+   "ultimo_ok": "2026-12-29T00:57Z"
   },
   "Diário de Notícias": {
    "ok": true,
-   "n": 117,
-   "ultimo_ok": "2026-12-29T00:30Z"
+   "n": 120,
+   "ultimo_ok": "2026-12-29T00:57Z"
   },
   "Jornal de Notícias": {
    "ok": false,
@@ -24010,22 +24021,22 @@
   "Expresso": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-29T00:30Z"
+   "ultimo_ok": "2026-12-29T00:57Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 199,
-   "ultimo_ok": "2026-12-29T00:30Z"
+   "ultimo_ok": "2026-12-29T00:57Z"
   },
   "Público": {
    "ok": true,
    "n": 145,
-   "ultimo_ok": "2026-12-29T00:30Z"
+   "ultimo_ok": "2026-12-29T00:57Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 103,
-   "ultimo_ok": "2026-12-29T00:30Z"
+   "ultimo_ok": "2026-12-29T00:57Z"
   }
  }
 }
