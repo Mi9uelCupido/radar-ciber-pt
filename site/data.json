@@ -1,6 +1,16 @@
 {
- "generated": "2026-12-29T06:00Z",
+ "generated": "2026-12-29T06:30Z",
  "events": [
+  {
+   "date": "2026-12-29",
+   "kind": "ransomware",
+   "title": "Alegada vítima de ransomware (setor: Estado e defesa) reivindicada por Wasp",
+   "source": "ransomware.live",
+   "url": "https://www.ransomware.live/",
+   "rid": "acd094d532e59f55",
+   "g": "7280df2c",
+   "gd": "2026-12-29"
+  },
   {
    "date": "2026-12-28",
    "kind": "noticia",
@@ -23978,52 +23988,52 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-29T06:00Z"
+   "ultimo_ok": "2026-12-29T06:30Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-29T06:00Z"
+   "ultimo_ok": "2026-12-29T06:30Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-29T06:00Z"
+   "ultimo_ok": "2026-12-29T06:30Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-29T06:00Z"
+   "ultimo_ok": "2026-12-29T06:30Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-29T06:00Z"
+   "ultimo_ok": "2026-12-29T06:30Z"
   },
   "Jornal de Negócios": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-29T06:00Z"
+   "ultimo_ok": "2026-12-29T06:30Z"
   },
   "SÁBADO": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-29T06:00Z"
+   "ultimo_ok": "2026-12-29T06:30Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-29T06:00Z"
+   "ultimo_ok": "2026-12-29T06:30Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-29T06:00Z"
+   "ultimo_ok": "2026-12-29T06:30Z"
   },
   "Diário de Notícias": {
    "ok": true,
    "n": 126,
-   "ultimo_ok": "2026-12-29T06:00Z"
+   "ultimo_ok": "2026-12-29T06:30Z"
   },
   "Jornal de Notícias": {
    "ok": false,
@@ -24038,22 +24048,22 @@
   "Expresso": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-29T06:00Z"
+   "ultimo_ok": "2026-12-29T06:30Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 199,
-   "ultimo_ok": "2026-12-29T06:00Z"
+   "ultimo_ok": "2026-12-29T06:30Z"
   },
   "Público": {
    "ok": true,
-   "n": 145,
-   "ultimo_ok": "2026-12-29T06:00Z"
+   "n": 144,
+   "ultimo_ok": "2026-12-29T06:30Z"
   },
   "ransomware.live": {
    "ok": true,
-   "n": 103,
-   "ultimo_ok": "2026-12-29T06:00Z"
+   "n": 104,
+   "ultimo_ok": "2026-12-29T06:30Z"
   }
  }
 }
