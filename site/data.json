@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T14:30Z",
+ "generated": "2026-12-29T15:00Z",
  "events": [
   {
    "date": "2026-12-29",
@@ -7281,6 +7281,17 @@
    "title": "Chave Móvel Digital. AMA alerta para eventuais falsos pedidos de senhas após ciberataque",
    "source": "Observador",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMGN4R2g0dXVHc2hWUGdncVQ1TzlKRm9jVmJ0VUU4TjJMMnpUR01iY2pjMXJVWmNRYjk4b0s2N25vUnFMTGkxLVNkZ2JMcFFkUFFqX0RBckNOSEZPV01WQU9YN2pZRFhBVXVBVEc2Nk1wa25fUlFfcnVCVnZrMnFIajl1UGxSWHRLRU9LMFRySUxEUXlfZzBzblF6V3haV3NIalJ3bjI1YjVCd1Z0UFlidWJxZ2JkYnJueURRU29NUQ?oc=5",
+   "tp": "incidente",
+   "ent": "AMA",
+   "g": "01811e60",
+   "gd": "2024-10-10"
+  },
+  {
+   "date": "2024-10-11",
+   "kind": "noticia",
+   "title": "CNCS confirma “incidente de ransomware” nas infraestruturas da AMA",
+   "source": "itsecurity.pt",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN0s3X3h5NEhaazJXaVRWTVhkZTY3YVpBR2kxSndsUEdybjZ6eUtRQldyb21uN2trb3M0S3NOcFBzakV4WXdyaUhaWFYtcFFTczQxT0o0eHZFMU52OEI0T1FlYkpFUmtiVFVlWE5kblZOSVJyU3U4YklRckRVMGpLNC0ycDNNeDVkcjFfeV9VTzJ4VFNlV1BSYnpHVXhkVnFXa0E?oc=5",
    "tp": "incidente",
    "ent": "AMA",
    "g": "01811e60",
@@ -24049,52 +24060,52 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-29T14:30Z"
+   "ultimo_ok": "2026-12-29T15:00Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-29T14:30Z"
+   "ultimo_ok": "2026-12-29T15:00Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-29T14:30Z"
+   "ultimo_ok": "2026-12-29T15:00Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-29T14:30Z"
+   "ultimo_ok": "2026-12-29T15:00Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-29T14:30Z"
+   "ultimo_ok": "2026-12-29T15:00Z"
   },
   "Jornal de Negócios": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-29T14:30Z"
+   "ultimo_ok": "2026-12-29T15:00Z"
   },
   "SÁBADO": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-29T14:30Z"
+   "ultimo_ok": "2026-12-29T15:00Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-29T14:30Z"
+   "ultimo_ok": "2026-12-29T15:00Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-29T14:30Z"
+   "ultimo_ok": "2026-12-29T15:00Z"
   },
   "Diário de Notícias": {
    "ok": true,
-   "n": 148,
-   "ultimo_ok": "2026-12-29T14:30Z"
+   "n": 150,
+   "ultimo_ok": "2026-12-29T15:00Z"
   },
   "Jornal de Notícias": {
    "ok": false,
@@ -24109,22 +24120,22 @@
   "Expresso": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-29T14:30Z"
+   "ultimo_ok": "2026-12-29T15:00Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 199,
-   "ultimo_ok": "2026-12-29T14:30Z"
+   "ultimo_ok": "2026-12-29T15:00Z"
   },
   "Público": {
    "ok": true,
-   "n": 157,
-   "ultimo_ok": "2026-12-29T14:30Z"
+   "n": 158,
+   "ultimo_ok": "2026-12-29T15:00Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 104,
-   "ultimo_ok": "2026-12-29T14:30Z"
+   "ultimo_ok": "2026-12-29T15:00Z"
   }
  }
 }
