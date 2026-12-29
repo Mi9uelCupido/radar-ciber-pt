@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T22:28Z",
+ "generated": "2026-12-29T22:30Z",
  "events": [
   {
    "date": "2026-12-29",
@@ -3039,6 +3039,17 @@
    "title": "Ciberataque ao Ministério da Justiça deixa guardas prisionais em alerta por eventual fuga de dados",
    "source": "SAPO",
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQNU0wZmlCdmV2cFA1c3hZYl9GbkJRVl8zLVBYbWNnT0puM3ROaElUcWVFUV9YeXNHSEhFRlk5cTBaNU02U2NJdjBfUHRLcE1LLWlaU25EZVA3QkpvZ3FxbklsWERMMW5DMllYUDFGbm5hQ3BKSFVFN1FtV0pHc3N3NFhmRXFUbHJ2V0NaampQeV9QcDRkSTBWRUtyLUdKdWNqaXlKOHQ2SlFZX1NMTlFGVEdaZlF0REFDWXlHQzJ1TUZOZTZud3dtcjNTa25DamNGZE9IMTcxQTEydHgxTXpv?oc=5",
+   "tp": "incidente",
+   "ent": "Ministério da Justiça",
+   "g": "75744b69",
+   "gd": "2026-12-07"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "noticia",
+   "title": "Bastonário dos Advogados alerta: “O importante é perceber” se existe fuga de dados dentro do Ministério da Justiça",
+   "source": "SIC Notícias",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQc21faklxd2ppUVZKWW9JQzAyS2xzTzl3RHlCT2l0ak5vV3hGNGtTc0JnbTViUzRIMDZ3X2E4VGN0eTY1NG5NeElxNFBjcjI4TnR5SV80ZUotZW42aTdTTXpBY1dhMExoUFlfNG5DcEJnZG0xX25KZm1HMFc1bHd6VFRyRkhVcG9CdkxTWS1TV0k3MUFPaVJNS29WTGllZmY0SXFDVVN3LTFpTWUzbjJGczdhYWltLUJUSzVoQlB0dk13SmpOZ1UyRDhqc1ZzeDlJcU8wZFVaTDVTcmF0YXJjenVUWndCQktDLU9QZ091cFo3Mk5sbU1mTQ?oc=5",
    "tp": "incidente",
    "ent": "Ministério da Justiça",
    "g": "75744b69",
@@ -24170,52 +24181,52 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-29T22:28Z"
+   "ultimo_ok": "2026-12-29T22:30Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-29T22:28Z"
+   "ultimo_ok": "2026-12-29T22:30Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-29T22:28Z"
+   "ultimo_ok": "2026-12-29T22:30Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-29T22:28Z"
+   "ultimo_ok": "2026-12-29T22:30Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-29T22:28Z"
+   "ultimo_ok": "2026-12-29T22:30Z"
   },
   "Jornal de Negócios": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-29T22:28Z"
+   "ultimo_ok": "2026-12-29T22:30Z"
   },
   "SÁBADO": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-29T22:28Z"
+   "ultimo_ok": "2026-12-29T22:30Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-29T22:28Z"
+   "ultimo_ok": "2026-12-29T22:30Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-29T22:28Z"
+   "ultimo_ok": "2026-12-29T22:30Z"
   },
   "Diário de Notícias": {
    "ok": true,
-   "n": 163,
-   "ultimo_ok": "2026-12-29T22:28Z"
+   "n": 164,
+   "ultimo_ok": "2026-12-29T22:30Z"
   },
   "Jornal de Notícias": {
    "ok": false,
@@ -24230,22 +24241,22 @@
   "Expresso": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-29T22:28Z"
+   "ultimo_ok": "2026-12-29T22:30Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-29T22:28Z"
+   "ultimo_ok": "2026-12-29T22:30Z"
   },
   "Público": {
    "ok": true,
    "n": 161,
-   "ultimo_ok": "2026-12-29T22:28Z"
+   "ultimo_ok": "2026-12-29T22:30Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 104,
-   "ultimo_ok": "2026-12-29T22:28Z"
+   "ultimo_ok": "2026-12-29T22:30Z"
   }
  }
 }
