@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T17:00Z",
+ "generated": "2026-12-29T17:30Z",
  "events": [
   {
    "date": "2026-12-29",
@@ -2951,6 +2951,17 @@
    "title": "EPAL alvo de ciberataque sem impacto no abastecimento de água",
    "source": "Público",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeTdkQzZaWDRvWGpiT1oxWjFndDVzVXdMSXR1V25WSC13M3BQMlNCamZRcENOYjJ6SHlXSEJZWEpQdEFWSFZPMU8tU0M2dW1QOTRfX1hQdnVPV2pSSU9GbmJfbG5WQWU2dW55V1ZHNlpRbjFLVmZjWV9ja2wtOTRmVUJYQVhXUkV3R3FNUE01empWX3F2Qk8zNlVIUzRHNzY1cVZ1Ymc0d2QybVQy?oc=5",
+   "tp": "incidente",
+   "ent": "EPAL",
+   "g": "c8b94fdf",
+   "gd": "2026-12-08"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "noticia",
+   "title": "EPAL alvo de ciberataque mas \"sem impacto no abastecimento de água\"",
+   "source": "CNN Portugal",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZ2VKMjdCaDl0Q1FOSHFBSldMV2J2eXN0cEd3MW5PNkJ0UXRNQlJEcC1NQjRiYUVuZC1xbzBYZXNtZE9ma2w0ekkwTmt2cGo0ckdicWRqdDl0WnVBdWhDZXBOZy12cWE0RlBRcUdEd2llSE0ycUF5SVhJRlRZQXlRa1hjeV84Y2pLRDZCbjFWNEREUWtrdWlPUTlwTmhYSlU0TDJpeWhGNVlzcmQ1cU5PcXN4cldTc0k4VlM1c1pzbmt3T3BGOWZYeTFEZFYzcHdGZE9F?oc=5",
    "tp": "incidente",
    "ent": "EPAL",
    "g": "c8b94fdf",
@@ -24007,6 +24018,12 @@
    "url": "https://observador.pt/2026/12/29/anac-sem-incidentes-de-ciberseguranca-reportados-em-2026-mas-aponta-ia-como-desafio-para-2027/"
   },
   {
+   "date": "2026-12-29",
+   "title": "Ciberataque. A Caixa passou no teste da comunicação?",
+   "source": "ECO",
+   "url": "https://eco.sapo.pt/2026/12/29/ciberataque-a-caixa-passou-no-teste-da-comunicacao/"
+  },
+  {
    "date": "2026-12-28",
    "title": "Governo belga da região francófona afectado por grave incidente de cibersegurança",
    "source": "Público",
@@ -24071,52 +24088,52 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-29T17:00Z"
+   "ultimo_ok": "2026-12-29T17:30Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-29T17:00Z"
+   "ultimo_ok": "2026-12-29T17:30Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-29T17:00Z"
+   "ultimo_ok": "2026-12-29T17:30Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-29T17:00Z"
+   "ultimo_ok": "2026-12-29T17:30Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-29T17:00Z"
+   "ultimo_ok": "2026-12-29T17:30Z"
   },
   "Jornal de Negócios": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-29T17:00Z"
+   "ultimo_ok": "2026-12-29T17:30Z"
   },
   "SÁBADO": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-29T17:00Z"
+   "ultimo_ok": "2026-12-29T17:30Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-29T17:00Z"
+   "ultimo_ok": "2026-12-29T17:30Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-29T17:00Z"
+   "ultimo_ok": "2026-12-29T17:30Z"
   },
   "Diário de Notícias": {
    "ok": true,
-   "n": 152,
-   "ultimo_ok": "2026-12-29T17:00Z"
+   "n": 154,
+   "ultimo_ok": "2026-12-29T17:30Z"
   },
   "Jornal de Notícias": {
    "ok": false,
@@ -24131,22 +24148,22 @@
   "Expresso": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-29T17:00Z"
+   "ultimo_ok": "2026-12-29T17:30Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 199,
-   "ultimo_ok": "2026-12-29T17:00Z"
+   "ultimo_ok": "2026-12-29T17:30Z"
   },
   "Público": {
    "ok": true,
-   "n": 157,
-   "ultimo_ok": "2026-12-29T17:00Z"
+   "n": 160,
+   "ultimo_ok": "2026-12-29T17:30Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 104,
-   "ultimo_ok": "2026-12-29T17:00Z"
+   "ultimo_ok": "2026-12-29T17:30Z"
   }
  }
 }
