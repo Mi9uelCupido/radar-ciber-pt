@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T08:03Z",
+ "generated": "2026-12-29T08:30Z",
  "events": [
   {
    "date": "2026-12-29",
@@ -9,6 +9,17 @@
    "url": "https://www.ransomware.live/",
    "rid": "acd094d532e59f55",
    "g": "7280df2c",
+   "gd": "2026-12-29"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "noticia",
+   "title": "PJ alerta que suspender sites não resolve ciberataques ao Estado",
+   "source": "CNN Portugal",
+   "url": "https://cnnportugal.iol.pt/ciberataques/policia-judiciaria/pj-alerta-que-suspender-sites-nao-resolve-ciberataques-ao-estado/20271229/6b336df70cf26fcef58b9fb8",
+   "tp": "contexto",
+   "ent": "",
+   "g": "2ae2d3d7",
    "gd": "2026-12-29"
   },
   {
@@ -23994,82 +24005,82 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-29T08:03Z"
+   "ultimo_ok": "2026-12-29T08:30Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-29T08:03Z"
+   "ultimo_ok": "2026-12-29T08:30Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-29T08:03Z"
+   "ultimo_ok": "2026-12-29T08:30Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-29T08:03Z"
+   "ultimo_ok": "2026-12-29T08:30Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-29T08:03Z"
+   "ultimo_ok": "2026-12-29T08:30Z"
   },
   "Jornal de Negócios": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-29T08:03Z"
+   "ultimo_ok": "2026-12-29T08:30Z"
   },
   "SÁBADO": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-29T08:03Z"
+   "ultimo_ok": "2026-12-29T08:30Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-29T08:03Z"
+   "ultimo_ok": "2026-12-29T08:30Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-29T08:03Z"
+   "ultimo_ok": "2026-12-29T08:30Z"
   },
   "Diário de Notícias": {
    "ok": true,
-   "n": 127,
-   "ultimo_ok": "2026-12-29T08:03Z"
+   "n": 130,
+   "ultimo_ok": "2026-12-29T08:30Z"
   },
   "Jornal de Notícias": {
-   "ok": true,
-   "n": 211,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2026-12-29T08:03Z"
   },
   "TSF": {
-   "ok": true,
-   "n": 103,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2026-12-29T08:03Z"
   },
   "Expresso": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-29T08:03Z"
+   "ultimo_ok": "2026-12-29T08:30Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 199,
-   "ultimo_ok": "2026-12-29T08:03Z"
+   "ultimo_ok": "2026-12-29T08:30Z"
   },
   "Público": {
    "ok": true,
    "n": 136,
-   "ultimo_ok": "2026-12-29T08:03Z"
+   "ultimo_ok": "2026-12-29T08:30Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 104,
-   "ultimo_ok": "2026-12-29T08:03Z"
+   "ultimo_ok": "2026-12-29T08:30Z"
   }
  }
 }
