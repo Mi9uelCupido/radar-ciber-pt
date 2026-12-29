@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T19:00Z",
+ "generated": "2026-12-29T19:30Z",
  "events": [
   {
    "date": "2026-12-29",
@@ -20,6 +20,17 @@
    "tp": "contexto",
    "ent": "",
    "g": "74c46d92",
+   "gd": "2026-12-29"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "noticia",
+   "title": "PJ regista recorde de ciberataques em dezembro de 2026",
+   "source": "Observador",
+   "url": "https://observador.pt/2026/12/29/cerca-de-um-em-cada-tres-inqueritos-relacionados-com-cibercrime-foram-abertos-em-dezembro/",
+   "tp": "contexto",
+   "ent": "",
+   "g": "2f301d28",
    "gd": "2026-12-29"
   },
   {
@@ -954,6 +965,17 @@
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQclNhT3NoendJNTVfbHhIZWQwV1dhN1hZOEZNOFhtclRmZ1BfUWU3dUl6bGEyT1U1ei1GTHByYTNnN2pveDB0SndreXpVamZfUU9RTHR5Yk5DOVd4Wlh0dm5qREI3VWdULUZBRGs2OW9qUHlLSGpHV2FoZVZqQTJwb1B0N3RHR2tLc1RvVmpMbjFicXJoVWlCVXltOENveWNkbElQbXNhOC03VVhUNW9oY0pyemNTLXFU?oc=5",
    "tp": "incidente",
    "ent": "Segurança Social",
+   "g": "dbcce2fc",
+   "gd": "2026-12-20"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "noticia",
+   "title": "Prazo para pagamentos ao fisco alargado até 24 de dezembro após ataque informático à CGD",
+   "source": "CNN Portugal",
+   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPTERhYkktai1tUXJ6Z2piSFpzSDFETFp1ZmN2VDI1Q2RSTlVOam43bWV4T0JSLW5fYlcxYUhKRVpLaFBDZldYamR6dXZ6TkZKX25uN2lEd240UVZkQks4ZHFFdGdYTlpSaVlKZUlkTnNiVURuSjQ2Q002TFlhWVFTXzgySzB3aGZKRFZnUlk2NTdwNGxUbWdaWTVwWVVfUFJjVmp2M0UwUlBkUms4bGROY3pZMHZ1aFNNN0Y4WnlWLTNSVXV5amNOb09YaHdiemhHM1pBZ29GR2RjWjJrcmRGX2s4MG5zeWdpem5felJ1TEhQcVlxaTdVVXh2ZGFUSU9JQUJKNllBckU1NGtEV0xRcUNNd0lDcFN4NTQzbVhBcEk?oc=5",
+   "tp": "incidente",
+   "ent": "CGD",
    "g": "dbcce2fc",
    "gd": "2026-12-20"
   },
@@ -24054,6 +24076,12 @@
    "url": "https://sicnoticias.pt/tecnologia/2026-12-29-google-confirma-roubo-de-codigo-de-dois-modelos-de-ia-gemini-em-ciberataque-5fae7ed6"
   },
   {
+   "date": "2026-12-29",
+   "title": "Google sofreu ciberataque entre 24 e 25 de dezembro",
+   "source": "ECO",
+   "url": "https://eco.sapo.pt/2026/12/29/google-sofreu-ciberataque-entre-24-e-25-de-dezembro/"
+  },
+  {
    "date": "2026-12-28",
    "title": "Governo belga da região francófona afectado por grave incidente de cibersegurança",
    "source": "Público",
@@ -24118,52 +24146,52 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-29T19:00Z"
+   "ultimo_ok": "2026-12-29T19:30Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-29T19:00Z"
+   "ultimo_ok": "2026-12-29T19:30Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-29T19:00Z"
+   "ultimo_ok": "2026-12-29T19:30Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-29T19:00Z"
+   "ultimo_ok": "2026-12-29T19:30Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-29T19:00Z"
+   "ultimo_ok": "2026-12-29T19:30Z"
   },
   "Jornal de Negócios": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-29T19:00Z"
+   "ultimo_ok": "2026-12-29T19:30Z"
   },
   "SÁBADO": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-29T19:00Z"
+   "ultimo_ok": "2026-12-29T19:30Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-29T19:00Z"
+   "ultimo_ok": "2026-12-29T19:30Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-29T19:00Z"
+   "ultimo_ok": "2026-12-29T19:30Z"
   },
   "Diário de Notícias": {
    "ok": true,
-   "n": 158,
-   "ultimo_ok": "2026-12-29T19:00Z"
+   "n": 157,
+   "ultimo_ok": "2026-12-29T19:30Z"
   },
   "Jornal de Notícias": {
    "ok": false,
@@ -24178,22 +24206,22 @@
   "Expresso": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-29T19:00Z"
+   "ultimo_ok": "2026-12-29T19:30Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 199,
-   "ultimo_ok": "2026-12-29T19:00Z"
+   "ultimo_ok": "2026-12-29T19:30Z"
   },
   "Público": {
    "ok": true,
-   "n": 162,
-   "ultimo_ok": "2026-12-29T19:00Z"
+   "n": 160,
+   "ultimo_ok": "2026-12-29T19:30Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 104,
-   "ultimo_ok": "2026-12-29T19:00Z"
+   "ultimo_ok": "2026-12-29T19:30Z"
   }
  }
 }
