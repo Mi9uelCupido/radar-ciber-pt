@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T05:30Z",
+ "generated": "2026-12-29T06:00Z",
  "events": [
   {
    "date": "2026-12-28",
@@ -2142,6 +2142,17 @@
    "url": "https://www.ransomware.live/",
    "rid": "2368021d6043fd34",
    "g": "585397d8",
+   "gd": "2026-12-16"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "noticia",
+   "title": "Universidade da Madeira sofre ciberataque com fuga de dados e limita plataformas",
+   "source": "TugaTech",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY3c5QW9rMHhUX3JsVnhFX3RoQzM4c3ZBQjgzTDVRVTJtb0E2Y21xQnNuamc3d0psTmh5eGJOc3NXQW50UUpPZHJ5WFdjdUdfaHExZ2llZFp6bEluNlR1cGpQU3dWc0tkbWUzVXBHSGhhMmFsR3BHVkdoMF9xRlF2azZVYUJGY0hZaFV3OUVWWmFoemwxSklpQjRiUWNIYzRTMWo3MGstaUxCUE0yQ0NiMA?oc=5",
+   "tp": "incidente",
+   "ent": "Universidade Madeira",
+   "g": "70ec2a75",
    "gd": "2026-12-16"
   },
   {
@@ -23967,52 +23978,52 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-29T05:30Z"
+   "ultimo_ok": "2026-12-29T06:00Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-29T05:30Z"
+   "ultimo_ok": "2026-12-29T06:00Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-29T05:30Z"
+   "ultimo_ok": "2026-12-29T06:00Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-29T05:30Z"
+   "ultimo_ok": "2026-12-29T06:00Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-29T05:30Z"
+   "ultimo_ok": "2026-12-29T06:00Z"
   },
   "Jornal de Negócios": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-29T05:30Z"
+   "ultimo_ok": "2026-12-29T06:00Z"
   },
   "SÁBADO": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-29T05:30Z"
+   "ultimo_ok": "2026-12-29T06:00Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-29T05:30Z"
+   "ultimo_ok": "2026-12-29T06:00Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-29T05:30Z"
+   "ultimo_ok": "2026-12-29T06:00Z"
   },
   "Diário de Notícias": {
    "ok": true,
    "n": 126,
-   "ultimo_ok": "2026-12-29T05:30Z"
+   "ultimo_ok": "2026-12-29T06:00Z"
   },
   "Jornal de Notícias": {
    "ok": false,
@@ -24027,22 +24038,22 @@
   "Expresso": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-29T05:30Z"
+   "ultimo_ok": "2026-12-29T06:00Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 199,
-   "ultimo_ok": "2026-12-29T05:30Z"
+   "ultimo_ok": "2026-12-29T06:00Z"
   },
   "Público": {
    "ok": true,
    "n": 145,
-   "ultimo_ok": "2026-12-29T05:30Z"
+   "ultimo_ok": "2026-12-29T06:00Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 103,
-   "ultimo_ok": "2026-12-29T05:30Z"
+   "ultimo_ok": "2026-12-29T06:00Z"
   }
  }
 }
