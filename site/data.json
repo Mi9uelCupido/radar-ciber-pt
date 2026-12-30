@@ -1,6 +1,28 @@
 {
- "generated": "2026-12-30T11:30Z",
+ "generated": "2026-12-30T12:00Z",
  "events": [
+  {
+   "date": "2026-12-30",
+   "kind": "noticia",
+   "title": "Sete lojas do Intermarché atingidas por ciberataque em Portugal",
+   "source": "RTP",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd2IzTlg2Yi0xazVnMFFQbGotc2hHZk92R2FyOUVxbktZRkdPbnJmd1JYQXc4MkQ3ZHJ2dlJHZDJxUGphU091SDRoWHppYjNvQm1HR1hDaUMxQ3E4ZnV0VVYxOXlpeEQ5ZVhGdW9hYTdIQWpxdUJWVU5lWFgtT1pDdTdQV3U4YXM3YUZ1WTU2bG5ZdFRIM1Vpc3RJTDJ0VE9CMzhhNVpSNkxtZ3ZO?oc=5",
+   "tp": "incidente",
+   "ent": "Intermarché",
+   "g": "9919b269",
+   "gd": "2026-12-30"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "noticia",
+   "title": "Ciberataque à CGD deixa site da Caixa Geral de Aposentações inoperacional há dez dias",
+   "source": "Público",
+   "url": "https://www.publico.pt/2026/12/30/economia/noticia/ciberataque-cgd-deixa-site-caixa-geral-aposentacoes-inoperacional-ha-dez-dias-2199785",
+   "tp": "incidente",
+   "ent": "CGD",
+   "g": "dbcce2fc",
+   "gd": "2026-12-20"
+  },
   {
    "date": "2026-12-30",
    "kind": "noticia",
@@ -24253,53 +24275,53 @@
  "fontes": {
   "Google Notícias": {
    "ok": true,
-   "n": 5,
-   "ultimo_ok": "2026-12-30T11:30Z"
+   "n": 6,
+   "ultimo_ok": "2026-12-30T12:00Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-30T11:30Z"
+   "ultimo_ok": "2026-12-30T12:00Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-30T11:30Z"
+   "ultimo_ok": "2026-12-30T12:00Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-30T11:30Z"
+   "ultimo_ok": "2026-12-30T12:00Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-30T11:30Z"
+   "ultimo_ok": "2026-12-30T12:00Z"
   },
   "Jornal de Negócios": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-30T11:30Z"
+   "ultimo_ok": "2026-12-30T12:00Z"
   },
   "SÁBADO": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-30T11:30Z"
+   "ultimo_ok": "2026-12-30T12:00Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-30T11:30Z"
+   "ultimo_ok": "2026-12-30T12:00Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-30T11:30Z"
+   "ultimo_ok": "2026-12-30T12:00Z"
   },
   "Diário de Notícias": {
    "ok": true,
-   "n": 174,
-   "ultimo_ok": "2026-12-30T11:30Z"
+   "n": 178,
+   "ultimo_ok": "2026-12-30T12:00Z"
   },
   "Jornal de Notícias": {
    "ok": false,
@@ -24314,22 +24336,22 @@
   "Expresso": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-30T11:30Z"
+   "ultimo_ok": "2026-12-30T12:00Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-30T11:30Z"
+   "ultimo_ok": "2026-12-30T12:00Z"
   },
   "Público": {
    "ok": true,
-   "n": 164,
-   "ultimo_ok": "2026-12-30T11:30Z"
+   "n": 171,
+   "ultimo_ok": "2026-12-30T12:00Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 104,
-   "ultimo_ok": "2026-12-30T11:30Z"
+   "ultimo_ok": "2026-12-30T12:00Z"
   }
  }
 }
