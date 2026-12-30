@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T21:31Z",
+ "generated": "2026-12-30T22:00Z",
  "events": [
   {
    "date": "2026-12-30",
@@ -24376,83 +24376,83 @@
  "fontes": {
   "Google Notícias": {
    "ok": true,
-   "n": 6,
-   "ultimo_ok": "2026-12-30T21:31Z"
+   "n": 5,
+   "ultimo_ok": "2026-12-30T22:00Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-30T21:31Z"
+   "ultimo_ok": "2026-12-30T22:00Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-30T21:31Z"
+   "ultimo_ok": "2026-12-30T22:00Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-30T21:31Z"
+   "ultimo_ok": "2026-12-30T22:00Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-30T21:31Z"
+   "ultimo_ok": "2026-12-30T22:00Z"
   },
   "Jornal de Negócios": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": "2026-12-30T21:00Z"
+   "ok": true,
+   "n": 20,
+   "ultimo_ok": "2026-12-30T22:00Z"
   },
   "SÁBADO": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": "2026-12-30T21:00Z"
+   "ok": true,
+   "n": 20,
+   "ultimo_ok": "2026-12-30T22:00Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-30T21:31Z"
+   "ultimo_ok": "2026-12-30T22:00Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-30T21:31Z"
+   "ultimo_ok": "2026-12-30T22:00Z"
   },
   "Diário de Notícias": {
    "ok": true,
-   "n": 183,
-   "ultimo_ok": "2026-12-30T21:31Z"
+   "n": 184,
+   "ultimo_ok": "2026-12-30T22:00Z"
   },
   "Jornal de Notícias": {
-   "ok": true,
-   "n": 247,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2026-12-30T21:31Z"
   },
   "TSF": {
-   "ok": true,
-   "n": 102,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2026-12-30T21:31Z"
   },
   "Expresso": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-30T21:31Z"
+   "ultimo_ok": "2026-12-30T22:00Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-30T21:31Z"
+   "ultimo_ok": "2026-12-30T22:00Z"
   },
   "Público": {
    "ok": true,
    "n": 184,
-   "ultimo_ok": "2026-12-30T21:31Z"
+   "ultimo_ok": "2026-12-30T22:00Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 104,
-   "ultimo_ok": "2026-12-30T21:31Z"
+   "ultimo_ok": "2026-12-30T22:00Z"
   }
  }
 }
