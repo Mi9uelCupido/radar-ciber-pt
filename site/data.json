@@ -1,6 +1,17 @@
 {
- "generated": "2026-12-30T10:30Z",
+ "generated": "2026-12-30T11:01Z",
  "events": [
+  {
+   "date": "2026-12-30",
+   "kind": "noticia",
+   "title": "CGD lamenta incómodos causados pelo ciberataque e assegura que prioridade foi \"proteger\" os clientes",
+   "source": "TSF",
+   "url": "https://www.tsf.pt/economia/artigo/cgd-lamenta-incomodos-causados-pelo-ciberataque-e-assegura-que-prioridade-foi-proteger-os-clientes/18164011",
+   "tp": "incidente",
+   "ent": "CGD",
+   "g": "dbcce2fc",
+   "gd": "2026-12-20"
+  },
   {
    "date": "2026-12-30",
    "kind": "noticia",
@@ -24231,83 +24242,83 @@
  "fontes": {
   "Google Notícias": {
    "ok": true,
-   "n": 6,
-   "ultimo_ok": "2026-12-30T10:30Z"
+   "n": 5,
+   "ultimo_ok": "2026-12-30T11:01Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-30T10:30Z"
+   "ultimo_ok": "2026-12-30T11:01Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-30T10:30Z"
+   "ultimo_ok": "2026-12-30T11:01Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-30T10:30Z"
+   "ultimo_ok": "2026-12-30T11:01Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-30T10:30Z"
+   "ultimo_ok": "2026-12-30T11:01Z"
   },
   "Jornal de Negócios": {
-   "ok": true,
-   "n": 20,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2026-12-30T10:30Z"
   },
   "SÁBADO": {
-   "ok": true,
-   "n": 20,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2026-12-30T10:30Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-30T10:30Z"
+   "ultimo_ok": "2026-12-30T11:01Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-30T10:30Z"
+   "ultimo_ok": "2026-12-30T11:01Z"
   },
   "Diário de Notícias": {
    "ok": true,
-   "n": 171,
-   "ultimo_ok": "2026-12-30T10:30Z"
+   "n": 172,
+   "ultimo_ok": "2026-12-30T11:01Z"
   },
   "Jornal de Notícias": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": "2026-12-30T10:01Z"
+   "ok": true,
+   "n": 240,
+   "ultimo_ok": "2026-12-30T11:01Z"
   },
   "TSF": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": "2026-12-30T10:01Z"
+   "ok": true,
+   "n": 112,
+   "ultimo_ok": "2026-12-30T11:01Z"
   },
   "Expresso": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-30T10:30Z"
+   "ultimo_ok": "2026-12-30T11:01Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-30T10:30Z"
+   "ultimo_ok": "2026-12-30T11:01Z"
   },
   "Público": {
    "ok": true,
    "n": 163,
-   "ultimo_ok": "2026-12-30T10:30Z"
+   "ultimo_ok": "2026-12-30T11:01Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 104,
-   "ultimo_ok": "2026-12-30T10:30Z"
+   "ultimo_ok": "2026-12-30T11:01Z"
   }
  }
 }
