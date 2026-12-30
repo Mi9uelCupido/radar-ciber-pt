@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T12:00Z",
+ "generated": "2026-12-30T12:30Z",
  "events": [
   {
    "date": "2026-12-30",
@@ -5633,6 +5633,17 @@
    "tp": "alerta",
    "ent": "",
    "g": "37e8d109",
+   "gd": "2026-03-11"
+  },
+  {
+   "date": "2026-03-11",
+   "kind": "noticia",
+   "title": "Irão anunciou ciberataques contra vários países europeus e Portugal está na lista?",
+   "source": "SIC Notícias",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTVl3TW1qSUdiMlM0SnlmZzlzRDlHYVdPX1VvODlfTm9ULUlfU19MNWdWTGctaGp4aS0yVUtiY01ldUhOOE0yZUh6SnJUN0NaQ29DS2hjMkxReDd6azJ5TFp4M0VlMlh6b2dsYkw5RGVfblBtcDByU2tUYTR6Z0NuWUE5ei03M0lDRC1ZZ1d0cUt6SFlUbVc1SndKM0hpSTRKbzFEUnNXT0ZhLXBYZ3J6TTBsRUM3VXNWX3A1TnU0TXRoSFZidDBRN204VFJCNVlMWEtV?oc=5",
+   "tp": "contexto",
+   "ent": "",
+   "g": "339be917",
    "gd": "2026-03-11"
   },
   {
@@ -24276,52 +24287,52 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-30T12:00Z"
+   "ultimo_ok": "2026-12-30T12:30Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-30T12:00Z"
+   "ultimo_ok": "2026-12-30T12:30Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-30T12:00Z"
+   "ultimo_ok": "2026-12-30T12:30Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-30T12:00Z"
+   "ultimo_ok": "2026-12-30T12:30Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-30T12:00Z"
+   "ultimo_ok": "2026-12-30T12:30Z"
   },
   "Jornal de Negócios": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-30T12:00Z"
+   "ultimo_ok": "2026-12-30T12:30Z"
   },
   "SÁBADO": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-30T12:00Z"
+   "ultimo_ok": "2026-12-30T12:30Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-30T12:00Z"
+   "ultimo_ok": "2026-12-30T12:30Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-30T12:00Z"
+   "ultimo_ok": "2026-12-30T12:30Z"
   },
   "Diário de Notícias": {
    "ok": true,
-   "n": 178,
-   "ultimo_ok": "2026-12-30T12:00Z"
+   "n": 176,
+   "ultimo_ok": "2026-12-30T12:30Z"
   },
   "Jornal de Notícias": {
    "ok": false,
@@ -24336,22 +24347,22 @@
   "Expresso": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-30T12:00Z"
+   "ultimo_ok": "2026-12-30T12:30Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-30T12:00Z"
+   "ultimo_ok": "2026-12-30T12:30Z"
   },
   "Público": {
    "ok": true,
-   "n": 171,
-   "ultimo_ok": "2026-12-30T12:00Z"
+   "n": 172,
+   "ultimo_ok": "2026-12-30T12:30Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 104,
-   "ultimo_ok": "2026-12-30T12:00Z"
+   "ultimo_ok": "2026-12-30T12:30Z"
   }
  }
 }
