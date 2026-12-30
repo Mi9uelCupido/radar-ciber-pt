@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T18:31Z",
+ "generated": "2026-12-30T19:00Z",
  "events": [
   {
    "date": "2026-12-30",
@@ -10,6 +10,17 @@
    "tp": "contexto",
    "ent": "",
    "g": "c2a44028",
+   "gd": "2026-12-30"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "noticia",
+   "title": "Só este ano Portugal foi alvo de 74 ciberataques: autarquias lideram lista dos setores mais afetados",
+   "source": "SÁBADO",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa2YxbGd6MGdPeDJnVkI2d3dLWXVPRHVlVWFDOW5TRjdpem9mUnpRSF83UmpQaG1qelpEd2JKR01sMV9icXpuMDgtMGNMbUxuVDcwZDJqT01IZTd5VUE0U0pyRVlSYTAxNklBOG5fVTN4dnRZWk9OQTFUYnM4NHFocm9BNjBOZHdfUjZGM1JHdFhRb0VPMlBWZ05OOER4aXVTeGN1R19JdXZrYVllaGVGWlVkaXYzN0JxejJBMC1raWVxVlplY3pQeFdkdDFVWmk3bDF3dNIBzwFBVV95cUxOUE5vS0kteUVCT1pjd01nQnl3dXdSMk9PellvZnNvb3BxSHk5YXk1Nl93TGFJZGxxNHFucWRDRWk0ZnhZM0EtRVBoVVRidk12UnZwdHdTWFhEdkZKU192Rm9oTW5BWjh6YmJ1aVduXzhjQ21hMF9zVWNacE1UUEpOclBIZVNURnJMZUpEQnAtWVF6Q0xVLURlcUMxMVpKc0xaUnhoSzIySE1JMU1fdFlCcWlHbGlMVTFGQUJ4OEJoTlBNaHFKeXdWdnQyTjhBSmM?oc=5",
+   "tp": "contexto",
+   "ent": "",
+   "g": "0f3c9698",
    "gd": "2026-12-30"
   },
   {
@@ -24349,82 +24360,82 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-30T18:31Z"
+   "ultimo_ok": "2026-12-30T19:00Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-30T18:31Z"
+   "ultimo_ok": "2026-12-30T19:00Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-30T18:31Z"
+   "ultimo_ok": "2026-12-30T19:00Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-30T18:31Z"
+   "ultimo_ok": "2026-12-30T19:00Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-30T18:31Z"
+   "ultimo_ok": "2026-12-30T19:00Z"
   },
   "Jornal de Negócios": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": "2026-12-30T18:00Z"
+   "ok": true,
+   "n": 20,
+   "ultimo_ok": "2026-12-30T19:00Z"
   },
   "SÁBADO": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": "2026-12-30T18:00Z"
+   "ok": true,
+   "n": 20,
+   "ultimo_ok": "2026-12-30T19:00Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-30T18:31Z"
+   "ultimo_ok": "2026-12-30T19:00Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-30T18:31Z"
+   "ultimo_ok": "2026-12-30T19:00Z"
   },
   "Diário de Notícias": {
    "ok": true,
-   "n": 181,
-   "ultimo_ok": "2026-12-30T18:31Z"
+   "n": 185,
+   "ultimo_ok": "2026-12-30T19:00Z"
   },
   "Jornal de Notícias": {
-   "ok": true,
-   "n": 246,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2026-12-30T18:31Z"
   },
   "TSF": {
-   "ok": true,
-   "n": 104,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2026-12-30T18:31Z"
   },
   "Expresso": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-30T18:31Z"
+   "ultimo_ok": "2026-12-30T19:00Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-30T18:31Z"
+   "ultimo_ok": "2026-12-30T19:00Z"
   },
   "Público": {
    "ok": true,
    "n": 182,
-   "ultimo_ok": "2026-12-30T18:31Z"
+   "ultimo_ok": "2026-12-30T19:00Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 104,
-   "ultimo_ok": "2026-12-30T18:31Z"
+   "ultimo_ok": "2026-12-30T19:00Z"
   }
  }
 }
