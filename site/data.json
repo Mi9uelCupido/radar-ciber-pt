@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T11:01Z",
+ "generated": "2026-12-30T11:30Z",
  "events": [
   {
    "date": "2026-12-30",
@@ -142,6 +142,17 @@
    "ent": "",
    "g": "485c0366",
    "gd": "2026-12-28"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "noticia",
+   "title": "Credibom confirma que ciberataque a prestador externo expôs informação de clientes",
+   "source": "RTP",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPR0lCa0RuSnJwVFdkSDlRTGwyeHFLWTZKRndzeGxRUnplckJ4NnVRTk1NU083bDJHdTg4emlnX2dZYjJ5UGdiZ2pwSDNvVnltT2ZTc1luSnQyNkVtMUJGZnhoeFpES3pySzZGSGxsRk5DQXhnLUdQdU4zMVZYT3ZjV2NnaFdIRFpTN1puZFJqaUxhZm1RRGZrSS0wdkRLaUNTb0d0a2phOV92Sy1odTZ5aGRteGdqaGE3T01jQVlOS2paV3V6MDFV?oc=5",
+   "tp": "incidente",
+   "ent": "",
+   "g": "78652ee5",
+   "gd": "2026-12-23"
   },
   {
    "date": "2026-12-28",
@@ -24243,82 +24254,82 @@
   "Google Notícias": {
    "ok": true,
    "n": 5,
-   "ultimo_ok": "2026-12-30T11:01Z"
+   "ultimo_ok": "2026-12-30T11:30Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-30T11:01Z"
+   "ultimo_ok": "2026-12-30T11:30Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-30T11:01Z"
+   "ultimo_ok": "2026-12-30T11:30Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-30T11:01Z"
+   "ultimo_ok": "2026-12-30T11:30Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-30T11:01Z"
+   "ultimo_ok": "2026-12-30T11:30Z"
   },
   "Jornal de Negócios": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": "2026-12-30T10:30Z"
+   "ok": true,
+   "n": 20,
+   "ultimo_ok": "2026-12-30T11:30Z"
   },
   "SÁBADO": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": "2026-12-30T10:30Z"
+   "ok": true,
+   "n": 20,
+   "ultimo_ok": "2026-12-30T11:30Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-30T11:01Z"
+   "ultimo_ok": "2026-12-30T11:30Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-30T11:01Z"
+   "ultimo_ok": "2026-12-30T11:30Z"
   },
   "Diário de Notícias": {
    "ok": true,
-   "n": 172,
-   "ultimo_ok": "2026-12-30T11:01Z"
+   "n": 174,
+   "ultimo_ok": "2026-12-30T11:30Z"
   },
   "Jornal de Notícias": {
-   "ok": true,
-   "n": 240,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2026-12-30T11:01Z"
   },
   "TSF": {
-   "ok": true,
-   "n": 112,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2026-12-30T11:01Z"
   },
   "Expresso": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-30T11:01Z"
+   "ultimo_ok": "2026-12-30T11:30Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-30T11:01Z"
+   "ultimo_ok": "2026-12-30T11:30Z"
   },
   "Público": {
    "ok": true,
-   "n": 163,
-   "ultimo_ok": "2026-12-30T11:01Z"
+   "n": 164,
+   "ultimo_ok": "2026-12-30T11:30Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 104,
-   "ultimo_ok": "2026-12-30T11:01Z"
+   "ultimo_ok": "2026-12-30T11:30Z"
   }
  }
 }
