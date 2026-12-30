@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T20:01Z",
+ "generated": "2026-12-30T20:30Z",
  "events": [
   {
    "date": "2026-12-30",
@@ -11,6 +11,17 @@
    "ent": "",
    "g": "c2a44028",
    "gd": "2026-12-30"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "noticia",
+   "title": "Uma semana depois do ciberataque, CGD escreve aos clientes: \"Comunicámos através dos meios ao nosso alcance\"",
+   "source": "SIC Notícias",
+   "url": "https://sicnoticias.pt/pais/2026-12-30-uma-semana-depois-do-ciberataque-cgd-escreve-aos-clientes-comunicamos-atraves-dos-meios-ao-nosso-alcance-9466e13e",
+   "tp": "incidente",
+   "ent": "CGD",
+   "g": "dbcce2fc",
+   "gd": "2026-12-20"
   },
   {
    "date": "2026-12-30",
@@ -24365,83 +24376,83 @@
  "fontes": {
   "Google Notícias": {
    "ok": true,
-   "n": 5,
-   "ultimo_ok": "2026-12-30T20:01Z"
+   "n": 6,
+   "ultimo_ok": "2026-12-30T20:30Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-30T20:01Z"
+   "ultimo_ok": "2026-12-30T20:30Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-30T20:01Z"
+   "ultimo_ok": "2026-12-30T20:30Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-30T20:01Z"
+   "ultimo_ok": "2026-12-30T20:30Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-30T20:01Z"
+   "ultimo_ok": "2026-12-30T20:30Z"
   },
   "Jornal de Negócios": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": "2026-12-30T19:30Z"
+   "ok": true,
+   "n": 20,
+   "ultimo_ok": "2026-12-30T20:30Z"
   },
   "SÁBADO": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": "2026-12-30T19:30Z"
+   "ok": true,
+   "n": 20,
+   "ultimo_ok": "2026-12-30T20:30Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-30T20:01Z"
+   "ultimo_ok": "2026-12-30T20:30Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-30T20:01Z"
+   "ultimo_ok": "2026-12-30T20:30Z"
   },
   "Diário de Notícias": {
    "ok": true,
    "n": 186,
-   "ultimo_ok": "2026-12-30T20:01Z"
+   "ultimo_ok": "2026-12-30T20:30Z"
   },
   "Jornal de Notícias": {
-   "ok": true,
-   "n": 243,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2026-12-30T20:01Z"
   },
   "TSF": {
-   "ok": true,
-   "n": 99,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2026-12-30T20:01Z"
   },
   "Expresso": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-30T20:01Z"
+   "ultimo_ok": "2026-12-30T20:30Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-30T20:01Z"
+   "ultimo_ok": "2026-12-30T20:30Z"
   },
   "Público": {
    "ok": true,
-   "n": 184,
-   "ultimo_ok": "2026-12-30T20:01Z"
+   "n": 182,
+   "ultimo_ok": "2026-12-30T20:30Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 104,
-   "ultimo_ok": "2026-12-30T20:01Z"
+   "ultimo_ok": "2026-12-30T20:30Z"
   }
  }
 }
