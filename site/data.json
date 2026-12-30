@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T17:00Z",
+ "generated": "2026-12-30T17:30Z",
  "events": [
   {
    "date": "2026-12-30",
@@ -24207,6 +24207,12 @@
    "url": "https://www.publico.pt/2026/12/30/economia/opiniao/ninguem-preparado-ciberataque-banco-2199834"
   },
   {
+   "date": "2026-12-30",
+   "title": "Tecnológicas devem assumir culpa dos ciberataques, diz CPPME",
+   "source": "ECO",
+   "url": "https://eco.sapo.pt/2026/12/30/micro-e-pme-pedem-responsabilizacao-de-tecnologicas-e-operadoras-nos-ciberataques/"
+  },
+  {
    "date": "2026-12-29",
    "title": "Aviação. Sem ciberataques em 2026, mas há alertas para o ano",
    "source": "Observador",
@@ -24343,52 +24349,52 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-30T17:00Z"
+   "ultimo_ok": "2026-12-30T17:30Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-30T17:00Z"
+   "ultimo_ok": "2026-12-30T17:30Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-30T17:00Z"
+   "ultimo_ok": "2026-12-30T17:30Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-30T17:00Z"
+   "ultimo_ok": "2026-12-30T17:30Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-30T17:00Z"
+   "ultimo_ok": "2026-12-30T17:30Z"
   },
   "Jornal de Negócios": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-30T17:00Z"
+   "ultimo_ok": "2026-12-30T17:30Z"
   },
   "SÁBADO": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-30T17:00Z"
+   "ultimo_ok": "2026-12-30T17:30Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-30T17:00Z"
+   "ultimo_ok": "2026-12-30T17:30Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-30T17:00Z"
+   "ultimo_ok": "2026-12-30T17:30Z"
   },
   "Diário de Notícias": {
    "ok": true,
-   "n": 179,
-   "ultimo_ok": "2026-12-30T17:00Z"
+   "n": 182,
+   "ultimo_ok": "2026-12-30T17:30Z"
   },
   "Jornal de Notícias": {
    "ok": false,
@@ -24403,22 +24409,22 @@
   "Expresso": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-30T17:00Z"
+   "ultimo_ok": "2026-12-30T17:30Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-30T17:00Z"
+   "ultimo_ok": "2026-12-30T17:30Z"
   },
   "Público": {
    "ok": true,
    "n": 181,
-   "ultimo_ok": "2026-12-30T17:00Z"
+   "ultimo_ok": "2026-12-30T17:30Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 104,
-   "ultimo_ok": "2026-12-30T17:00Z"
+   "ultimo_ok": "2026-12-30T17:30Z"
   }
  }
 }
