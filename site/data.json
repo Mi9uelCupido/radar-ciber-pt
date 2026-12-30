@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T13:00Z",
+ "generated": "2026-12-30T13:31Z",
  "events": [
   {
    "date": "2026-12-30",
@@ -10,6 +10,28 @@
    "tp": "incidente",
    "ent": "Intermarché",
    "g": "9919b269",
+   "gd": "2026-12-30"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "noticia",
+   "title": "Seguradora Crédito y Caución alvo de ciberataque em Portugal e Espanha",
+   "source": "ECO",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbDN5bE13SmZXLXlwSnc1REhqWndWVjJtdV91dGIxYnl6ZmVlSUdFN3JtRHJEZVc3d0tKSm1mR2g0WERLSV9SSzFUamxYZDhzekRMTTFMSElaTzgyX3IteGZybG5GcUphLUF1SkRzR05TcjNJWkV0VGt4eGxTQk4yT1NKaUU3UnJHX1kxTEQ5eW9hZDVzRVNzQlVWZEdIZU1ZWm9rVA?oc=5",
+   "tp": "incidente",
+   "ent": "",
+   "g": "c729fba2",
+   "gd": "2026-12-30"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "noticia",
+   "title": "Seguradora Crédito y Caución alvo de ciberataque em Portugal",
+   "source": "ECO",
+   "url": "https://eco.sapo.pt/2026/12/30/seguradora-credito-y-caucion-alvo-de-ciberataque-em-portugal-e-espanha/",
+   "tp": "incidente",
+   "ent": "",
+   "g": "c729fba2",
    "gd": "2026-12-30"
   },
   {
@@ -24293,82 +24315,82 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-30T13:00Z"
+   "ultimo_ok": "2026-12-30T13:31Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-30T13:00Z"
+   "ultimo_ok": "2026-12-30T13:31Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-30T13:00Z"
+   "ultimo_ok": "2026-12-30T13:31Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-30T13:00Z"
+   "ultimo_ok": "2026-12-30T13:31Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-30T13:00Z"
+   "ultimo_ok": "2026-12-30T13:31Z"
   },
   "Jornal de Negócios": {
-   "ok": true,
-   "n": 20,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2026-12-30T13:00Z"
   },
   "SÁBADO": {
-   "ok": true,
-   "n": 20,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2026-12-30T13:00Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-30T13:00Z"
+   "ultimo_ok": "2026-12-30T13:31Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-30T13:00Z"
+   "ultimo_ok": "2026-12-30T13:31Z"
   },
   "Diário de Notícias": {
    "ok": true,
    "n": 177,
-   "ultimo_ok": "2026-12-30T13:00Z"
+   "ultimo_ok": "2026-12-30T13:31Z"
   },
   "Jornal de Notícias": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": "2026-12-30T11:01Z"
+   "ok": true,
+   "n": 249,
+   "ultimo_ok": "2026-12-30T13:31Z"
   },
   "TSF": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": "2026-12-30T11:01Z"
+   "ok": true,
+   "n": 106,
+   "ultimo_ok": "2026-12-30T13:31Z"
   },
   "Expresso": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-30T13:00Z"
+   "ultimo_ok": "2026-12-30T13:31Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-30T13:00Z"
+   "ultimo_ok": "2026-12-30T13:31Z"
   },
   "Público": {
    "ok": true,
-   "n": 173,
-   "ultimo_ok": "2026-12-30T13:00Z"
+   "n": 176,
+   "ultimo_ok": "2026-12-30T13:31Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 104,
-   "ultimo_ok": "2026-12-30T13:00Z"
+   "ultimo_ok": "2026-12-30T13:31Z"
   }
  }
 }
