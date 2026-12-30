@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T07:30Z",
+ "generated": "2026-12-30T08:00Z",
  "events": [
   {
    "date": "2026-12-30",
@@ -24090,6 +24090,12 @@
    "url": "https://www.rtp.pt/noticias/mundo/pirata-informatico-rouba-codigo-de-modelos-avancados-de-ia-da-google_n1788494"
   },
   {
+   "date": "2026-12-30",
+   "title": "Pirata informático rouba código de modelos de IA da Google",
+   "source": "ECO",
+   "url": "https://eco.sapo.pt/2026/12/30/pirata-informatico-rouba-codigo-de-modelos-avancados-de-ia-da-google/"
+  },
+  {
    "date": "2026-12-29",
    "title": "Aviação. Sem ciberataques em 2026, mas há alertas para o ano",
    "source": "Observador",
@@ -24226,52 +24232,52 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-30T07:30Z"
+   "ultimo_ok": "2026-12-30T08:00Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-30T07:30Z"
+   "ultimo_ok": "2026-12-30T08:00Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-30T07:30Z"
+   "ultimo_ok": "2026-12-30T08:00Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-30T07:30Z"
+   "ultimo_ok": "2026-12-30T08:00Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-30T07:30Z"
+   "ultimo_ok": "2026-12-30T08:00Z"
   },
   "Jornal de Negócios": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-30T07:30Z"
+   "ultimo_ok": "2026-12-30T08:00Z"
   },
   "SÁBADO": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-30T07:30Z"
+   "ultimo_ok": "2026-12-30T08:00Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-30T07:30Z"
+   "ultimo_ok": "2026-12-30T08:00Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-30T07:30Z"
+   "ultimo_ok": "2026-12-30T08:00Z"
   },
   "Diário de Notícias": {
    "ok": true,
-   "n": 166,
-   "ultimo_ok": "2026-12-30T07:30Z"
+   "n": 167,
+   "ultimo_ok": "2026-12-30T08:00Z"
   },
   "Jornal de Notícias": {
    "ok": false,
@@ -24286,22 +24292,22 @@
   "Expresso": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-30T07:30Z"
+   "ultimo_ok": "2026-12-30T08:00Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-30T07:30Z"
+   "ultimo_ok": "2026-12-30T08:00Z"
   },
   "Público": {
    "ok": true,
-   "n": 159,
-   "ultimo_ok": "2026-12-30T07:30Z"
+   "n": 161,
+   "ultimo_ok": "2026-12-30T08:00Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 104,
-   "ultimo_ok": "2026-12-30T07:30Z"
+   "ultimo_ok": "2026-12-30T08:00Z"
   }
  }
 }
