@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T18:30Z",
+ "generated": "2026-12-31T19:00Z",
  "events": [
   {
    "date": "2026-12-30",
@@ -24252,6 +24252,24 @@
    "url": "https://www.rtp.pt/noticias/pais/bpi-foi-alvo-de-uma-tentativa-de-ataque-informatico_n1788805"
   },
   {
+   "date": "2026-12-31",
+   "title": "BPI detetou tentativa de ataque informático",
+   "source": "Renascença",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObVpxV0pnMFRvVTNPLUtfNHN4YS1GSkRsaUdpeGJlbnVpLTBIZEdBaHptWGZ4dGo1cThlOTNLMlQ5UEdUS3cxSldyLW9Uak8wbkJsTlZFRWtUWDlNSm9uMkxWTTJyVDJ4clUxM0s5eHFqMjVCSUF0cGJDSjZCUFctUG5fTm80WDJ0SlZaOUFEUGd2amfSAZgBQVVfeXFMTjVnZHV2ajJrYkFlWElPSkQtVEw4YWxiU2hmdFpPeHc1MDlfN00tVFU5UURfOUU0VFF6eENUTUZiNjRFYldqSmYzb3hiMDZjZlZneTMzcy0yQkNzbUN4MkUwbG5lNjJwYWdDekpRZVpHZFVzRHk3TUs2SWFwOVlhdExZaURmWnI5TWVWdl9icUdzdW9JR25PblU?oc=5"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "BPI bloqueia aplicação Net Empresas na sequência de ciberataque",
+   "source": "Expresso",
+   "url": "https://expresso.pt/sociedade/2026-12-31-bpi-bloqueia-aplicacao-net-empresas-na-sequencia-de-ciberataque-d3fb3b3d"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "BPI deteta tentativa de ciberataque e bloqueia credenciais por precaução",
+   "source": "SIC Notícias",
+   "url": "https://sicnoticias.pt/pais/2026-12-31-bpi-deteta-tentativa-de-ciberataque-e-bloqueia-credenciais-por-precaucao-c3415c7c"
+  },
+  {
    "date": "2026-12-30",
    "title": "Ciberataques. Uma guerra invisível que poucos querem assumir, mas faz vítimas diárias (II)",
    "source": "Diário de Notícias",
@@ -24436,52 +24454,52 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2026-12-31T18:30Z"
+   "ultimo_ok": "2026-12-31T19:00Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-31T18:30Z"
+   "ultimo_ok": "2026-12-31T19:00Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-31T18:30Z"
+   "ultimo_ok": "2026-12-31T19:00Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-31T18:30Z"
+   "ultimo_ok": "2026-12-31T19:00Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-31T18:30Z"
+   "ultimo_ok": "2026-12-31T19:00Z"
   },
   "Jornal de Negócios": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-31T18:30Z"
+   "ultimo_ok": "2026-12-31T19:00Z"
   },
   "SÁBADO": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2026-12-31T18:30Z"
+   "ultimo_ok": "2026-12-31T19:00Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-31T18:30Z"
+   "ultimo_ok": "2026-12-31T19:00Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-31T18:30Z"
+   "ultimo_ok": "2026-12-31T19:00Z"
   },
   "Diário de Notícias": {
    "ok": true,
-   "n": 186,
-   "ultimo_ok": "2026-12-31T18:30Z"
+   "n": 185,
+   "ultimo_ok": "2026-12-31T19:00Z"
   },
   "Jornal de Notícias": {
    "ok": false,
@@ -24496,22 +24514,22 @@
   "Expresso": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-31T18:30Z"
+   "ultimo_ok": "2026-12-31T19:00Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-31T18:30Z"
+   "ultimo_ok": "2026-12-31T19:00Z"
   },
   "Público": {
    "ok": true,
-   "n": 168,
-   "ultimo_ok": "2026-12-31T18:30Z"
+   "n": 167,
+   "ultimo_ok": "2026-12-31T19:00Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 104,
-   "ultimo_ok": "2026-12-31T18:30Z"
+   "ultimo_ok": "2026-12-31T19:00Z"
   }
  }
 }
