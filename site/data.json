@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T08:01Z",
+ "generated": "2026-12-31T08:30Z",
  "events": [
   {
    "date": "2026-12-30",
@@ -24216,6 +24216,12 @@
    "url": "https://www.rtp.pt/noticias/economia/anthropic-revela-tentativa-de-ataque-informatico-apos-roubo-de-codigo-da-google_n1788688"
   },
   {
+   "date": "2026-12-31",
+   "title": "Anthropic indica tentativa de ataque informático após roubo de código da Google",
+   "source": "SIC Notícias",
+   "url": "https://sicnoticias.pt/especiais/inteligencia-artificial/2026-12-31-anthropic-indica-tentativa-de-ataque-informatico-apos-roubo-de-codigo-da-google-6a33b62c"
+  },
+  {
    "date": "2026-12-30",
    "title": "Ciberataques. Uma guerra invisível que poucos querem assumir, mas faz vítimas diárias (II)",
    "source": "Diário de Notícias",
@@ -24392,84 +24398,84 @@
  ],
  "fontes": {
   "Google Notícias": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": "2026-12-31T07:30Z"
+   "ok": true,
+   "n": 6,
+   "ultimo_ok": "2026-12-31T08:30Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2026-12-31T08:01Z"
+   "ultimo_ok": "2026-12-31T08:30Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2026-12-31T08:01Z"
+   "ultimo_ok": "2026-12-31T08:30Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-31T08:01Z"
+   "ultimo_ok": "2026-12-31T08:30Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2026-12-31T08:01Z"
+   "ultimo_ok": "2026-12-31T08:30Z"
   },
   "Jornal de Negócios": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": "2026-12-31T07:30Z"
+   "ok": true,
+   "n": 20,
+   "ultimo_ok": "2026-12-31T08:30Z"
   },
   "SÁBADO": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": "2026-12-31T07:30Z"
+   "ok": true,
+   "n": 20,
+   "ultimo_ok": "2026-12-31T08:30Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2026-12-31T08:01Z"
+   "ultimo_ok": "2026-12-31T08:30Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2026-12-31T08:01Z"
+   "ultimo_ok": "2026-12-31T08:30Z"
   },
   "Diário de Notícias": {
    "ok": true,
    "n": 193,
-   "ultimo_ok": "2026-12-31T08:01Z"
+   "ultimo_ok": "2026-12-31T08:30Z"
   },
   "Jornal de Notícias": {
-   "ok": true,
-   "n": 234,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2026-12-31T08:01Z"
   },
   "TSF": {
-   "ok": true,
-   "n": 96,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2026-12-31T08:01Z"
   },
   "Expresso": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-31T08:01Z"
+   "ultimo_ok": "2026-12-31T08:30Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2026-12-31T08:01Z"
+   "ultimo_ok": "2026-12-31T08:30Z"
   },
   "Público": {
    "ok": true,
-   "n": 186,
-   "ultimo_ok": "2026-12-31T08:01Z"
+   "n": 182,
+   "ultimo_ok": "2026-12-31T08:30Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 104,
-   "ultimo_ok": "2026-12-31T08:01Z"
+   "ultimo_ok": "2026-12-31T08:30Z"
   }
  }
 }
