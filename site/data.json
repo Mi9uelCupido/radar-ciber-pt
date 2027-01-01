@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T17:30Z",
+ "generated": "2027-01-01T18:00Z",
  "events": [
   {
    "date": "2026-12-30",
@@ -3318,6 +3318,16 @@
    "ent": "Ministério da Justiça",
    "g": "75744b69",
    "gd": "2026-12-07"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "ransomware",
+   "title": "Alegada vítima de ransomware (setor: Serviços profissionais) reivindicada por BlueWhale",
+   "source": "ransomware.live",
+   "url": "https://www.ransomware.live/",
+   "rid": "d34105227e185748",
+   "g": "3d8211e1",
+   "gd": "2026-12-05"
   },
   {
    "date": "2026-12-04",
@@ -24517,52 +24527,52 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2027-01-01T17:30Z"
+   "ultimo_ok": "2027-01-01T18:00Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2027-01-01T17:30Z"
+   "ultimo_ok": "2027-01-01T18:00Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2027-01-01T17:30Z"
+   "ultimo_ok": "2027-01-01T18:00Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2027-01-01T17:30Z"
+   "ultimo_ok": "2027-01-01T18:00Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2027-01-01T17:30Z"
+   "ultimo_ok": "2027-01-01T18:00Z"
   },
   "Jornal de Negócios": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2027-01-01T17:30Z"
+   "ultimo_ok": "2027-01-01T18:00Z"
   },
   "SÁBADO": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2027-01-01T17:30Z"
+   "ultimo_ok": "2027-01-01T18:00Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2027-01-01T17:30Z"
+   "ultimo_ok": "2027-01-01T18:00Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2027-01-01T17:30Z"
+   "ultimo_ok": "2027-01-01T18:00Z"
   },
   "Diário de Notícias": {
    "ok": true,
-   "n": 137,
-   "ultimo_ok": "2027-01-01T17:30Z"
+   "n": 136,
+   "ultimo_ok": "2027-01-01T18:00Z"
   },
   "Jornal de Notícias": {
    "ok": false,
@@ -24577,22 +24587,22 @@
   "Expresso": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2027-01-01T17:30Z"
+   "ultimo_ok": "2027-01-01T18:00Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2027-01-01T17:30Z"
+   "ultimo_ok": "2027-01-01T18:00Z"
   },
   "Público": {
    "ok": true,
-   "n": 114,
-   "ultimo_ok": "2027-01-01T17:30Z"
+   "n": 113,
+   "ultimo_ok": "2027-01-01T18:00Z"
   },
   "ransomware.live": {
    "ok": true,
-   "n": 104,
-   "ultimo_ok": "2027-01-01T17:30Z"
+   "n": 105,
+   "ultimo_ok": "2027-01-01T18:00Z"
   }
  }
 }
