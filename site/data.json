@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T10:30Z",
+ "generated": "2027-01-01T11:00Z",
  "events": [
   {
    "date": "2026-12-30",
@@ -6343,6 +6343,17 @@
    "rid": "6b2209333f5f51cb",
    "g": "927ff0da",
    "gd": "2025-05-23"
+  },
+  {
+   "date": "2025-05-22",
+   "kind": "noticia",
+   "title": "Quase 400 mil computadores foram infetados com 'malware' em todo o mundo, incluindo Portugal",
+   "source": "SIC Notícias",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZ2ZDOF84aW1saUNsUEhfVndJaVVjbkdxTWhOb1ktUG1xMS1aM1NCOThDLW5ySHZRb3gtcDUyNjlPeXgtX01NVGE5VVRkWW1RYVhTVGM5M2IxVWd0SmUzT1ZIQmRJTWNKV0ZXdDY0dV9EREhmandfaV9hWmRIMzRiMFVsSF9HSldmbWRfaEpGZEh5eTF4YW1rY3RFd0xpR1ZpOXE4YjNkQ2dobGw4NkJObnFQSkRLdEE5LVgyWnRleFFMRTgxand6MlFRZnBRREo5TXItdQ?oc=5",
+   "tp": "contexto",
+   "ent": "",
+   "g": "e7d3d75d",
+   "gd": "2025-05-22"
   },
   {
    "date": "2025-05-13",
@@ -24506,52 +24517,52 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2027-01-01T10:30Z"
+   "ultimo_ok": "2027-01-01T11:00Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2027-01-01T10:30Z"
+   "ultimo_ok": "2027-01-01T11:00Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2027-01-01T10:30Z"
+   "ultimo_ok": "2027-01-01T11:00Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2027-01-01T10:30Z"
+   "ultimo_ok": "2027-01-01T11:00Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2027-01-01T10:30Z"
+   "ultimo_ok": "2027-01-01T11:00Z"
   },
   "Jornal de Negócios": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2027-01-01T10:30Z"
+   "ultimo_ok": "2027-01-01T11:00Z"
   },
   "SÁBADO": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2027-01-01T10:30Z"
+   "ultimo_ok": "2027-01-01T11:00Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2027-01-01T10:30Z"
+   "ultimo_ok": "2027-01-01T11:00Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2027-01-01T10:30Z"
+   "ultimo_ok": "2027-01-01T11:00Z"
   },
   "Diário de Notícias": {
    "ok": true,
    "n": 157,
-   "ultimo_ok": "2027-01-01T10:30Z"
+   "ultimo_ok": "2027-01-01T11:00Z"
   },
   "Jornal de Notícias": {
    "ok": false,
@@ -24566,22 +24577,22 @@
   "Expresso": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2027-01-01T10:30Z"
+   "ultimo_ok": "2027-01-01T11:00Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2027-01-01T10:30Z"
+   "ultimo_ok": "2027-01-01T11:00Z"
   },
   "Público": {
    "ok": true,
-   "n": 140,
-   "ultimo_ok": "2027-01-01T10:30Z"
+   "n": 139,
+   "ultimo_ok": "2027-01-01T11:00Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 104,
-   "ultimo_ok": "2027-01-01T10:30Z"
+   "ultimo_ok": "2027-01-01T11:00Z"
   }
  }
 }
