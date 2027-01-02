@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T05:31Z",
+ "generated": "2027-01-02T06:00Z",
  "events": [
   {
    "date": "2026-12-30",
@@ -24551,88 +24551,94 @@
    "title": "Fisco alerta para e-mails e SMS falsos que estão a ser enviados para os contribuintes para roubo de dados pessoais e bancários",
    "source": "CNN Portugal",
    "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQeEp4SUNDdGkzbGtUR0M3OHlVZ2NucEw1dDl6bUxwcmQ1b1pkYnVHMHo4X1dtMlFPSV9IcDdENXpFZEZXa2llYkNwd0lOTVBYNk1UWU5ZVVlqSUhSNnhiMXRGMTdXSFZNcDFHMEhKSFpjVXpqbkpGbE5yT21CRkFRb0tkY0VibzlNTW1yXzNKU2hFRjFobm9OT3gwS0NBckpPRGNuSTdraEVHMkhXblYxNHNXM1JaQTJDS05ON1lTRlNKb1JYY043eDJGeHUyNEFfYVlwM3ZNRUo2Ulk0bnBfM3FfTHBRay1VRm12RWJoRXJucGVfMGRqVVRHbXNBb2toU3RoTTd6Tk5fenBVN1JxQWJxWW8xU0pKSXpJcTVZSjhaRFhUUGltXzZ6ZWEtMnRMX2FUNkdZS0NCS3liNU93?oc=5"
+  },
+  {
+   "date": "2017-05-19",
+   "title": "Lei dispersa é o \"malware\" da investigação criminal",
+   "source": "Jornal Económico",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZng3Vi05T3JFQXdwMXRubGFXSEZBRXFpOF96MWphQ19DYTMyLVM3ZkkxY3hMRDh0cVhqcC1QR1MxOVJ0WGdjbUc0SXRkX280UGhJN0Y3cGFONnRFdFc2cGJHTVR4amVrekxXRnNXUVFldUdLdWQwV0Z0TjhXTlpTYmNRbGFUWk9BNlhSc2FyS3BhdzB4UVE?oc=5"
   }
  ],
  "fontes": {
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2027-01-02T05:31Z"
+   "ultimo_ok": "2027-01-02T06:00Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2027-01-02T05:31Z"
+   "ultimo_ok": "2027-01-02T06:00Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2027-01-02T05:31Z"
+   "ultimo_ok": "2027-01-02T06:00Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2027-01-02T05:31Z"
+   "ultimo_ok": "2027-01-02T06:00Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2027-01-02T05:31Z"
+   "ultimo_ok": "2027-01-02T06:00Z"
   },
   "Jornal de Negócios": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": "2027-01-02T05:00Z"
+   "ok": true,
+   "n": 20,
+   "ultimo_ok": "2027-01-02T06:00Z"
   },
   "SÁBADO": {
-   "ok": false,
-   "n": 0,
-   "ultimo_ok": "2027-01-02T05:00Z"
+   "ok": true,
+   "n": 20,
+   "ultimo_ok": "2027-01-02T06:00Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2027-01-02T05:31Z"
+   "ultimo_ok": "2027-01-02T06:00Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2027-01-02T05:31Z"
+   "ultimo_ok": "2027-01-02T06:00Z"
   },
   "Diário de Notícias": {
    "ok": true,
    "n": 110,
-   "ultimo_ok": "2027-01-02T05:31Z"
+   "ultimo_ok": "2027-01-02T06:00Z"
   },
   "Jornal de Notícias": {
-   "ok": true,
-   "n": 194,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2027-01-02T05:31Z"
   },
   "TSF": {
-   "ok": true,
-   "n": 76,
+   "ok": false,
+   "n": 0,
    "ultimo_ok": "2027-01-02T05:31Z"
   },
   "Expresso": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2027-01-02T05:31Z"
+   "ultimo_ok": "2027-01-02T06:00Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2027-01-02T05:31Z"
+   "ultimo_ok": "2027-01-02T06:00Z"
   },
   "Público": {
    "ok": true,
-   "n": 103,
-   "ultimo_ok": "2027-01-02T05:31Z"
+   "n": 105,
+   "ultimo_ok": "2027-01-02T06:00Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 105,
-   "ultimo_ok": "2027-01-02T05:31Z"
+   "ultimo_ok": "2027-01-02T06:00Z"
   }
  }
 }
