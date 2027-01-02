@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T14:00Z",
+ "generated": "2027-01-02T14:30Z",
  "events": [
   {
    "date": "2026-12-30",
@@ -24553,6 +24553,12 @@
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWXhLTUpFM2w0dWJJU2doSkpzdGtWU0JGTkduT3pUMExVVWFJNlJCNTl0eUJZOUVGMU1icnprNWMxNjlQYVRTWTk2LVdJX1RYM2J3LVpJTHJjb3BUXzlfQ1VuZ0NQcWl4WkltUWI0R3pJNXNvQ0NuNmxpSjFMNng1N2xKYkw1TGFDeDFSc2tIU3lRUlRlTFV1a0JKVWpxVGVIYWdNRDNvT3o1cWdHb1NyQWRlcVgtWlptX1c2RmZrcXlRdHg1Q3JxQmFORXJGbzQ10gHLAUFVX3lxTE51SWtIVldoSVpKNmFNRXVRakhDNS1BUlNpbEczNmxZZGRZMGVxV0FNTnhOUnE1MDUwOGNyTW5Dd09EcjBadWdlRnVLR3h2Z18xNlA2R0Q5cXo0M0staVF3SFluZU40a3ZQdDVBYkNXYnJ2VG5qWUc0OUtBWnBSaHNSRm5IN0JFOU1HQlBsR2JtUzlNUkxFLW8xYWtYQVNqQ0s5QmhtUWlSVTJpS0pSZW5rQUg0aFN6VDhsNDVOR05NX1IwX1M0WGd4ejlZ?oc=5"
   },
   {
+   "date": "2026-11-30",
+   "title": "Empresas e cidadãos devem estar atentos a novo aumento de ciberataques",
+   "source": "RTP",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUXNiYUp6Qm1rRWc4b2FoR3RuV2UzMHRvUFdOS2RUbFF1Qk9ZS3h2dm5mVC1FTVJGZkVlLV85S0xWVWRXY1NDbVhKbVdETDFNMDlFdE1mOG9fVXVDbk1US1NqTEo1SDdKelFYbVVob1piZkNrN1NILVdvVnVZN0RGSWFBWjFZUU5rZThlT3I0eTFKeHdoS0VaVEdJekh2RVRGYVYwckEyMS1hV0JoZHp6Wk5R?oc=5"
+  },
+  {
    "date": "2026-05-04",
    "title": "Fisco alerta para e-mails e SMS falsos que estão a ser enviados para os contribuintes para roubo de dados pessoais e bancários",
    "source": "CNN Portugal",
@@ -24569,52 +24575,52 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2027-01-02T14:00Z"
+   "ultimo_ok": "2027-01-02T14:30Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2027-01-02T14:00Z"
+   "ultimo_ok": "2027-01-02T14:30Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2027-01-02T14:00Z"
+   "ultimo_ok": "2027-01-02T14:30Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2027-01-02T14:00Z"
+   "ultimo_ok": "2027-01-02T14:30Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2027-01-02T14:00Z"
+   "ultimo_ok": "2027-01-02T14:30Z"
   },
   "Jornal de Negócios": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2027-01-02T14:00Z"
+   "ultimo_ok": "2027-01-02T14:30Z"
   },
   "SÁBADO": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2027-01-02T14:00Z"
+   "ultimo_ok": "2027-01-02T14:30Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2027-01-02T14:00Z"
+   "ultimo_ok": "2027-01-02T14:30Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2027-01-02T14:00Z"
+   "ultimo_ok": "2027-01-02T14:30Z"
   },
   "Diário de Notícias": {
    "ok": true,
-   "n": 81,
-   "ultimo_ok": "2027-01-02T14:00Z"
+   "n": 78,
+   "ultimo_ok": "2027-01-02T14:30Z"
   },
   "Jornal de Notícias": {
    "ok": false,
@@ -24629,22 +24635,22 @@
   "Expresso": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2027-01-02T14:00Z"
+   "ultimo_ok": "2027-01-02T14:30Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2027-01-02T14:00Z"
+   "ultimo_ok": "2027-01-02T14:30Z"
   },
   "Público": {
    "ok": true,
-   "n": 102,
-   "ultimo_ok": "2027-01-02T14:00Z"
+   "n": 104,
+   "ultimo_ok": "2027-01-02T14:30Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 105,
-   "ultimo_ok": "2027-01-02T14:00Z"
+   "ultimo_ok": "2027-01-02T14:30Z"
   }
  }
 }
