@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T08:30Z",
+ "generated": "2027-01-02T09:00Z",
  "events": [
   {
    "date": "2026-12-30",
@@ -24283,6 +24283,12 @@
    "url": "https://www.jornaldenegocios.pt/empresas/detalhe/michelin-vitima-de-ciberataque-servicos-poderao-ser-afetados"
   },
   {
+   "date": "2027-01-01",
+   "title": "Ciberataque Michelin",
+   "source": "CNN Portugal",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tZGF3UzFfX2FseW45VExSMkx2cGNnVk5NNm50Tml6ZHNzZXI4MEJjMWJBeWk0aEY5dTdOSUotS3NIZGhyQnROTWhQV055TmdHRXNfVEpzSDVqM1ExSllCMmQxd3Uzdm8?oc=5"
+  },
+  {
    "date": "2026-12-31",
    "title": "Anthropic revela tentativa de ataque informático após roubo de código da Google",
    "source": "RTP",
@@ -24563,52 +24569,52 @@
   "Google Notícias": {
    "ok": true,
    "n": 6,
-   "ultimo_ok": "2027-01-02T08:30Z"
+   "ultimo_ok": "2027-01-02T09:00Z"
   },
   "Observador": {
    "ok": true,
    "n": 51,
-   "ultimo_ok": "2027-01-02T08:30Z"
+   "ultimo_ok": "2027-01-02T09:00Z"
   },
   "ECO": {
    "ok": true,
    "n": 22,
-   "ultimo_ok": "2027-01-02T08:30Z"
+   "ultimo_ok": "2027-01-02T09:00Z"
   },
   "CNN Portugal": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2027-01-02T08:30Z"
+   "ultimo_ok": "2027-01-02T09:00Z"
   },
   "RTP": {
    "ok": true,
    "n": 50,
-   "ultimo_ok": "2027-01-02T08:30Z"
+   "ultimo_ok": "2027-01-02T09:00Z"
   },
   "Jornal de Negócios": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2027-01-02T08:30Z"
+   "ultimo_ok": "2027-01-02T09:00Z"
   },
   "SÁBADO": {
    "ok": true,
    "n": 20,
-   "ultimo_ok": "2027-01-02T08:30Z"
+   "ultimo_ok": "2027-01-02T09:00Z"
   },
   "Tek Notícias": {
    "ok": true,
    "n": 24,
-   "ultimo_ok": "2027-01-02T08:30Z"
+   "ultimo_ok": "2027-01-02T09:00Z"
   },
   "Pplware": {
    "ok": true,
    "n": 12,
-   "ultimo_ok": "2027-01-02T08:30Z"
+   "ultimo_ok": "2027-01-02T09:00Z"
   },
   "Diário de Notícias": {
    "ok": true,
-   "n": 110,
-   "ultimo_ok": "2027-01-02T08:30Z"
+   "n": 98,
+   "ultimo_ok": "2027-01-02T09:00Z"
   },
   "Jornal de Notícias": {
    "ok": false,
@@ -24623,22 +24629,22 @@
   "Expresso": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2027-01-02T08:30Z"
+   "ultimo_ok": "2027-01-02T09:00Z"
   },
   "SIC Notícias": {
    "ok": true,
    "n": 200,
-   "ultimo_ok": "2027-01-02T08:30Z"
+   "ultimo_ok": "2027-01-02T09:00Z"
   },
   "Público": {
    "ok": true,
-   "n": 106,
-   "ultimo_ok": "2027-01-02T08:30Z"
+   "n": 107,
+   "ultimo_ok": "2027-01-02T09:00Z"
   },
   "ransomware.live": {
    "ok": true,
    "n": 105,
-   "ultimo_ok": "2027-01-02T08:30Z"
+   "ultimo_ok": "2027-01-02T09:00Z"
   }
  }
 }
